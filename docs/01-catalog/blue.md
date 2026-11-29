@@ -272,5 +272,11 @@ permalink: /catalog/blue/
     <p>MIT-licensed kernel-enforced sandbox for AI coding agents using macOS Seatbelt or Linux Landlock, seccomp-BPF, and optional Bubblewrap, with repository policy plus Git and GitHub CLI guards. Its <a href="https://github.com/navikt/cplt/releases/tag/2026.11.26-153933-ab2207b">26 Nov 2026 release</a> launches the sandbox with only allowlisted environment variables. Review the documented platform limitations and every explicit access grant.</p>
     <a class="button" href="https://github.com/navikt/cplt">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,AI security,SOC,Automation">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">AI security</span></div>
+    <h3>Vigil SOC</h3>
+    <p>Apache-2.0 agentic SOC orchestrator for triage, investigation, hunting, and approved response through existing tools. It is not a SIEM or log store. <a href="https://github.com/Vigil-SOC/vigil/releases/tag/v1.2.0">Version 1.2.0</a> adds response and posture-analysis workflows (27 Nov 2026). Pin a stable release, constrain MCP and model access, and retain human approval for external actions.</p>
+    <a class="button" href="https://github.com/Vigil-SOC/vigil">Visit source</a>
+  </article>
 </div>
 </section>
