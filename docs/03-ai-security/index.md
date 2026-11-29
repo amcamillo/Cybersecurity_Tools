@@ -128,6 +128,12 @@ permalink: /ai-security/
     <p>Apache-2.0 agentic SOC orchestrator for triage, investigation, hunting, and approved response through existing tools. It is not a SIEM or raw-log store. <a href="https://github.com/Vigil-SOC/vigil/releases/tag/v1.2.0">Version 1.2.0</a> adds response and posture-analysis workflows (27 Nov 2026). Pin a stable release, constrain MCP and model access, and retain human approval for external actions.</p>
     <a class="button" href="https://github.com/Vigil-SOC/vigil">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,MCP,Reference,Security update">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">MCP security</span></div>
+    <h3>MCP reference servers 2.6</h3>
+    <p>Official educational Model Context Protocol implementations, not production-ready services. <a href="https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0">Version 2.6.0</a> fixes eight vulnerabilities in Git, Memory, and Fetch and completes two earlier fixes (27 Nov 2026). Upgrade to the package versions named in the release, including Filesystem 2.4.1 on Windows, and apply safeguards for the local threat model.</p>
+    <a class="button" href="https://github.com/modelcontextprotocol/servers">Visit source</a>
+  </article>
 </div>
 </section>
 
