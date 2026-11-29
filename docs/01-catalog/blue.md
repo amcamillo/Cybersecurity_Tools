@@ -125,7 +125,7 @@ permalink: /catalog/blue/
   <article class="card" data-filter-item data-tags="Blue,DFIR">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">DFIR</span></div>
     <h3>Hayabusa</h3>
-    <p>Sigma-based threat hunting and fast forensics timeline generator for Windows event logs (v4.2.0, Oct 2026).</p>
+    <p>AGPL-3.0 Sigma-based threat hunting and fast forensics timeline generator for Windows event logs; its detection rules use DRL 1.1. <a href="https://github.com/Yamato-Security/hayabusa/releases/tag/v4.5.0">Version 4.5.0</a> fixes a case that silently skipped valid EVTX records (27 Nov 2026), so re-run relevant scans made with affected versions.</p>
     <a class="button" href="https://github.com/Yamato-Security/hayabusa">Visit source</a>
   </article>
   <article class="card" data-filter-item data-tags="Blue,Password">
