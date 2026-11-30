@@ -97,6 +97,9 @@ Categories:
 - Software composition analysis (SCA)
   1. OSV-Scanner https://github.com/google/osv-scanner (Apache-2.0; scans dependency manifests, lockfiles, supported artifacts, and container packages against OSV advisories; results depend on extraction, version mapping, and advisory coverage and do not prove exploitability)
 
+- Malware and supply-chain analysis
+  1. cleave https://github.com/atomdrift-project/cleave (Apache-2.0 static capability-analysis engine for hostile binaries, scripts, packages, documents, and other artifacts; [v3.2.0](https://github.com/atomdrift-project/cleave/releases/tag/v3.2.0) adds separate GGUF model metadata and trailing-byte inspection, raw-deflate scanning, and .NET BinaryFormatter extraction; heuristic findings require analyst validation)
+
 - CI/CD security
   1. zizmor https://github.com/zizmorcore/zizmor (MIT Rust static analyzer for GitHub Actions, Dependabot, and pre-commit configuration; a clean report does not prove referenced actions are benign)
 

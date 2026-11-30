@@ -206,6 +206,12 @@ permalink: /catalog/blue/
     <p>Apache-2.0 Go vulnerability scanner from Google and frontend for OSV-Scalibr. It scans dependency manifests, lockfiles, supported artifacts, and container packages against OSV advisories, with offline databases, license checks, and experimental guided remediation. Results depend on accurate extraction, version mapping, and upstream advisory coverage and do not prove exploitability.</p>
     <a class="button" href="https://github.com/google/osv-scanner">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,Malware,Supply chain,Static analysis">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Static analysis</span></div>
+    <h3>cleave</h3>
+    <p>Apache-2.0 static capability-analysis engine designed for hostile binaries, scripts, packages, documents, and other artifacts. <a href="https://github.com/atomdrift-project/cleave/releases/tag/v3.2.0">Version 3.2.0</a> adds separate GGUF model metadata and trailing-byte inspection, raw-deflate scanning, and .NET BinaryFormatter extraction (28 Nov 2026). Its rules are heuristic; validate findings and use normal malware-handling isolation.</p>
+    <a class="button" href="https://github.com/atomdrift-project/cleave">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Blue,Secrets,Git,AppSec">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Secrets</span></div>
     <h3>Gitleaks</h3>
