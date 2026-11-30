@@ -290,5 +290,11 @@ permalink: /catalog/blue/
     <p>Official educational implementations for Model Context Protocol, not production-ready services. <a href="https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0">Version 2.6.0</a> fixes eight vulnerabilities in Git, Memory, and Fetch and completes two earlier fixes (27 Nov 2026). Upgrade to the package versions named in the release, including Filesystem 2.4.1 on Windows, and apply safeguards for the local threat model.</p>
     <a class="button" href="https://github.com/modelcontextprotocol/servers">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,AI security,MCP,Agent,Scanner">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">AI security</span></div>
+    <h3>Tencent AI-Infra-Guard</h3>
+    <p>Apache-2.0 assessment suite for MCP servers, agent skills, prompts, models, and running agents. <a href="https://github.com/Tencent/AI-Infra-Guard/releases/tag/v4.6.12">Version 4.6.12</a> adds sandboxed repository tools and profiling for Agent-Scan, semantic slicing for Skill-Scan, and cross-server MCP tool-shadowing detection (26 Nov 2026). Use live testing only on authorized systems, protect data sent to configured models, review the repository's attribution notice, and validate model-assisted findings.</p>
+    <a class="button" href="https://github.com/Tencent/AI-Infra-Guard">Visit source</a>
+  </article>
 </div>
 </section>
