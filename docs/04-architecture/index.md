@@ -62,6 +62,12 @@ permalink: /architecture/
     <p>Generally available AWS capabilities for inventorying REST, LLM, MCP, and A2A endpoints and applying protocol checks plus optional Amazon Bedrock Guardrails inspection to prompts and responses (23 Nov 2026). Start managed rules in count mode and review labels; Guardrails call failures are allowed unless configured to block, and response checks are limited to supported resources, Regions, and inspected body sizes.</p>
     <a class="button" href="https://aws.amazon.com/blogs/security/introducing-api-and-ai-security-on-aws-from-discovery-to-protection/">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Architecture,AI,Exposure management,Detection">
+    <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">AI-enabled threats</span></div>
+    <h3>UK NCSC: Defending against agentic cyber attacks</h3>
+    <p>NCSC guidance based on incidents observed since Sep 2026 says current agentic frameworks accelerate and scale exploitation of familiar weaknesses rather than introduce novel capabilities (24 Nov 2026). Recommended architecture and operations include accurate internet-facing asset inventory, removing unnecessary public exposure, phishing-resistant access controls, useful cross-source logging, limited external error detail, patching, API protection, least privilege, and segmentation. Treat traffic patterns as evolving signals, not durable agent fingerprints.</p>
+    <a class="button" href="https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Architecture,OT,Critical infrastructure">
     <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">OT</span></div>
     <h3>CISA: Dams Sector Cybersecurity Framework guidance</h3>
