@@ -152,6 +152,12 @@ permalink: /ai-security/
     <p>Apache-2.0 gateway centralizing OAuth sign-in, per-server credentials, tool-level access filters, and audit logs for Streamable HTTP MCP servers. <a href="https://downloads.apache.org/gravitino/mcp-gateway/0.1.0/">Version 0.1.0</a> is the first release (Nov 2026). The project is in beta, and its configuration and APIs may change.</p>
     <a class="button" href="https://github.com/apache/gravitino-mcp-gateway">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,Methodology,Agents,Financial services,Governance">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Methodology</span></div>
+    <h3>FCA: Personal AI agents</h3>
+    <p>Good- and poor-practice examples for financial-services firms and personal-agent providers covering scoped authority, consumer consent, traceability, end-to-end testing, monitoring, escalation, fraud controls, and compromised-content risks (30 Nov 2026). The examples are illustrative and non-exhaustive; they do not create new requirements.</p>
+    <a class="button" href="https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents">Visit source</a>
+  </article>
 </div>
 </section>
 

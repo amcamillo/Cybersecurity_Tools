@@ -62,6 +62,12 @@ permalink: /architecture/
     <p>Non-binding Bank of England, PRA, and FCA practices for AI cyber resilience cover governance, threat modeling, controlled tool access, validation, human review, zero trust, segmentation, least privilege, monitoring, and recovery (Nov 2026).</p>
     <a class="button" href="https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/effective-practices-cyber-risk-and-resilience-management-relating-to-artificial-intelligence">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Architecture,AI,Agents,Identity,Financial services">
+    <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">Agent security</span></div>
+    <h3>FCA: Personal AI agents</h3>
+    <p>Financial-services examples for personal-agent providers and firms that interact with agents, including scoped and time-limited permissions, consumer consent, agent identity and action records, network segregation, end-to-end testing, real-time intervention, and ongoing monitoring (30 Nov 2026). The examples are illustrative, sector-specific, and do not create new requirements.</p>
+    <a class="button" href="https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Architecture,AI,API,WAF,Cloud">
     <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">AI security</span></div>
     <h3>AWS API Portal and WAF AI Security</h3>
