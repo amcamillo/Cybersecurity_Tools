@@ -50,6 +50,12 @@ permalink: /architecture/
     <p>Ten risk-based design tenets for agent identity, delegation, least privilege, revocable authorization, policy separation, monitoring, and tamper-evident evidence (Oct 2026).</p>
     <a class="button" href="https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Architecture,Identity,AI,MCP,Access control,Audit">
+    <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">MCP security</span></div>
+    <h3>Apache Gravitino MCP Gateway 0.1.0</h3>
+    <p>Open-source beta control point for Streamable HTTP MCP servers, with OAuth/OIDC sign-in, several downstream credential patterns, per-server access approval and tool filters, and audit records for allowed and refused calls (Nov 2026). Its configuration and APIs may change in later releases.</p>
+    <a class="button" href="https://github.com/apache/gravitino-mcp-gateway">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Architecture,Resilience,AI">
     <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">AI</span></div>
     <h3>UK regulators: AI cyber risk and resilience practices</h3>

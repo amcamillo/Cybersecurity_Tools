@@ -146,6 +146,12 @@ permalink: /ai-security/
     <p>Apache-2.0 assessment suite for MCP servers, agent skills, prompts, models, and running agents. <a href="https://github.com/Tencent/AI-Infra-Guard/releases/tag/v4.6.12">Version 4.6.12</a> adds sandboxed repository tools and profiling for Agent-Scan, semantic slicing for Skill-Scan, and cross-server MCP tool-shadowing detection (26 Nov 2026). Use live testing only on authorized systems, protect data sent to configured models, review the repository's attribution notice, and validate model-assisted findings.</p>
     <a class="button" href="https://github.com/Tencent/AI-Infra-Guard">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,MCP,Identity,Access control,Audit">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">MCP security</span></div>
+    <h3>Apache Gravitino MCP Gateway 0.1.0</h3>
+    <p>Apache-2.0 gateway centralizing OAuth sign-in, per-server credentials, tool-level access filters, and audit logs for Streamable HTTP MCP servers. <a href="https://downloads.apache.org/gravitino/mcp-gateway/0.1.0/">Version 0.1.0</a> is the first release (Nov 2026). The project is in beta, and its configuration and APIs may change.</p>
+    <a class="button" href="https://github.com/apache/gravitino-mcp-gateway">Visit source</a>
+  </article>
 </div>
 </section>
 
