@@ -110,6 +110,12 @@ permalink: /ai-security/
     <p>Apache-2.0 polyglot scanner for AI applications, MCP configurations, dependencies, IaC, secrets, and CI workflows. <a href="https://github.com/Nox-HQ/nox/releases/tag/v1.70.0">Version 1.70.0</a> adds hidden-instruction checks for MCP tool descriptions and GitHub Actions cache-poisoning and pwn-request checks (Nov 2026). Validate findings and remediation locally.</p>
     <a class="button" href="https://github.com/Nox-HQ/nox">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,Model security,Supply chain,Scanner">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Model security</span></div>
+    <h3>GGUF Radar 0.1.5</h3>
+    <p>MIT-licensed static scanner for hidden data and suspicious chat templates in local GGUF files and Hugging Face model repositories. It does not execute the model or template. <a href="https://github.com/Root0ne/gguf-radar/releases/tag/v0.1.5">Version 0.1.5</a> expands named-template coverage and adds resource limits (30 Nov 2026). A clean result does not assess malicious weights or model behavior.</p>
+    <a class="button" href="https://github.com/Root0ne/gguf-radar">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="AI,Evaluation,Tool use">
     <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Evaluation</span></div>
     <h3>ViKernel Scanner</h3>

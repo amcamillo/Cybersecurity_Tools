@@ -212,6 +212,12 @@ permalink: /catalog/blue/
     <p>Apache-2.0 static capability-analysis engine designed for hostile binaries, scripts, packages, documents, and other artifacts. <a href="https://github.com/atomdrift-project/cleave/releases/tag/v3.2.0">Version 3.2.0</a> adds separate GGUF model metadata and trailing-byte inspection, raw-deflate scanning, and .NET BinaryFormatter extraction (28 Nov 2026). Its rules are heuristic; validate findings and use normal malware-handling isolation.</p>
     <a class="button" href="https://github.com/atomdrift-project/cleave">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,AI security,Malware,Supply chain,Model security,Static analysis">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Model security</span></div>
+    <h3>GGUF Radar</h3>
+    <p>MIT-licensed static scanner for hidden data and suspicious chat templates in local GGUF files and Hugging Face model repositories. It does not execute the model or template. <a href="https://github.com/Root0ne/gguf-radar/releases/tag/v0.1.5">Version 0.1.5</a> expands coverage to named templates and adds resource limits (30 Nov 2026). A clean result covers only its implemented structural and template checks, not malicious weights or model behavior.</p>
+    <a class="button" href="https://github.com/Root0ne/gguf-radar">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Blue,Secrets,Git,AppSec">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Secrets</span></div>
     <h3>Gitleaks</h3>

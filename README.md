@@ -99,6 +99,7 @@ Categories:
 
 - Malware and supply-chain analysis
   1. cleave https://github.com/atomdrift-project/cleave (Apache-2.0 static capability-analysis engine for hostile binaries, scripts, packages, documents, and other artifacts; [v3.2.0](https://github.com/atomdrift-project/cleave/releases/tag/v3.2.0) adds separate GGUF model metadata and trailing-byte inspection, raw-deflate scanning, and .NET BinaryFormatter extraction; heuristic findings require analyst validation)
+  2. GGUF Radar https://github.com/Root0ne/gguf-radar (MIT static scanner for hidden data and suspicious chat templates in local GGUF files and Hugging Face model repositories; [v0.1.5](https://github.com/Root0ne/gguf-radar/releases/tag/v0.1.5) expands coverage to named templates and adds resource limits; a clean result covers only implemented structural and template checks, not malicious weights or model behavior)
 
 - CI/CD security
   1. zizmor https://github.com/zizmorcore/zizmor (MIT Rust static analyzer for GitHub Actions, Dependabot, and pre-commit configuration; a clean report does not prove referenced actions are benign)
