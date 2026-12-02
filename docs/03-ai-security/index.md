@@ -62,6 +62,12 @@ permalink: /ai-security/
     <p>Apache-2.0 detection language and runtime for single- and multi-step behavior across agent messages, tool calls, results, and event order. The project is in alpha.</p>
     <a class="button" href="https://github.com/cisco-ai-defense/project-quarry">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,Evaluation,Defense,Remediation,Red teaming">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Evaluation</span></div>
+    <h3>Cisco Sec-ACE</h3>
+    <p>Apache-2.0 harness for evaluating AI agents across defensive investigation, vulnerability remediation, CTF, and live-exploitation tasks. The <a href="https://blogs.cisco.com/ai/cisco-foundation-ai-sec-ace-measuring-cybersecurity-agents">2 Dec 2026 public release</a> keeps challenge data in a separately licensed, access-gated archive. Run offensive tasks only in isolated environments on authorized targets; scores do not certify a model safe or fit for deployment.</p>
+    <a class="button" href="https://github.com/cisco-foundation-ai/Sec-ACE">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="AI,Incident response,Guidance">
     <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Incident response</span></div>
     <h3>NIST, NSA, and CISA: SI incident readiness</h3>
