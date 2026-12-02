@@ -224,6 +224,12 @@ permalink: /catalog/blue/
     <p>MIT-licensed static scanner for hidden data and suspicious chat templates in local GGUF files and Hugging Face model repositories. It does not execute the model or template. <a href="https://github.com/Root0ne/gguf-radar/releases/tag/v0.1.5">Version 0.1.5</a> expands coverage to named templates and adds resource limits (30 Nov 2026). A clean result covers only its implemented structural and template checks, not malicious weights or model behavior.</p>
     <a class="button" href="https://github.com/Root0ne/gguf-radar">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,AI security,Malware,Supply chain,MCP,Cloud">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Supply chain</span></div>
+    <h3>AWS Continuum for software supply chain</h3>
+    <p>Public-preview AWS service that checks open-source packages and MCP servers before installation and blocks those it identifies as malicious (1 Dec 2026). Package evaluation is paid and limited to three AWS Regions; its minimal container runtime images are gated preview. Treat vendor-managed block decisions as one supply-chain control, not proof that an allowed artifact is safe.</p>
+    <a class="button" href="https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Blue,Secrets,Git,AppSec">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Secrets</span></div>
     <h3>Gitleaks</h3>

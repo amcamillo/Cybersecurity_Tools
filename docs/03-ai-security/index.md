@@ -122,6 +122,12 @@ permalink: /ai-security/
     <p>MIT-licensed static scanner for hidden data and suspicious chat templates in local GGUF files and Hugging Face model repositories. It does not execute the model or template. <a href="https://github.com/Root0ne/gguf-radar/releases/tag/v0.1.5">Version 0.1.5</a> expands named-template coverage and adds resource limits (30 Nov 2026). A clean result does not assess malicious weights or model behavior.</p>
     <a class="button" href="https://github.com/Root0ne/gguf-radar">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,Supply chain,MCP,Cloud,Malware">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Supply chain</span></div>
+    <h3>AWS Continuum for software supply chain</h3>
+    <p>Public-preview AWS service that checks open-source packages and MCP servers before installation and blocks those it identifies as malicious (1 Dec 2026). Package evaluation is paid and limited to three AWS Regions; its minimal container runtime images are gated preview. Treat vendor-managed block decisions as one supply-chain control, not proof that an allowed artifact is safe.</p>
+    <a class="button" href="https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="AI,Evaluation,Tool use">
     <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Evaluation</span></div>
     <h3>ViKernel Scanner</h3>
