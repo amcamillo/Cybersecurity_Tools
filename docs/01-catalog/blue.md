@@ -305,7 +305,7 @@ permalink: /catalog/blue/
   <article class="card" data-filter-item data-tags="Blue,AI security,MCP,Reference">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">AI security</span></div>
     <h3>MCP reference servers</h3>
-    <p>Official educational implementations for Model Context Protocol, not production-ready services. <a href="https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0">Version 2.6.0</a> fixes eight vulnerabilities in Git, Memory, and Fetch and completes two earlier fixes (27 Nov 2026). Upgrade to the package versions named in the release, including Filesystem 2.4.1 on Windows, and apply safeguards for the local threat model.</p>
+    <p>Official educational implementations for Model Context Protocol, not production-ready services. <a href="https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0">Version 2.7.0</a> fixes 32 security advisories (5 critical, 11 high, 9 medium, 7 low) across Git, Filesystem, Fetch, Memory, and Everything (5 Dec 2026). Upgrade to the package versions named in the release, including mcp-server-git and mcp-server-fetch 2026.12.5, Filesystem 2.4.2, and Memory 2.2.3, and apply safeguards for the local threat model.</p>
     <a class="button" href="https://github.com/modelcontextprotocol/servers">Visit source</a>
   </article>
   <article class="card" data-filter-item data-tags="Blue,AI security,MCP,Agent,Scanner">
