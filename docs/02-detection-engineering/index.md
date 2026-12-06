@@ -38,6 +38,12 @@ permalink: /detection-engineering/
     <p>Elastic's Nov 2026 collection covers coding agents, MCP servers, AI platforms, prompt credential leakage, jailbreak activity, and stolen model keys with 143 SIEM rules mapped to MITRE ATLAS and ATT&amp;CK. Source is published in the <a href="https://github.com/elastic/detection-rules">detection-rules repository</a>. The announcement applies to Elastic Cloud Serverless; hosted and self-managed 9.6 availability was expected in early December. Enable only rules supported by local telemetry, then test and tune them.</p>
     <a class="button" href="https://www.elastic.co/security-labs/blog/ai-security-detection-rules-coding-agents-mcp">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Cross-platform,Detections,AI security,Cloud,Endpoint">
+    <div class="card__meta"><span class="category-chip">Cross-platform</span><span class="category-chip">Detections</span></div>
+    <h3>Elastic prebuilt detection rules 8.19.39</h3>
+    <p>Out-of-band Elastic Security prebuilt-rule package dated 3 Dec 2026 adds 31 rules and updates 21, including coverage Elastic describes for macOS endpoint tradecraft, AWS Bedrock AgentCore abuse, Entra ID identity attacks, and agentic offensive framework activity, plus other AWS, Azure, GCP, Linux, and Citrix NetScaler detections. Enable only rules supported by local telemetry, then test and tune them.</p>
+    <a class="button" href="https://www.elastic.co/guide/en/security/current/prebuilt-rules-downloadable-updates.html">Visit source</a>
+  </article>
 </div>
 </section>
 
