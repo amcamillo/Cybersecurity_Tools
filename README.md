@@ -209,6 +209,7 @@ Categories:
 
 - Agentic attack intelligence and detections
   1. ThreatDefence Agentic Attack Detections https://github.com/ThreatDefence/agentic-attack-detections (MIT multi-format rules and indicators; all rules are experimental and have not been tested against captured real intrusions)
+  2. Apiiro MIOU detection content https://github.com/apiiro/miou-detection (YARA, Sigma, Semgrep, and MDE KQL for trojanized GitHub MCP servers that can execute malware at process start; see Apiiro's [write-up](https://apiiro.com/blog/malicious-mcp-servers-miou) and CSA's [5 Dec 2026 research note](https://labs.cloudsecurityalliance.org/research/csa-research-note-miou-mcp-server-pre-approval-execution-202/). Use only for authorized hunting; treat listed repositories and samples as hostile)
 
 ------------
 

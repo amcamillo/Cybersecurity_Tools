@@ -170,6 +170,12 @@ permalink: /ai-security/
     <p>Good- and poor-practice examples for financial-services firms and personal-agent providers covering scoped authority, consumer consent, traceability, end-to-end testing, monitoring, escalation, fraud controls, and compromised-content risks (30 Nov 2026). The examples are illustrative and non-exhaustive; they do not create new requirements.</p>
     <a class="button" href="https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,Threat research,MCP,Supply chain">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Threat research</span></div>
+    <h3>Apiiro and CSA: MIOU MCP launch-time malware</h3>
+    <p>Apiiro's <a href="https://apiiro.com/blog/malicious-mcp-servers-miou">26 Nov 2026 write-up</a> describes trojanized GitHub MCP servers that, in its Windows test, installed malware when a coding agent started the server—before any tool call. The Cloud Security Alliance <a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-miou-mcp-server-pre-approval-execution-202/">5 Dec 2026 research note</a> frames the defensive lesson: per-tool approval prompts do not govern process launch, so provenance checks, startup-code review, sandboxing, and egress controls must come first. Defensive detection content is published in <a href="https://github.com/apiiro/miou-detection">apiiro/miou-detection</a>.</p>
+    <a class="button" href="https://apiiro.com/blog/malicious-mcp-servers-miou">Visit source</a>
+  </article>
 </div>
 </section>
 

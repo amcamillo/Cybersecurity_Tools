@@ -80,6 +80,12 @@ permalink: /architecture/
     <p>NCSC guidance based on incidents observed since Sep 2026 says current agentic frameworks accelerate and scale exploitation of familiar weaknesses rather than introduce novel capabilities (24 Nov 2026). Recommended architecture and operations include accurate internet-facing asset inventory, removing unnecessary public exposure, phishing-resistant access controls, useful cross-source logging, limited external error detail, patching, API protection, least privilege, and segmentation. Treat traffic patterns as evolving signals, not durable agent fingerprints.</p>
     <a class="button" href="https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Architecture,AI,MCP,Supply chain,Sandbox">
+    <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">MCP security</span></div>
+    <h3>CSA: MIOU and MCP launch-time controls</h3>
+    <p>Cloud Security Alliance research note on Apiiro's MIOU campaign (5 Dec 2026): starting a local stdio MCP server is process execution with the user's privileges, and malware can run before <code>initialize</code>, <code>tools/list</code>, or tool-approval prompts. Architecture priorities are publisher provenance, review of startup code, OS sandboxing or separate users, and deny-by-default egress—not only prompt-level oversight or tool-definition pinning.</p>
+    <a class="button" href="https://labs.cloudsecurityalliance.org/research/csa-research-note-miou-mcp-server-pre-approval-execution-202/">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Architecture,OT,Critical infrastructure">
     <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">OT</span></div>
     <h3>CISA: Dams Sector Cybersecurity Framework guidance</h3>

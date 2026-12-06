@@ -44,6 +44,12 @@ permalink: /community-tools/
     <p>Open multi-format rules and indicators for agentic attack frameworks. All rules are experimental and have not been tested against captured real intrusions; validate locally before operational use.</p>
     <a class="button" href="https://github.com/ThreatDefence/agentic-attack-detections">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Green,Intelligence,Detection,MCP,Supply chain">
+    <div class="card__meta"><span class="team-chip team-chip--green">Green</span><span class="category-chip">Detection</span></div>
+    <h3>Apiiro MIOU detection content</h3>
+    <p>Public YARA, Sigma, Semgrep, and Microsoft Defender for Endpoint KQL content for the MIOU trojanized MCP-server operation and related Windows payload indicators, with the vendor write-up and a CSA research note on launch-time controls. Use only for authorized hunting and detection engineering; treat listed repositories and samples as hostile.</p>
+    <a class="button" href="https://github.com/apiiro/miou-detection">Visit source</a>
+  </article>
 </div>
 </section>
 
