@@ -320,5 +320,11 @@ permalink: /catalog/blue/
     <p>Apache-2.0 gateway centralizing OAuth sign-in, per-server credentials, tool-level access filters, and audit logs for Streamable HTTP MCP servers. <a href="https://downloads.apache.org/gravitino/mcp-gateway/0.1.0/">Version 0.1.0</a> is the first release (Nov 2026). The project is in beta, and its configuration and APIs may change.</p>
     <a class="button" href="https://github.com/apache/gravitino-mcp-gateway">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,AI security,MCP,Prompt injection,Scanner">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">MCP security</span></div>
+    <h3>Astera MCP Guard</h3>
+    <p>Apache-2.0 CPU-only ONNX classifiers for prompt injection and MCP tool-poisoning signals, shipped as Nano, Small, and Pro models without a PyTorch runtime. <a href="https://github.com/Astera-Labs/astera-mcp-guard/releases/tag/v1.0.0">Version 1.0.0</a> is the first public release (6 Dec 2026). Treat published benchmark figures as vendor-run, and validate thresholds and false-positive rates on local traffic before blocking.</p>
+    <a class="button" href="https://github.com/Astera-Labs/astera-mcp-guard">Visit source</a>
+  </article>
 </div>
 </section>

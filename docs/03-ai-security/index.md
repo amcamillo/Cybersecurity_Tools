@@ -176,6 +176,12 @@ permalink: /ai-security/
     <p>Apiiro's <a href="https://apiiro.com/blog/malicious-mcp-servers-miou">26 Nov 2026 write-up</a> describes trojanized GitHub MCP servers that, in its Windows test, installed malware when a coding agent started the server—before any tool call. The Cloud Security Alliance <a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-miou-mcp-server-pre-approval-execution-202/">5 Dec 2026 research note</a> frames the defensive lesson: per-tool approval prompts do not govern process launch, so provenance checks, startup-code review, sandboxing, and egress controls must come first. Defensive detection content is published in <a href="https://github.com/apiiro/miou-detection">apiiro/miou-detection</a>.</p>
     <a class="button" href="https://apiiro.com/blog/malicious-mcp-servers-miou">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,MCP,Prompt injection,Scanner">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">MCP security</span></div>
+    <h3>Astera MCP Guard 1.0.0</h3>
+    <p>Apache-2.0 CPU ONNX prompt-injection and MCP tool-poisoning guards in Nano, Small, and Pro sizes, with optional FastMCP middleware examples. <a href="https://github.com/Astera-Labs/astera-mcp-guard/releases/tag/v1.0.0">Version 1.0.0</a> is the first public release (6 Dec 2026). Treat published zero-shot benchmark figures as vendor-run, and validate thresholds and false-positive rates on local traffic before blocking.</p>
+    <a class="button" href="https://github.com/Astera-Labs/astera-mcp-guard">Visit source</a>
+  </article>
 </div>
 </section>
 
