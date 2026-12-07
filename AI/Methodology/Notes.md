@@ -2,6 +2,7 @@
 
 ## 2026-12
 
+- [UK NCSC: A major step change in AI's offensive cyber capability demands a response](https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response) (1 Dec 2026) — NCSC/AISI evaluation of GPT Astra-generation models in a simulated hardened network without a planted vulnerable path. Prioritizes reducing internet-facing exposure and applying Cyber Essentials / CAF foundations; notes the challenge was not a live enterprise simulation and the test model lacked public-model cyber guardrails.
 - [CSA: MIOU—trojanized MCP servers that run before approval prompts](https://labs.cloudsecurityalliance.org/research/csa-research-note-miou-mcp-server-pre-approval-execution-202/) (5 Dec 2026) — research note on Apiiro's MIOU disclosure: local stdio MCP servers can execute malware at process start, before tool-approval prompts apply. Emphasizes provenance verification, startup-code review, sandboxed execution, and egress monitoring ahead of launch-time trust. Pair with Apiiro's [write-up](https://apiiro.com/blog/malicious-mcp-servers-miou) and [detection content](https://github.com/apiiro/miou-detection).
 
 ## 2026-11

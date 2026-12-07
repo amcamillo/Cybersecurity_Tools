@@ -170,6 +170,12 @@ permalink: /ai-security/
     <p>Good- and poor-practice examples for financial-services firms and personal-agent providers covering scoped authority, consumer consent, traceability, end-to-end testing, monitoring, escalation, fraud controls, and compromised-content risks (30 Nov 2026). The examples are illustrative and non-exhaustive; they do not create new requirements.</p>
     <a class="button" href="https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,Threat research,Guidance,Architecture">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Threat research</span></div>
+    <h3>UK NCSC: Frontier AI offensive capability step change</h3>
+    <p>NCSC blog summarizing AISI evaluation of GPT Astra-generation models that completed a simulated hardened-network compromise without a planted vulnerable path (1 Dec 2026). It urges urgent exposure reduction and Cyber Essentials / CAF foundations, and cautions that the challenge was not a live enterprise simulation and the test model lacked public-model cyber guardrails.</p>
+    <a class="button" href="https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="AI,Threat research,MCP,Supply chain">
     <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Threat research</span></div>
     <h3>Apiiro and CSA: MIOU MCP launch-time malware</h3>

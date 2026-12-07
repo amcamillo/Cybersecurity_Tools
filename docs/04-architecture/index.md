@@ -80,6 +80,12 @@ permalink: /architecture/
     <p>NCSC guidance based on incidents observed since Sep 2026 says current agentic frameworks accelerate and scale exploitation of familiar weaknesses rather than introduce novel capabilities (24 Nov 2026). Recommended architecture and operations include accurate internet-facing asset inventory, removing unnecessary public exposure, phishing-resistant access controls, useful cross-source logging, limited external error detail, patching, API protection, least privilege, and segmentation. Treat traffic patterns as evolving signals, not durable agent fingerprints.</p>
     <a class="button" href="https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Architecture,AI,Risk,Exposure management">
+    <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">AI-enabled threats</span></div>
+    <h3>UK NCSC: Frontier AI offensive capability step change</h3>
+    <p>NCSC and AISI evaluation of GPT Astra-generation models in a simulated hardened network without a planted vulnerable path (1 Dec 2026). The post argues collective cyber risk has risen and prioritizes reducing internet-facing exposure, retiring unmaintainable legacy edge systems, and applying Cyber Essentials / CAF foundations. It states the challenge was not a live enterprise simulation and the test model lacked public-model cyber guardrails, so results are not proof that AI can reliably compromise any hardened organisation today.</p>
+    <a class="button" href="https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Architecture,AI,MCP,Supply chain,Sandbox">
     <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">MCP security</span></div>
     <h3>CSA: MIOU and MCP launch-time controls</h3>
