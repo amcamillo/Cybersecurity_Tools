@@ -86,6 +86,12 @@ permalink: /architecture/
     <p>Cloud Security Alliance research note on Apiiro's MIOU campaign (5 Dec 2026): starting a local stdio MCP server is process execution with the user's privileges, and malware can run before <code>initialize</code>, <code>tools/list</code>, or tool-approval prompts. Architecture priorities are publisher provenance, review of startup code, OS sandboxing or separate users, and deny-by-default egress—not only prompt-level oversight or tool-definition pinning.</p>
     <a class="button" href="https://labs.cloudsecurityalliance.org/research/csa-research-note-miou-mcp-server-pre-approval-execution-202/">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Architecture,AI,MCP,Policy,Agents">
+    <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">Agent tool boundary</span></div>
+    <h3>Agent Airlock policy boundary</h3>
+    <p>Open-source in-process decision layer that validates tool arguments, strips ghost parameters, and can wrap stdio MCP servers or sit in selected MCP gateways before a call reaches application code (<a href="https://github.com/sattyamjjain/agent-airlock/releases/tag/v0.16.0">v0.16.0</a>, 6 Dec 2026; <a href="https://github.com/sattyamjjain/agent-airlock/releases/tag/v0.17.0">v0.17.0</a>, 7 Dec 2026). It is not a network proxy or identity plane; prompt injection is not detected, and an empty allowlist allows every tool by default, so treat it as one contract-boundary control among identity, sandboxing, and launch-time provenance checks.</p>
+    <a class="button" href="https://github.com/sattyamjjain/agent-airlock">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Architecture,OT,Critical infrastructure">
     <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">OT</span></div>
     <h3>CISA: Dams Sector Cybersecurity Framework guidance</h3>
