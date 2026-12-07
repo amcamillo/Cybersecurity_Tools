@@ -41,7 +41,7 @@ permalink: /community-tools/
   <article class="card" data-filter-item data-tags="Green,Intelligence,Detection">
     <div class="card__meta"><span class="team-chip team-chip--green">Green</span><span class="category-chip">Detection</span></div>
     <h3>ThreatDefence Agentic Attack Detections</h3>
-    <p>Open multi-format rules and indicators for agentic attack frameworks. All rules are experimental and have not been tested against captured real intrusions; validate locally before operational use.</p>
+    <p>Open multi-format rules and indicators for agentic attack frameworks. <a href="https://github.com/ThreatDefence/agentic-attack-detections/releases/tag/v2.14.0">Version 2.14.0</a> adds MCP and AI-assistant file probe detections, MCP attack-tool protocol rules, and three-tactic-in-15-minute correlation (6 Dec 2026). All rules are experimental and have not been tested against captured real intrusions; validate locally before operational use.</p>
     <a class="button" href="https://github.com/ThreatDefence/agentic-attack-detections">Visit source</a>
   </article>
   <article class="card" data-filter-item data-tags="Green,Intelligence,Detection,MCP,Supply chain">

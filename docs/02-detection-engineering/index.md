@@ -44,6 +44,12 @@ permalink: /detection-engineering/
     <p>Out-of-band Elastic Security prebuilt-rule package dated 3 Dec 2026 adds 31 rules and updates 21, including coverage Elastic describes for macOS endpoint tradecraft, AWS Bedrock AgentCore abuse, Entra ID identity attacks, and agentic offensive framework activity, plus other AWS, Azure, GCP, Linux, and Citrix NetScaler detections. Enable only rules supported by local telemetry, then test and tune them.</p>
     <a class="button" href="https://www.elastic.co/guide/en/security/current/prebuilt-rules-downloadable-updates.html">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Cross-platform,Detections,AI security,MCP,KQL,Splunk">
+    <div class="card__meta"><span class="category-chip">Cross-platform</span><span class="category-chip">Detections</span></div>
+    <h3>ThreatDefence Agentic Attack Detections 2.14.0</h3>
+    <p>Community multi-format collection updated 6 Dec 2026 with Suricata, Zeek, Sigma, and KQL coverage for AI-assistant credential and MCP config file probes, unauthenticated MCP and model-list exposure, MCP tools/list and tools/call patterns for scanner plus exploitation tooling, and Sentinel/Splunk/Elastic correlation for three ATT&amp;CK tactics on one entity in 15 minutes. All rules are experimental and have not been tested against captured real intrusions; enable only where telemetry supports them and tune locally.</p>
+    <a class="button" href="https://github.com/ThreatDefence/agentic-attack-detections/releases/tag/v2.14.0">Visit source</a>
+  </article>
 </div>
 </section>
 
