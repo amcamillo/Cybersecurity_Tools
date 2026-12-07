@@ -86,6 +86,12 @@ permalink: /architecture/
     <p>NCSC and AISI evaluation of GPT Astra-generation models in a simulated hardened network without a planted vulnerable path (1 Dec 2026). The post argues collective cyber risk has risen and prioritizes reducing internet-facing exposure, retiring unmaintainable legacy edge systems, and applying Cyber Essentials / CAF foundations. It states the challenge was not a live enterprise simulation and the test model lacked public-model cyber guardrails, so results are not proof that AI can reliably compromise any hardened organisation today.</p>
     <a class="button" href="https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Architecture,AI,Exposure management,Detection,Incident response">
+    <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">AI-enabled threats</span></div>
+    <h3>CISA: Defending against agentic offensive frameworks</h3>
+    <p>CISA alert reporting observed AOF use across FCEB, SLTT, and critical infrastructure, naming ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI (30 Nov 2026). It states AOFs increase speed and scale rather than changing TTPs or vulnerabilities, and prioritizes reducing internet exposure, patching, phishing-resistant MFA, least privilege, segmentation, centralized logging, detections for high-volume bursts and disabled security tools, and rehearsed incident response. Canadian Centre for Cyber Security contributed.</p>
+    <a class="button" href="https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Architecture,AI,MCP,Supply chain,Sandbox">
     <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">MCP security</span></div>
     <h3>CSA: MIOU and MCP launch-time controls</h3>

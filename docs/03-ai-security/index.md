@@ -176,6 +176,12 @@ permalink: /ai-security/
     <p>NCSC blog summarizing AISI evaluation of GPT Astra-generation models that completed a simulated hardened-network compromise without a planted vulnerable path (1 Dec 2026). It urges urgent exposure reduction and Cyber Essentials / CAF foundations, and cautions that the challenge was not a live enterprise simulation and the test model lacked public-model cyber guardrails.</p>
     <a class="button" href="https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,Threat research,Guidance,Incident response">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Threat research</span></div>
+    <h3>CISA: Defending against agentic offensive frameworks</h3>
+    <p>CISA alert on observed agentic offensive framework (AOF) activity across US government and critical infrastructure, naming ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI (30 Nov 2026). Emphasizes exposure reduction, patching, phishing-resistant MFA, least privilege, segmentation, logging, and incident-response rehearsal; states AOFs increase speed and scale rather than changing TTPs.</p>
+    <a class="button" href="https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="AI,Threat research,MCP,Supply chain">
     <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Threat research</span></div>
     <h3>Apiiro and CSA: MIOU MCP launch-time malware</h3>
