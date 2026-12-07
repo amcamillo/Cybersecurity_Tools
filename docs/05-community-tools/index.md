@@ -50,6 +50,12 @@ permalink: /community-tools/
     <p>Public YARA, Sigma, Semgrep, and Microsoft Defender for Endpoint KQL content for the MIOU trojanized MCP-server operation and related Windows payload indicators, with the vendor write-up and a CSA research note on launch-time controls. Use only for authorized hunting and detection engineering; treat listed repositories and samples as hostile.</p>
     <a class="button" href="https://github.com/apiiro/miou-detection">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Green,MCP,Supply chain,CI">
+    <div class="card__meta"><span class="team-chip team-chip--green">Green</span><span class="category-chip">MCP monitoring</span></div>
+    <h3>mcpwatch</h3>
+    <p>Community Apache-2.0 project that grades official MCP registry servers daily, fingerprints reachable remote tools, and provides a local lock/check workflow for config drift. <a href="https://github.com/anardimontlv/mcpwatch/releases/tag/v0.3.5">Version 0.3.5</a> adds a Claude Code plugin and readable radar diffs (1 Dec 2026). Grades are automated signals, not audits.</p>
+    <a class="button" href="https://github.com/anardimontlv/mcpwatch">Visit source</a>
+  </article>
 </div>
 </section>
 
