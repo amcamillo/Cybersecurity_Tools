@@ -46,9 +46,9 @@ permalink: /detection-engineering/
   </article>
   <article class="card" data-filter-item data-tags="Cross-platform,Detections,AI security,MCP,KQL,Splunk">
     <div class="card__meta"><span class="category-chip">Cross-platform</span><span class="category-chip">Detections</span></div>
-    <h3>ThreatDefence Agentic Attack Detections 2.14.0</h3>
-    <p>Community multi-format collection updated 6 Dec 2026 with Suricata, Zeek, Sigma, and KQL coverage for AI-assistant credential and MCP config file probes, unauthenticated MCP and model-list exposure, MCP tools/list and tools/call patterns for scanner plus exploitation tooling, and Sentinel/Splunk/Elastic correlation for three ATT&amp;CK tactics on one entity in 15 minutes. All rules are experimental and have not been tested against captured real intrusions; enable only where telemetry supports them and tune locally.</p>
-    <a class="button" href="https://github.com/ThreatDefence/agentic-attack-detections/releases/tag/v2.14.0">Visit source</a>
+    <h3>ThreatDefence Agentic Attack Detections 2.15.0</h3>
+    <p>Community multi-format collection updated 8 Dec 2026 with decoy plant/remove tooling and matching Sentinel, Splunk, and Elastic rules for honey identities, cloud resources, and canary secrets; CloudWatch Logs Insights queries, metric filters, and alarms generated from Sigma; and Suricata rules for ARTEX Global Edition and Strix model request markers where TLS is inspected. All rules are experimental and have not been tested against captured real intrusions; enable only where telemetry supports them and tune locally.</p>
+    <a class="button" href="https://github.com/ThreatDefence/agentic-attack-detections/releases/tag/v2.15.0">Visit source</a>
   </article>
 </div>
 </section>

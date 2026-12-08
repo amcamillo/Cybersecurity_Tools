@@ -47,7 +47,7 @@ permalink: /catalog/green/
   <article class="card" data-filter-item data-tags="Green,Intelligence,Detection">
     <div class="card__meta"><span class="team-chip team-chip--green">Green</span><span class="category-chip">Detection</span></div>
     <h3>ThreatDefence Agentic Attack Detections</h3>
-    <p>MIT-licensed rules and sourced indicators for agentic attack frameworks in formats including KQL, Sigma, Suricata, Zeek, YARA, STIX, Splunk, Elastic, and WAF rules. <a href="https://github.com/ThreatDefence/agentic-attack-detections/releases/tag/v2.14.0">Version 2.14.0</a> adds MCP and AI-assistant file probe detections, MCP attack-tool protocol rules independent of server name, and three-tactic-in-15-minute correlation searches (6 Dec 2026). The maintainers label every rule experimental and report no testing against captured real intrusions.</p>
+    <p>MIT-licensed rules and sourced indicators for agentic attack frameworks in formats including KQL, Sigma, Suricata, Zeek, YARA, STIX, Splunk, Elastic, and WAF rules. <a href="https://github.com/ThreatDefence/agentic-attack-detections/releases/tag/v2.15.0">Version 2.15.0</a> adds decoy assets matched by Sentinel, Splunk, and Elastic rules, CloudWatch Logs Insights conversions, and Suricata coverage for ARTEX Global Edition and Strix model traffic (8 Dec 2026). The maintainers label every rule experimental and report no testing against captured real intrusions.</p>
     <a class="button" href="https://github.com/ThreatDefence/agentic-attack-detections">Visit source</a>
   </article>
 </div>
