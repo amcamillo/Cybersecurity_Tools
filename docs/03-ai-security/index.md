@@ -196,8 +196,8 @@ permalink: /ai-security/
   </article>
   <article class="card" data-filter-item data-tags="AI,MCP,Policy,Sandbox,Agents">
     <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Agent security</span></div>
-    <h3>Agent Airlock 0.17</h3>
-    <p>Apache-2.0 in-process contract layer for agent tool calls with strict argument validation, ghost-argument stripping, optional egress and sandbox gates, and MCP guards. <a href="https://github.com/sattyamjjain/agent-airlock/releases/tag/v0.16.0">Version 0.16.0</a> places decisions in front of stdio MCP servers and several gateways (6 Dec 2026); <a href="https://github.com/sattyamjjain/agent-airlock/releases/tag/v0.17.0">0.17.0</a> adds Agent Skills scanning and policy-gap red-teaming of your own tools (7 Dec 2026). It does not detect prompt injection; an empty allowlist allows every tool by default. Use red-team mode only against tools you own or are authorized to test.</p>
+    <h3>Agent Airlock 0.18</h3>
+    <p>Apache-2.0 in-process contract layer for agent tool calls with strict argument validation, ghost-argument stripping, optional egress and sandbox gates, and MCP guards. <a href="https://github.com/sattyamjjain/agent-airlock/releases/tag/v0.16.0">Version 0.16.0</a> places decisions in front of stdio MCP servers and several gateways (6 Dec 2026); <a href="https://github.com/sattyamjjain/agent-airlock/releases/tag/v0.17.0">0.17.0</a> adds Agent Skills scanning and policy-gap red-teaming of your own tools (7 Dec 2026); <a href="https://github.com/sattyamjjain/agent-airlock/releases/tag/v0.18.0">0.18.0</a> adds framework adapters, multi-language clients, <code>hook-lint</code>, and more coding-agent hosts (7 Dec 2026). It does not detect prompt injection; an empty allowlist allows every tool by default. Use red-team mode only against tools you own or are authorized to test.</p>
     <a class="button" href="https://github.com/sattyamjjain/agent-airlock">Visit source</a>
   </article>
   <article class="card" data-filter-item data-tags="AI,MCP,Supply chain,CI">
