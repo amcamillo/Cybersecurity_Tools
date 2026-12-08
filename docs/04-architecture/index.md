@@ -104,6 +104,12 @@ permalink: /architecture/
     <p>Open-source in-process decision layer that validates tool arguments, strips ghost parameters, and can wrap stdio MCP servers or sit in selected MCP gateways before a call reaches application code (<a href="https://github.com/sattyamjjain/agent-airlock/releases/tag/v0.16.0">v0.16.0</a>, 6 Dec 2026; <a href="https://github.com/sattyamjjain/agent-airlock/releases/tag/v0.17.0">v0.17.0</a>, 7 Dec 2026). It is not a network proxy or identity plane; prompt injection is not detected, and an empty allowlist allows every tool by default, so treat it as one contract-boundary control among identity, sandboxing, and launch-time provenance checks.</p>
     <a class="button" href="https://github.com/sattyamjjain/agent-airlock">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Architecture,AI,MCP,Policy,Gateway,Audit">
+    <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">MCP gateway</span></div>
+    <h3>MCP Bulwark enforcement plane</h3>
+    <p>Open-source gateway architecture that places pinning, analyzers, argument policy, secret redaction, and tamper-evident audit in front of one or more MCP servers (<a href="https://github.com/1337-llama/Robust-MCP-Bulwark/releases/tag/v0.2.0">v0.2.0</a>, 8 Dec 2026). Multi-server <code>serve</code> routes by server-id prefixes and can refuse egress after a session touches both private data and untrusted content. Default <code>warn</code> mode records without blocking; treat it as one enforcement plane beside identity, sandboxing, and launch-time provenance, and move to <code>enforce</code> only after local policy review.</p>
+    <a class="button" href="https://github.com/1337-llama/Robust-MCP-Bulwark">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Architecture,OT,Critical infrastructure">
     <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">OT</span></div>
     <h3>CISA: Dams Sector Cybersecurity Framework guidance</h3>

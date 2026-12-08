@@ -338,5 +338,11 @@ permalink: /catalog/blue/
     <p>Apache-2.0 read-only scanner for MCP client configs and daily registry tool-fingerprint drift checks that can fail CI when pinned tools change. <a href="https://github.com/anardimontlv/mcpwatch/releases/tag/v0.3.5">Version 0.3.5</a> adds a Claude Code plugin and readable radar diffs (1 Dec 2026). It never runs third-party server code; grades are automated signals, not audits, and package-based servers are not tool-fingerprinted.</p>
     <a class="button" href="https://github.com/anardimontlv/mcpwatch">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,AI security,MCP,Policy,Gateway,Audit">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">MCP security</span></div>
+    <h3>MCP Bulwark</h3>
+    <p>Apache-2.0 gateway that sits between an agent and MCP tools: pins and diffs tool definitions, runs analyzers for poisoned text and rug pulls, enforces argument policy, redacts secrets, and writes a hash-chained audit log. <a href="https://github.com/1337-llama/Robust-MCP-Bulwark/releases/tag/v0.2.0">Version 0.2.0</a> adds multi-server <code>serve</code>, cross-server taint containment, an approval broker, Streamable HTTP upstreams, and signed demo archives with SBOMs (8 Dec 2026). Default <code>warn</code> mode does not block calls; analyzer rules are patterns that rephrased attacks can miss, so validate policy under <code>enforce</code> before relying on it.</p>
+    <a class="button" href="https://github.com/1337-llama/Robust-MCP-Bulwark">Visit source</a>
+  </article>
 </div>
 </section>
