@@ -218,6 +218,12 @@ permalink: /catalog/blue/
     <p>Apache-2.0 static capability-analysis engine designed for hostile binaries, scripts, packages, documents, and other artifacts. <a href="https://github.com/atomdrift-project/cleave/releases/tag/v3.2.0">Version 3.2.0</a> adds separate GGUF model metadata and trailing-byte inspection, raw-deflate scanning, and .NET BinaryFormatter extraction (28 Nov 2026). Its rules are heuristic; validate findings and use normal malware-handling isolation.</p>
     <a class="button" href="https://github.com/atomdrift-project/cleave">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,Malware,Static analysis,AI security">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Static analysis</span></div>
+    <h3>zword</h3>
+    <p>Apache-2.0 Rust reverse-engineering engine built for AI agents. The CLI and MCP server read executables, libraries, firmware, and app packages and decompile to typed C pseudocode; an emulator is available, and the live debugger and patch writer are off by default. It is a self-described 0.1.0 preview with no published releases. A hostile sample can carry prompt-injection text into the agent, so leave the debugger and patch tools off and analyse unknown samples in a disposable environment with no network.</p>
+    <a class="button" href="https://github.com/sai2fast/zword">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Blue,AI security,Malware,Supply chain,Model security,Static analysis">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Model security</span></div>
     <h3>GGUF Radar</h3>
