@@ -299,7 +299,7 @@ permalink: /catalog/blue/
   <article class="card" data-filter-item data-tags="Blue,AI security,SOC,Automation">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">AI security</span></div>
     <h3>Vigil SOC</h3>
-    <p>Apache-2.0 agentic SOC orchestrator for triage, investigation, hunting, and approved response through existing tools. It is not a SIEM or log store. <a href="https://github.com/Vigil-SOC/vigil/releases/tag/v1.2.0">Version 1.2.0</a> adds response and posture-analysis workflows (27 Nov 2026). Pin a stable release, constrain MCP and model access, and retain human approval for external actions.</p>
+    <p>Apache-2.0 agentic SOC orchestrator for triage, investigation, hunting, and approved response through existing tools. It is not a SIEM or log store. <a href="https://github.com/Vigil-SOC/vigil/releases/tag/v1.3.0">Version 1.3.0</a> adds second instances of the same integration, investigate conclude/blocked_attempt/resolved case flows, by-layer posture evaluation with compare/history over REST and MCP, and a MITRE detection-evaluation skill (8 Dec 2026). Pin a stable release, constrain MCP and model access, and retain human approval for external actions.</p>
     <a class="button" href="https://github.com/Vigil-SOC/vigil">Visit source</a>
   </article>
   <article class="card" data-filter-item data-tags="Blue,AI security,MCP,Reference">
