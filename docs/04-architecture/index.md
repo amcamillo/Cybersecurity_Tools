@@ -92,6 +92,12 @@ permalink: /architecture/
     <p>CISA alert reporting observed AOF use across FCEB, SLTT, and critical infrastructure, naming ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI (30 Nov 2026). It states AOFs increase speed and scale rather than changing TTPs or vulnerabilities, and prioritizes reducing internet exposure, patching, phishing-resistant MFA, least privilege, segmentation, centralized logging, detections for high-volume bursts and disabled security tools, and rehearsed incident response. Canadian Centre for Cyber Security contributed.</p>
     <a class="button" href="https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Architecture,AI,Exposure management,Detection,Incident response">
+    <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">AI-enabled threats</span></div>
+    <h3>FBI IC3: Super Intelligence automated attacks PSA</h3>
+    <p>FBI PSA I-120526-PSA on SI-enabled agentic attacks (ARTEX and similar) against US government and private-sector entities (5 Dec 2026). Architecture priorities include shrinking internet-facing attack surface, replacing long-lived machine credentials with short-lived scoped tokens, enabling automatic credential revocation and host isolation, rate-limiting high-impact APIs, and requiring human validation before systems that ingest untrusted content can change records, payments, or settings. Treat published addresses as historically observed and corroborate before blocking; pair detections with <a href="https://github.com/ThreatDefence/agentic-attack-detections/releases/tag/v2.15.1">ThreatDefence v2.15.1</a>.</p>
+    <a class="button" href="https://www.ic3.gov/PSA/2026/PSA261205">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Architecture,AI,MCP,Supply chain,Sandbox">
     <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">MCP security</span></div>
     <h3>CSA: MIOU and MCP launch-time controls</h3>

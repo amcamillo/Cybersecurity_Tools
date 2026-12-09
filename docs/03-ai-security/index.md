@@ -182,6 +182,12 @@ permalink: /ai-security/
     <p>CISA alert on observed agentic offensive framework (AOF) activity across US government and critical infrastructure, naming ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI (30 Nov 2026). Emphasizes exposure reduction, patching, phishing-resistant MFA, least privilege, segmentation, logging, and incident-response rehearsal; states AOFs increase speed and scale rather than changing TTPs.</p>
     <a class="button" href="https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,Threat research,Guidance,Incident response">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Threat research</span></div>
+    <h3>FBI IC3: Super Intelligence automated attacks PSA</h3>
+    <p>FBI Public Service Announcement I-120526-PSA updates TTPs and indicators for SI-enabled agentic attacks using ARTEX and similar frameworks against government and private-sector targets (5 Dec 2026). Includes example user agent <code>artex-auth-pentest</code> and a large address list the FBI warns may be cloud-hosted and reassigned. Prioritizes reducing internet exposure, short-lived machine credentials, automatic containment for credential and host isolation, and human approval before untrusted content can trigger high-impact actions. Defensive packaging of the PSA indicators appears in <a href="https://github.com/ThreatDefence/agentic-attack-detections/releases/tag/v2.15.1">ThreatDefence v2.15.1</a>.</p>
+    <a class="button" href="https://www.ic3.gov/PSA/2026/PSA261205">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="AI,Threat research,MCP,Supply chain">
     <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Threat research</span></div>
     <h3>Apiiro and CSA: MIOU MCP launch-time malware</h3>
