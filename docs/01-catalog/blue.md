@@ -125,7 +125,7 @@ permalink: /catalog/blue/
   <article class="card" data-filter-item data-tags="Blue,DFIR">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">DFIR</span></div>
     <h3>Hayabusa</h3>
-    <p>AGPL-3.0 Sigma-based threat hunting and fast forensics timeline generator for Windows event logs; its detection rules use DRL 1.1. <a href="https://github.com/Yamato-Security/hayabusa/releases/tag/v4.5.1">Version 4.5.1</a> restores high-severity audit-policy detections by rendering binary GUIDs with braces and fixes large event-array indexing (2 Dec 2026). <a href="https://github.com/Yamato-Security/hayabusa/releases/tag/v4.5.0">Version 4.5.0</a> fixed silent skips of valid EVTX records (27 Nov 2026).</p>
+    <p>Reciprocal Public License 1.5 (as of <a href="https://github.com/Yamato-Security/hayabusa/releases/tag/v4.5.2">v4.5.2</a>) Sigma-based threat hunting and fast forensics timeline generator for Windows event logs; its detection rules use DRL 1.1. Version 4.5.2 escapes HTML-report metadata, validates link destinations, and speeds literal and wildcard rule matching (8 Dec 2026)—regenerate HTML reports built with third-party rule packs. <a href="https://github.com/Yamato-Security/hayabusa/releases/tag/v4.5.1">Version 4.5.1</a> restored high-severity audit-policy detections by rendering binary GUIDs with braces and fixed large event-array indexing (2 Dec 2026).</p>
     <a class="button" href="https://github.com/Yamato-Security/hayabusa">Visit source</a>
   </article>
   <article class="card" data-filter-item data-tags="Blue,Password">

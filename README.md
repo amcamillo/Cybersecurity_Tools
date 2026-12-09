@@ -137,7 +137,7 @@ Categories:
   1. Shirudo https://github.com/shirudo-dev/shirudo (BSD-2-Clause pre-release eBPF security platform from OpenAI and Cisco for signed live mitigations and TPM-measured verification; production targets currently require its kernel patches, signed-loader ABI, and TPM 2.0, and vendor demonstrations are not independent validation)
 
 - Windows DFIR
-  1. Hayabusa https://github.com/Yamato-Security/hayabusa (AGPL-3.0 Sigma-based threat hunting and forensics timeline generator for Windows event logs; detection rules use DRL 1.1. [v4.5.1](https://github.com/Yamato-Security/hayabusa/releases/tag/v4.5.1) restores high-severity audit-policy detections by rendering binary GUIDs with braces and fixes large event-array indexing (2 Dec 2026); [v4.5.0](https://github.com/Yamato-Security/hayabusa/releases/tag/v4.5.0) fixed silent skips of valid EVTX records)
+  1. Hayabusa https://github.com/Yamato-Security/hayabusa (Reciprocal Public License 1.5 as of [v4.5.2](https://github.com/Yamato-Security/hayabusa/releases/tag/v4.5.2); Sigma-based threat hunting and forensics timeline generator for Windows event logs; detection rules use DRL 1.1. v4.5.2 escapes HTML-report metadata, validates link destinations, and speeds literal/wildcard rule matching (8 Dec 2026)—regenerate third-party-pack HTML reports with this release; [v4.5.1](https://github.com/Yamato-Security/hayabusa/releases/tag/v4.5.1) restored high-severity audit-policy detections by rendering binary GUIDs with braces and fixed large event-array indexing (2 Dec 2026))
 
 - Linux DFIR
   1. Iwatobi https://github.com/Yamato-Security/iwatobi (AGPL-3.0 native Sigma scanner and timeline generator for Linux text logs; first release Oct 2026, validate in your environment)
