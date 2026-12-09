@@ -128,6 +128,12 @@ permalink: /ai-security/
     <p>Public-preview AWS service that checks open-source packages and MCP servers before installation and blocks those it identifies as malicious (1 Dec 2026). Package evaluation is paid and limited to three AWS Regions; its minimal container runtime images are gated preview. Treat vendor-managed block decisions as one supply-chain control, not proof that an allowed artifact is safe.</p>
     <a class="button" href="https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,Supply chain,MCP,Malware">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Supply chain</span></div>
+    <h3>JetStream Verified MCP Catalog</h3>
+    <p>Free commercial catalog of hardened, signed MCP server container images launched 9 Dec 2026, with per-image fixed-vs-open vulnerability counts and SBOMs. JetStream states it rebuilds upstream servers on a hardened base without changing vendor application code, and that company-email registration is required to download. Treat published vulnerability counts and the vendor's 96% scan claim as vendor-reported, verify signatures and provenance locally, and do not treat a catalog entry as proof the server is safe to run.</p>
+    <a class="button" href="https://jetstream.security/verified-mcp-catalog-listing/">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="AI,Evaluation,Tool use">
     <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Evaluation</span></div>
     <h3>ViKernel Scanner</h3>

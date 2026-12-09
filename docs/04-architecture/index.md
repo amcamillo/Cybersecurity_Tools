@@ -98,6 +98,12 @@ permalink: /architecture/
     <p>FBI PSA I-120526-PSA on SI-enabled agentic attacks (ARTEX and similar) against US government and private-sector entities (5 Dec 2026). Architecture priorities include shrinking internet-facing attack surface, replacing long-lived machine credentials with short-lived scoped tokens, enabling automatic credential revocation and host isolation, rate-limiting high-impact APIs, and requiring human validation before systems that ingest untrusted content can change records, payments, or settings. Treat published addresses as historically observed and corroborate before blocking; pair detections with <a href="https://github.com/ThreatDefence/agentic-attack-detections/releases/tag/v2.15.1">ThreatDefence v2.15.1</a>.</p>
     <a class="button" href="https://www.ic3.gov/PSA/2026/PSA261205">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Architecture,AI,MCP,Supply chain">
+    <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">MCP supply chain</span></div>
+    <h3>JetStream Verified MCP Catalog</h3>
+    <p>Commercial free-to-browse catalog of hardened, signed MCP server images with SBOM and fixed-vs-open vulnerability reporting (9 Dec 2026). JetStream describes rebuilding upstream community and vendor servers on a hardened base without modifying application code; downloads require company-email registration. Use it as one supply-chain input beside provenance checks, sandboxing, and runtime tool policy—not as a certification that a server is safe.</p>
+    <a class="button" href="https://jetstream.security/verified-mcp-catalog-listing/">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Architecture,AI,MCP,Supply chain,Sandbox">
     <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">MCP security</span></div>
     <h3>CSA: MIOU and MCP launch-time controls</h3>
