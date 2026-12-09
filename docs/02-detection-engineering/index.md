@@ -46,9 +46,9 @@ permalink: /detection-engineering/
   </article>
   <article class="card" data-filter-item data-tags="Cross-platform,Detections,AI security,MCP,KQL,Splunk">
     <div class="card__meta"><span class="category-chip">Cross-platform</span><span class="category-chip">Detections</span></div>
-    <h3>ThreatDefence Agentic Attack Detections 2.15.0</h3>
-    <p>Community multi-format collection updated 8 Dec 2026 with decoy plant/remove tooling and matching Sentinel, Splunk, and Elastic rules for honey identities, cloud resources, and canary secrets; CloudWatch Logs Insights queries, metric filters, and alarms generated from Sigma; and Suricata rules for ARTEX Global Edition and Strix model request markers where TLS is inspected. All rules are experimental and have not been tested against captured real intrusions; enable only where telemetry supports them and tune locally.</p>
-    <a class="button" href="https://github.com/ThreatDefence/agentic-attack-detections/releases/tag/v2.15.0">Visit source</a>
+    <h3>ThreatDefence Agentic Attack Detections 2.15.1</h3>
+    <p>Community multi-format collection updated 9 Dec 2026 with FBI PSA I-120526-PSA addresses and the example user agent <code>artex-auth-pentest</code> across indicators, feeds, Suricata, Zeek, Sentinel, Elastic, Splunk, and WAF rules (corroborate cloud-hosted addresses before blocking). <a href="https://github.com/ThreatDefence/agentic-attack-detections/releases/tag/v2.15.0">Version 2.15.0</a> added decoy plant/remove tooling and matching Sentinel, Splunk, and Elastic rules for honey identities, cloud resources, and canary secrets; CloudWatch Logs Insights queries, metric filters, and alarms generated from Sigma; and Suricata rules for ARTEX Global Edition and Strix model request markers where TLS is inspected. All rules are experimental and have not been tested against captured real intrusions; enable only where telemetry supports them and tune locally.</p>
+    <a class="button" href="https://github.com/ThreatDefence/agentic-attack-detections/releases/tag/v2.15.1">Visit source</a>
   </article>
 </div>
 </section>

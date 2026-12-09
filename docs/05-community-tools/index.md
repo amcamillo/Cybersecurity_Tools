@@ -41,7 +41,7 @@ permalink: /community-tools/
   <article class="card" data-filter-item data-tags="Green,Intelligence,Detection">
     <div class="card__meta"><span class="team-chip team-chip--green">Green</span><span class="category-chip">Detection</span></div>
     <h3>ThreatDefence Agentic Attack Detections</h3>
-    <p>Open multi-format rules and indicators for agentic attack frameworks. <a href="https://github.com/ThreatDefence/agentic-attack-detections/releases/tag/v2.15.0">Version 2.15.0</a> adds decoy assets with Sentinel/Splunk/Elastic rules, CloudWatch Logs conversions, and Suricata coverage for ARTEX Global Edition and Strix model traffic (8 Dec 2026). All rules are experimental and have not been tested against captured real intrusions; validate locally before operational use.</p>
+    <p>Open multi-format rules and indicators for agentic attack frameworks. <a href="https://github.com/ThreatDefence/agentic-attack-detections/releases/tag/v2.15.1">Version 2.15.1</a> adds FBI PSA I-120526-PSA addresses and the example user agent <code>artex-auth-pentest</code> (9 Dec 2026; corroborate cloud-hosted addresses before blocking). <a href="https://github.com/ThreatDefence/agentic-attack-detections/releases/tag/v2.15.0">Version 2.15.0</a> added decoy assets with Sentinel/Splunk/Elastic rules, CloudWatch Logs conversions, and Suricata coverage for ARTEX Global Edition and Strix model traffic (8 Dec 2026). All rules are experimental and have not been tested against captured real intrusions; validate locally before operational use.</p>
     <a class="button" href="https://github.com/ThreatDefence/agentic-attack-detections">Visit source</a>
   </article>
   <article class="card" data-filter-item data-tags="Green,Intelligence,Detection,MCP,Supply chain">
