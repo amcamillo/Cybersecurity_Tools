@@ -206,7 +206,7 @@ Categories:
 
 👩‍💻 Open Source
 - Threat intelligence and community sharing
-  1. MISP https://www.misp-project.org/ (2.5.52 is a major security release requiring Python 3.11+; [Modules 3.1.6](https://github.com/MISP/misp-modules/releases/tag/v3.1.6) adds cloud and identity audit-log importers, background intelligence gathering, and WARC/WACZ/HAR evidence import—review integration configuration and validate imported mappings and provenance)
+  1. MISP https://www.misp-project.org/ ([2.5.54](https://github.com/MISP/MISP/releases/tag/v2.5.54) is a security release with 41 fixes, including high-severity SQLi, misp-docker RCE via sync settings, simdjson_plus memory corruption, read-only API-key account takeover when email password reset is enabled, and protected-event signature issues (7 Dec 2026)—read the upgrade notes before updating; [Modules 3.1.7](https://github.com/MISP/misp-modules/releases/tag/v3.1.7) adds 20 workflow actions for orchestration/response plus local Ollama/LibreTranslate/CyberChef/SpamAssassin/LOLDrivers processing and broader enrichment (9 Dec 2026)—review integration configuration and validate imported mappings and provenance)
 
 - OSINT dashboards
   1. Crucix https://github.com/calesthio/Crucix (local research only; no auth by default, bind to 127.0.0.1)
