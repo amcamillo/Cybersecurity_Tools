@@ -194,6 +194,12 @@ permalink: /ai-security/
     <p>FBI Public Service Announcement I-120526-PSA updates TTPs and indicators for SI-enabled agentic attacks using ARTEX and similar frameworks against government and private-sector targets (5 Dec 2026). Includes example user agent <code>artex-auth-pentest</code> and a large address list the FBI warns may be cloud-hosted and reassigned. Prioritizes reducing internet exposure, short-lived machine credentials, automatic containment for credential and host isolation, and human approval before untrusted content can trigger high-impact actions. Defensive packaging of the PSA indicators appears in <a href="https://github.com/ThreatDefence/agentic-attack-detections/releases/tag/v2.15.1">ThreatDefence v2.15.1</a>.</p>
     <a class="button" href="https://www.ic3.gov/PSA/2026/PSA261205">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,Methodology,Guidance,Architecture,Governance">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Methodology</span></div>
+    <h3>UK AISI: Frontier AI technical best practices</h3>
+    <p>AI Security Institute discussion drafts on monitoring high-risk internal deployments, transparency on AI R&amp;D automation, and risk documentation for high-stakes activities (10 Dec 2026). Each practice asks for testable safety claims, evidence with independent verification, and appropriate transparency. AISI states the drafts alone do not manage all frontier-AI risk or certify a developer as safe. Linked PDFs cover <a href="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e7d6b797ca98761b3_Technical_Best_Practice_for_Monitoring_of_Frontier_AI_Systems.pdf">monitoring</a>, <a href="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e77a06ee974ed4f01_Technical_Best_Practice_for_Transparency_into_AI_RD_Automation.pdf">R&amp;D transparency</a>, and <a href="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e162c7ab68174a9b1_Technical_Best_Practice_for_Risk_Documentation_of_High_Stakes_Frontier_AI_Activities.pdf">risk documentation</a>.</p>
+    <a class="button" href="https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="AI,Threat research,MCP,Supply chain">
     <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Threat research</span></div>
     <h3>Apiiro and CSA: MIOU MCP launch-time malware</h3>
