@@ -160,8 +160,8 @@ permalink: /ai-security/
   </article>
   <article class="card" data-filter-item data-tags="AI,MCP,Agent,Skill,Scanner">
     <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Security testing</span></div>
-    <h3>Tencent AI-Infra-Guard 4.6.12</h3>
-    <p>Apache-2.0 assessment suite for MCP servers, agent skills, prompts, models, and running agents. <a href="https://github.com/Tencent/AI-Infra-Guard/releases/tag/v4.6.12">Version 4.6.12</a> adds sandboxed repository tools and profiling for Agent-Scan, semantic slicing for Skill-Scan, and cross-server MCP tool-shadowing detection (26 Nov 2026). Use live testing only on authorized systems, protect data sent to configured models, review the repository's attribution notice, and validate model-assisted findings.</p>
+    <h3>Tencent AI-Infra-Guard 4.6.14</h3>
+    <p>Apache-2.0 assessment suite for MCP servers, agent skills, prompts, models, and running agents. <a href="https://github.com/Tencent/AI-Infra-Guard/releases/tag/v4.6.12">Version 4.6.12</a> adds sandboxed repository tools and profiling for Agent-Scan, semantic slicing for Skill-Scan, and cross-server MCP tool-shadowing detection (26 Nov 2026). <a href="https://github.com/Tencent/AI-Infra-Guard/releases/tag/v4.6.14">Version 4.6.14</a> fixes CVE-rule accuracy (including rejected and cross-product IDs), MCP-Scan pagination via <code>next_cursor</code>, and related scanner reliability (10 Dec 2026). Use live testing only on authorized systems, protect data sent to configured models, review the repository's attribution notice, and validate model-assisted findings.</p>
     <a class="button" href="https://github.com/Tencent/AI-Infra-Guard">Visit source</a>
   </article>
   <article class="card" data-filter-item data-tags="AI,MCP,Identity,Access control,Audit">
