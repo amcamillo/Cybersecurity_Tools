@@ -149,7 +149,7 @@ permalink: /catalog/blue/
   <article class="card" data-filter-item data-tags="Blue,AI security,Detection">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">AI security</span></div>
     <h3>Cisco Project Quarry</h3>
-    <p>Apache-2.0 detection language and runtime for rules over agent messages, tool calls, results, and event order. The project is in alpha.</p>
+    <p>Apache-2.0 detection language and runtime for rules over agent messages, tool calls, results, and event order. <a href="https://github.com/cisco-ai-defense/project-quarry/releases/tag/0.2.0">Version 0.2.0</a> adds external-memory detection through declared inputs, core and community rule packs, and span matching with source offsets (12 Dec 2026). Recompile saved policies when upgrading from 0.1.1.</p>
     <a class="button" href="https://github.com/cisco-ai-defense/project-quarry">Visit source</a>
   </article>
   <article class="card" data-filter-item data-tags="Blue,AI security,Evaluation,DFIR,AppSec">
