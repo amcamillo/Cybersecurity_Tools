@@ -221,7 +221,7 @@ permalink: /catalog/blue/
   <article class="card" data-filter-item data-tags="Blue,Malware,Static analysis,AI security">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Static analysis</span></div>
     <h3>zword</h3>
-    <p>Apache-2.0 Rust reverse-engineering engine built for AI agents. The CLI and MCP server read executables, libraries, firmware, and app packages and decompile to typed C pseudocode; an emulator is available, and the live debugger and patch writer are off by default. It is a self-described 0.1.0 preview with no published releases. A hostile sample can carry prompt-injection text into the agent, so leave the debugger and patch tools off and analyse unknown samples in a disposable environment with no network.</p>
+    <p>Apache-2.0 Rust reverse-engineering engine built for AI agents. The CLI and MCP server read executables, libraries, firmware, and app packages and decompile to typed C pseudocode; an emulator is available, and the live debugger and patch writer are off by default. <a href="https://github.com/sai2fast/zword/releases/tag/v0.2.2">Version 0.2.2</a> (13 Dec 2026) improves Apple ARM, Windows x64, and ARM firmware whole-binary results, adds local MCP sessions shared by the same user, and includes an unsigned Windows GUI preview. A hostile sample can carry prompt-injection text into the agent, so leave the debugger and patch tools off and analyse unknown samples in a disposable environment with no network.</p>
     <a class="button" href="https://github.com/sai2fast/zword">Visit source</a>
   </article>
   <article class="card" data-filter-item data-tags="Blue,AI security,Malware,Supply chain,Model security,Static analysis">
