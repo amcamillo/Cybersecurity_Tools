@@ -200,6 +200,12 @@ permalink: /ai-security/
     <p>AI Security Institute discussion drafts on monitoring high-risk internal deployments, transparency on AI R&amp;D automation, and risk documentation for high-stakes activities (10 Dec 2026). Each practice asks for testable safety claims, evidence with independent verification, and appropriate transparency. AISI states the drafts alone do not manage all frontier-AI risk or certify a developer as safe. Linked PDFs cover <a href="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e7d6b797ca98761b3_Technical_Best_Practice_for_Monitoring_of_Frontier_AI_Systems.pdf">monitoring</a>, <a href="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e77a06ee974ed4f01_Technical_Best_Practice_for_Transparency_into_AI_RD_Automation.pdf">R&amp;D transparency</a>, and <a href="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e162c7ab68174a9b1_Technical_Best_Practice_for_Risk_Documentation_of_High_Stakes_Frontier_AI_Activities.pdf">risk documentation</a>.</p>
     <a class="button" href="https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,Methodology,Guidance,Architecture,Governance,Standard">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Methodology</span></div>
+    <h3>NIST IR 8605: Control overlays for SI systems</h3>
+    <p>Initial public drafts (11 Dec 2026) of Control Overlays for SI Systems (COSIS). <a href="https://doi.org/10.6028/NIST.IR.8605.ipd">IR 8605</a> is the overview and methodology (scope, notional risk assessment, risk-to-control mapping, tailoring, continuous maintenance). <a href="https://doi.org/10.6028/NIST.IR.8605A.ipd">IR 8605A</a> proposes a starting set of SP 800-53 controls for predictive SI systems. Comment period through 12 Feb 2027; these are drafts, not final standards. NIST plans further volumes in 2027 for generative, agentic, and secure-development overlays.</p>
+    <a class="button" href="https://www.nist.gov/news-events/news/2026/12/control-overlays-si-systems-nist-invites-public-comment-new-ir-8605-series">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="AI,Threat research,MCP,Supply chain">
     <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Threat research</span></div>
     <h3>Apiiro and CSA: MIOU MCP launch-time malware</h3>
