@@ -206,6 +206,12 @@ permalink: /ai-security/
     <p>Initial public drafts (11 Dec 2026) of Control Overlays for SI Systems (COSIS). <a href="https://doi.org/10.6028/NIST.IR.8605.ipd">IR 8605</a> is the overview and methodology (scope, notional risk assessment, risk-to-control mapping, tailoring, continuous maintenance). <a href="https://doi.org/10.6028/NIST.IR.8605A.ipd">IR 8605A</a> proposes a starting set of SP 800-53 controls for predictive SI systems. Comment period through 12 Feb 2027; these are drafts, not final standards. NIST plans further volumes in 2027 for generative, agentic, and secure-development overlays.</p>
     <a class="button" href="https://www.nist.gov/news-events/news/2026/12/control-overlays-si-systems-nist-invites-public-comment-new-ir-8605-series">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,Methodology,Guidance,Architecture,Governance">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Methodology</span></div>
+    <h3>CISA: Careful Adoption of Agentic AI Services</h3>
+    <p>Joint ASD's ACSC, CISA, NSA, and international-partner guidance for designing, deploying, and operating agentic SI systems (originally 1 May 2026; revised 11 Dec 2026). It sets out a risk taxonomy covering privilege, identity, design, behavioral, structural, and accountability vulnerabilities, with layered defenses, governance, monitoring, and human oversight. The 11 Dec revision defines the system's harness and folds harness-specific considerations into the recommendations, treats managed service providers as a security-critical dependency because they operate agents on behalf of organizations, and adds a vendor-neutral defense-in-depth case study.</p>
+    <a class="button" href="https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="AI,Threat research,MCP,Supply chain">
     <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Threat research</span></div>
     <h3>Apiiro and CSA: MIOU MCP launch-time malware</h3>

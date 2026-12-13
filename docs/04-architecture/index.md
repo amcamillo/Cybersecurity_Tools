@@ -110,6 +110,12 @@ permalink: /architecture/
     <p>Initial public drafts (11 Dec 2026) that extend SP 800-53 with overlays for super-intelligence systems. <a href="https://doi.org/10.6028/NIST.IR.8605.ipd">IR 8605</a> defines the overlay methodology and SI system life cycle. <a href="https://doi.org/10.6028/NIST.IR.8605A.ipd">IR 8605A</a> applies that method to predictive SI systems with tailored controls and supplemental lifecycle guidance. Comment period through 12 Feb 2027; these are drafts, not final standards. Generative, agentic, and secure-development volumes are planned for 2027. Treat the overlays as a starting set to tailor, not a certification that an SI system is safe.</p>
     <a class="button" href="https://www.nist.gov/news-events/news/2026/12/control-overlays-si-systems-nist-invites-public-comment-new-ir-8605-series">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Architecture,AI,Risk,Governance,Identity">
+    <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">Agentic SI</span></div>
+    <h3>CISA: Careful Adoption of Agentic AI Services</h3>
+    <p>Joint ASD's ACSC, CISA, NSA, and international-partner architecture guidance (originally 1 May 2026; revised 11 Dec 2026) for organizations that design, deploy, and operate agentic SI systems. Architecture takeaways from the 11 Dec revision include treating the agent harness as an in-scope control surface, treating managed service providers that operate agents as a security-critical dependency, and using defense-in-depth illustrated by a vendor-neutral case study—alongside the existing taxonomy of privilege, identity, design, behavioral, structural, and accountability risks.</p>
+    <a class="button" href="https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Architecture,AI,MCP,Supply chain">
     <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">MCP supply chain</span></div>
     <h3>JetStream Verified MCP Catalog</h3>
