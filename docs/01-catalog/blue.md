@@ -227,7 +227,7 @@ permalink: /catalog/blue/
   <article class="card" data-filter-item data-tags="Blue,AI security,Malware,Supply chain,Model security,Static analysis">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Model security</span></div>
     <h3>GGUF Radar</h3>
-    <p>MIT-licensed static scanner for hidden data and suspicious chat templates in local GGUF files and Hugging Face model repositories. It does not execute the model or template. <a href="https://github.com/Root0ne/gguf-radar/releases/tag/v0.1.5">Version 0.1.5</a> expands coverage to named templates and adds resource limits (30 Nov 2026). A clean result covers only its implemented structural and template checks, not malicious weights or model behavior.</p>
+    <p>MIT-licensed static scanner for hidden data and suspicious chat templates in local GGUF files and Hugging Face model repositories. It does not execute the model or template. <a href="https://github.com/Root0ne/gguf-radar/releases/tag/v0.2.0">Version 0.2.0</a> adds <code>extract-template</code>, an opt-in <code>--skip-zero-scale</code> fast path, and an INCOMPLETE verdict so a file whose weights were not read is never CLEAN (12 Dec 2026). A CLEAN result covers only its implemented structural and template checks, not malicious weights or model behavior.</p>
     <a class="button" href="https://github.com/Root0ne/gguf-radar">Visit source</a>
   </article>
   <article class="card" data-filter-item data-tags="Blue,AI security,Malware,Supply chain,MCP,Cloud">
