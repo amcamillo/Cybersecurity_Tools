@@ -154,8 +154,8 @@ permalink: /ai-security/
   </article>
   <article class="card" data-filter-item data-tags="AI,MCP,Reference,Security update">
     <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">MCP security</span></div>
-    <h3>MCP reference servers 2.7</h3>
-    <p>Official educational Model Context Protocol implementations, not production-ready services. <a href="https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0">Version 2.7.0</a> fixes 32 security advisories (5 critical, 11 high, 9 medium, 7 low) across Git, Filesystem, Fetch, Memory, and Everything (5 Dec 2026). Upgrade to the package versions named in the release, including mcp-server-git and mcp-server-fetch 2026.12.5, Filesystem 2.4.2, and Memory 2.2.3, and apply safeguards for the local threat model.</p>
+    <h3>MCP reference servers 2.8</h3>
+    <p>Official educational Model Context Protocol implementations, not production-ready services. <a href="https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0">Version 2.8.0</a> (11 Dec 2026) fixes an unbounded read of compressed Fetch bodies that decode to little or nothing, and completes two <a href="https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0">v2.7.0</a> fixes: Fetch page-simplification deadline, memory, and concurrency limits, and Filesystem writes into a <code>--read-only-dir</code> renamed onto a validated path. Upgrade mcp-server-fetch to 2026.12.11 and <code>@modelcontextprotocol/server-filesystem</code> to 2.4.3 (date-versioned npm Filesystem installs must pin 2.4.3 explicitly), and apply safeguards for the local threat model.</p>
     <a class="button" href="https://github.com/modelcontextprotocol/servers">Visit source</a>
   </article>
   <article class="card" data-filter-item data-tags="AI,MCP,Agent,Skill,Scanner">
