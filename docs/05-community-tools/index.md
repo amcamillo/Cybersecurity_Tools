@@ -17,8 +17,8 @@ permalink: /community-tools/
   <article class="card card--featured" data-filter-item data-tags="Green,Intelligence">
     <div class="card__meta"><span class="team-chip team-chip--green">Green</span><span class="category-chip">Intelligence</span></div>
     <h3>MISP</h3>
-    <p>Threat-intelligence sharing and workflows. <a href="https://github.com/MISP/MISP/releases/tag/v2.5.54">Version 2.5.54</a> is a security release with 41 fixes spanning SQLi, misp-docker RCE via sync settings, simdjson_plus memory corruption, read-only API-key account takeover when email password reset is enabled, and protected-event signature issues (7 Dec 2026)—read the upgrade notes before updating. <a href="https://github.com/MISP/misp-modules/releases/tag/v3.1.7">Modules 3.1.7</a> adds 20 orchestration/response workflow actions plus local Ollama, LibreTranslate, CyberChef, SpamAssassin, and LOLDrivers processing (9 Dec 2026).</p>
-    <a class="button" href="https://github.com/MISP/MISP/releases/tag/v2.5.54">Visit source</a>
+    <p>Threat-intelligence sharing and workflows. <a href="https://github.com/MISP/MISP/releases/tag/v3.0.0">Version 3.0.0</a> (10 Dec 2026) makes Overmind the only interface and adds Value Intelligence, Analyst Profiles, Pivot Explorer, a workspace, and MispQL; API and 2.5 sync stay compatible, but the database conversion is one-way. <a href="https://github.com/MISP/MISP/releases/tag/v2.5.55">Version 2.5.55</a> (11 Dec 2026) is a 2.5 security release for authentication and sync plus a <code>purl</code> attribute type; 2.5 remains supported with regular updates until 10 June 2027 and security fixes until 10 December 2027. <a href="https://github.com/MISP/misp-modules/releases/tag/v3.1.7">Modules 3.1.7</a> is unchanged (9 Dec 2026).</p>
+    <a class="button" href="https://github.com/MISP/MISP/releases/tag/v3.0.0">Visit source</a>
   </article>
   <article class="card" data-filter-item data-tags="Green,Knowledge base">
     <div class="card__meta"><span class="team-chip team-chip--green">Green</span><span class="category-chip">Knowledge base</span></div>
