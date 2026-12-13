@@ -40,8 +40,8 @@ permalink: /detection-engineering/
   </article>
   <article class="card" data-filter-item data-tags="Cross-platform,Detections,AI security,Cloud,Endpoint">
     <div class="card__meta"><span class="category-chip">Cross-platform</span><span class="category-chip">Detections</span></div>
-    <h3>Elastic prebuilt detection rules 8.19.40</h3>
-    <p>Out-of-band Elastic Security prebuilt-rule package dated 8 Dec 2026 adds 0 rules and updates 29. Elastic describes strengthened Anthropic audit-activity coverage plus Linux and macOS endpoint behavior updates. <a href="https://www.elastic.co/guide/en/security/current/prebuilt-rule-8-19-39-prebuilt-rules-8-19-39-summary.html">Version 8.19.39</a> (3 Dec 2026) added 31 rules and updated 21, including macOS endpoint tradecraft, AWS Bedrock AgentCore abuse, Entra ID identity attacks, and agentic offensive framework activity. Enable only rules supported by local telemetry, then test and tune them.</p>
+    <h3>Elastic prebuilt detection rules 8.19.41</h3>
+    <p>Out-of-band Elastic Security prebuilt-rule package dated 10 Dec 2026 adds 1 rule and updates 5. The new rule, Potential NemesIIS ASP.NET Remote Code Execution Attempt (CVE-2026-142748), looks for IIS requests that combine a VB.NET compiler breakout with legacy multi-dot path traversal; five Linux reverse-shell and Busybox rules were also tuned. See the <a href="https://www.elastic.co/guide/en/security/current/prebuilt-rule-8-19-41-prebuilt-rules-8-19-41-summary.html">8.19.41 summary</a>. Version 8.19.40 (8 Dec 2026) added 0 rules and updated 29. Enable only rules supported by local telemetry, then test and tune them.</p>
     <a class="button" href="https://www.elastic.co/guide/en/security/current/prebuilt-rules-downloadable-updates.html">Visit source</a>
   </article>
   <article class="card" data-filter-item data-tags="Cross-platform,Detections,AI security,MCP,KQL,Splunk">
