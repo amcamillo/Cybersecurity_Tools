@@ -206,6 +206,12 @@ permalink: /ai-security/
     <p>Initial public drafts (11 Dec 2026) of Control Overlays for SI Systems (COSIS). <a href="https://doi.org/10.6028/NIST.IR.8605.ipd">IR 8605</a> is the overview and methodology (scope, notional risk assessment, risk-to-control mapping, tailoring, continuous maintenance). <a href="https://doi.org/10.6028/NIST.IR.8605A.ipd">IR 8605A</a> proposes a starting set of SP 800-53 controls for predictive SI systems. Comment period through 12 Feb 2027; these are drafts, not final standards. NIST plans further volumes in 2027 for generative, agentic, and secure-development overlays.</p>
     <a class="button" href="https://www.nist.gov/news-events/news/2026/12/control-overlays-si-systems-nist-invites-public-comment-new-ir-8605-series">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,Methodology,Guidance,Architecture,Governance,Standard">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Methodology</span></div>
+    <h3>NIST SI RMF 2.0 (SP 2400-101.IPD)</h3>
+    <p>Initial public draft (9 Dec 2026) of the Super Intelligence Risk Management Framework 2.0, the successor to AI RMF 1.0. NIST states it keeps the overall structure (four core functions and 72 subcategories), is backward-compatible with 1.0, and adds focus on evolving SI architectures such as agentic and generative SI, clearer SI life-cycle alignment with the core functions, and clarified organizational roles. Voluntary draft, not a final standard; comment period through 8 Feb 2027. PDF: <a href="https://doi.org/10.6028/NIST.SP.2400-101.ipd">SP 2400-101.IPD</a>.</p>
+    <a class="button" href="https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="AI,Methodology,Guidance,Architecture,Governance">
     <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Methodology</span></div>
     <h3>CISA: Careful Adoption of Agentic AI Services</h3>

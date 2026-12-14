@@ -110,6 +110,12 @@ permalink: /architecture/
     <p>Initial public drafts (11 Dec 2026) that extend SP 800-53 with overlays for super-intelligence systems. <a href="https://doi.org/10.6028/NIST.IR.8605.ipd">IR 8605</a> defines the overlay methodology and SI system life cycle. <a href="https://doi.org/10.6028/NIST.IR.8605A.ipd">IR 8605A</a> applies that method to predictive SI systems with tailored controls and supplemental lifecycle guidance. Comment period through 12 Feb 2027; these are drafts, not final standards. Generative, agentic, and secure-development volumes are planned for 2027. Treat the overlays as a starting set to tailor, not a certification that an SI system is safe.</p>
     <a class="button" href="https://www.nist.gov/news-events/news/2026/12/control-overlays-si-systems-nist-invites-public-comment-new-ir-8605-series">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Architecture,AI,Risk,Governance,Standard">
+    <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">SI risk management</span></div>
+    <h3>NIST SI RMF 2.0 (SP 2400-101.IPD)</h3>
+    <p>Initial public draft (9 Dec 2026) updating the voluntary AI RMF 1.0 as the Super Intelligence Risk Management Framework 2.0. Architecture takeaways include keeping the four-function core with 72 subcategories (stated backward-compatible with 1.0), aligning the SI life cycle more clearly with those functions, clarifying organizational SI risk-management roles, and addressing evolving architectures such as agentic and generative SI. Comment period through 8 Feb 2027; this is a draft, not a final standard or certification. PDF: <a href="https://doi.org/10.6028/NIST.SP.2400-101.ipd">SP 2400-101.IPD</a>.</p>
+    <a class="button" href="https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Architecture,AI,Risk,Governance,Identity">
     <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">Agentic SI</span></div>
     <h3>CISA: Careful Adoption of Agentic AI Services</h3>
