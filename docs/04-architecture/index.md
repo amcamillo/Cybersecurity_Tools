@@ -140,6 +140,12 @@ permalink: /architecture/
     <p>Open-source gateway architecture that places pinning, analyzers, argument policy, secret redaction, and tamper-evident audit in front of one or more MCP servers (<a href="https://github.com/1337-llama/Robust-MCP-Bulwark/releases/tag/v0.2.0">v0.2.0</a>, 8 Dec 2026). Multi-server <code>serve</code> routes by server-id prefixes and can refuse egress after a session touches both private data and untrusted content. Default <code>warn</code> mode records without blocking; treat it as one enforcement plane beside identity, sandboxing, and launch-time provenance, and move to <code>enforce</code> only after local policy review.</p>
     <a class="button" href="https://github.com/1337-llama/Robust-MCP-Bulwark">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Architecture,AI,Agents,Policy,MCP,Audit,Guardrail">
+    <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">Agent guardrail</span></div>
+    <h3>Cisco DefenseClaw agent guardrail</h3>
+    <p>Open-source local enforcement architecture that places skill/MCP/plugin admission checks and per-call prompt/tool-call decisions in front of coding agents, with a loopback gateway, local audit log, and optional OTLP/Splunk export (<a href="https://github.com/cisco-ai-defense/defenseclaw/releases/tag/1.0.13">1.0.13</a>, 12 Dec 2026). Detection Engine v2 runs unconditionally on hook evaluations; observe mode records without blocking, and an optional LLM judge can only add findings. Treat it as one host-side control plane beside identity, sandboxing, and launch-time provenance—not a network proxy—and treat published F1 figures as project-reported.</p>
+    <a class="button" href="https://github.com/cisco-ai-defense/defenseclaw">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Architecture,OT,Critical infrastructure">
     <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">OT</span></div>
     <h3>CISA: Dams Sector Cybersecurity Framework guidance</h3>

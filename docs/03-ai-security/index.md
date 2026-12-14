@@ -242,6 +242,12 @@ permalink: /ai-security/
     <p>Apache-2.0 MCP security gateway with tool pinning, analyzers, policy-as-code, secret redaction, and a hash-chained audit trail, plus a CI attack suite that replays lab MCP abuse with and without the gateway. <a href="https://github.com/1337-llama/Robust-MCP-Bulwark/releases/tag/v0.2.0">Version 0.2.0</a> adds multi-server <code>serve</code>, taint containment after private-plus-untrusted contact, an approval broker, Streamable HTTP upstreams, and signed demo archives (8 Dec 2026). Default <code>warn</code> mode does not block; treat held-out analyzer scores and suite results as project-reported, and validate local policy under <code>enforce</code>.</p>
     <a class="button" href="https://github.com/1337-llama/Robust-MCP-Bulwark">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,Agents,Policy,MCP,Audit,Guardrail">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Agent security</span></div>
+    <h3>Cisco DefenseClaw 1.0.13</h3>
+    <p>Apache-2.0 Cisco AI Defense guardrail for AI coding agents: scans skills, MCP servers, and plugins before use; judges prompts and tool calls through connector hooks; and keeps a local audit trail with optional OTLP or Splunk export. <a href="https://github.com/cisco-ai-defense/defenseclaw/releases/tag/1.0.13">Version 1.0.13</a> completes Detection Engine v2 cutover (retiring legacy v1) with five new deterministic detections, smaller and faster binaries/hooks, agent-identity claimed-root tracking, and opt-in local semantic tool-result detection (preview; 12 Dec 2026). Observe mode does not block; treat published benchmark figures as project-reported; Secure Client is not part of 1.0.x. Docs: <a href="https://cisco-ai-defense.github.io/defenseclaw/">project site</a>.</p>
+    <a class="button" href="https://github.com/cisco-ai-defense/defenseclaw">Visit source</a>
+  </article>
 </div>
 </section>
 
