@@ -104,6 +104,12 @@ permalink: /catalog/blue/
     <p>Endpoint security resource linked from the repository catalog.</p>
     <a class="button" href="https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-endpoint">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,Endpoint,SIEM,XDR,Detection,Open source">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">XDR / SIEM</span></div>
+    <h3>Wazuh 5.0.0</h3>
+    <p>Open-source XDR and SIEM platform. <a href="https://github.com/wazuh/wazuh/releases/tag/v5.0.0">Version 5.0.0</a> (15 Dec 2026; <a href="https://wazuh.com/blog/introducing-wazuh-5-0-0/">announcement</a>) adds Wazuh Common Schema normalization, Sigma-based detection in the indexer, Wazuh CTI delivery of rulesets, IOCs, and vulnerability data (Open Feed free; Professional Feed is a paid upgrade), and a dashboard AI Assistant that reads with the asking user's permissions and can anonymize fields before model providers (local Ollama/LM Studio supported). Engine code under <code>src/engine/</code> is AGPL-3.0-or-later; listed shared modules are GPL-2.0-only OR AGPL-3.0-or-later per the project LICENSE. 5.0.0 changes install paths, configuration format, and the agent protocol—install as a new deployment and migrate from 4.14 with the official migration tool (<a href="https://documentation.wazuh.com/current/release-notes/release-5-0-0.html">release notes</a>).</p>
+    <a class="button" href="https://github.com/wazuh/wazuh">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Blue,Vulnerability">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Vulnerability</span></div>
     <h3>Greenbone OpenVAS</h3>

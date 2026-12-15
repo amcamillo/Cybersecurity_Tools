@@ -76,6 +76,9 @@ Categories:
 - Endpoint EDR
   1. Microsoft Defender https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-endpoint
 
+- Open source XDR / SIEM
+  1. Wazuh https://github.com/wazuh/wazuh ([v5.0.0](https://github.com/wazuh/wazuh/releases/tag/v5.0.0), 15 Dec 2026; [announcement](https://wazuh.com/blog/introducing-wazuh-5-0-0/)) — open-source XDR/SIEM with Wazuh Common Schema normalization, Sigma-based detection in the indexer, Wazuh CTI rules/IOCs/vulnerability feeds (Open Feed free; Professional Feed is a paid upgrade), and a dashboard AI Assistant that reads with the asking user's permissions and can anonymize fields before model providers (local Ollama/LM Studio supported). Engine under `src/engine/` is AGPL-3.0-or-later; shared modules are GPL-2.0-only OR AGPL-3.0-or-later per the project LICENSE. 5.0.0 changes install paths, configuration format, and the agent protocol, so treat it as a new deployment; migrate from 4.14 with the official migration tool ([release notes](https://documentation.wazuh.com/current/release-notes/release-5-0-0.html))
+
 ⛳ Vulnerability
 - Vulnerability Scanner
   1. OpenVaS : https://openvas.org/

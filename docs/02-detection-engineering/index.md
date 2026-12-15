@@ -32,6 +32,12 @@ permalink: /detection-engineering/
     <p>Splunk search reference and guidance for production-ready analytics.</p>
     <a class="button" href="{{ '/detection-engineering/splunk/' | relative_url }}">Explore SPL</a>
   </article>
+  <article class="card" data-filter-item data-tags="Cross-platform,Detections,SIEM,XDR,Sigma">
+    <div class="card__meta"><span class="category-chip">Cross-platform</span><span class="category-chip">Detections</span></div>
+    <h3>Wazuh 5.0.0 normalization and Sigma detection</h3>
+    <p>Wazuh <a href="https://github.com/wazuh/wazuh/releases/tag/v5.0.0">5.0.0</a> (15 Dec 2026) normalizes events to the Wazuh Common Schema, enriches them with Wazuh CTI IOC matches, then evaluates Sigma-based rules in the indexer to produce findings. CTI also ships rulesets and vulnerability records; the Open Feed is free without registration, while the Professional Feed is a paid upgrade that delivers content as released. Enable and tune only rules supported by local telemetry; treat CTI IOC matches as inputs to detection, not automatic proof of compromise (<a href="https://wazuh.com/blog/introducing-wazuh-5-0-0/">announcement</a>; <a href="https://documentation.wazuh.com/current/release-notes/release-5-0-0.html">release notes</a>).</p>
+    <a class="button" href="https://github.com/wazuh/wazuh/releases/tag/v5.0.0">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Cross-platform,Detections,AI security,MITRE ATLAS">
     <div class="card__meta"><span class="category-chip">Cross-platform</span><span class="category-chip">Detections</span></div>
     <h3>Elastic AI security detection rules</h3>
