@@ -144,6 +144,7 @@ Categories:
 
 - Windows DFIR
   1. Hayabusa https://github.com/Yamato-Security/hayabusa (Reciprocal Public License 1.5 as of [v4.5.2](https://github.com/Yamato-Security/hayabusa/releases/tag/v4.5.2); Sigma-based threat hunting and forensics timeline generator for Windows event logs; detection rules use DRL 1.1. v4.5.2 escapes HTML-report metadata, validates link destinations, and speeds literal/wildcard rule matching (8 Dec 2026)—regenerate third-party-pack HTML reports with this release; [v4.5.1](https://github.com/Yamato-Security/hayabusa/releases/tag/v4.5.1) restored high-severity audit-policy detections by rendering binary GUIDs with braces and fixed large event-array indexing (2 Dec 2026))
+  2. Juntei https://github.com/Yamato-Security/juntei (Reciprocal Public License 1.5; DFIR analyzer for Windows forensic artifacts. [v1.3.1](https://github.com/Yamato-Security/juntei/releases/tag/v1.3.1) (15 Dec 2026) extends IIS W3C analysis with HTTP.sys HTTPERR logs and optional Sigma scanning, including IIS compromise-hunting rules shared with Kumade; a match shows an attempt—check application logs and responses before concluding authorization was bypassed. Keep W3C `#Fields:` headers when copying IIS logs)
 
 - Linux DFIR
   1. Iwatobi https://github.com/Yamato-Security/iwatobi (AGPL-3.0 native Sigma scanner and timeline generator for Linux text logs; first release Oct 2026, validate in your environment)

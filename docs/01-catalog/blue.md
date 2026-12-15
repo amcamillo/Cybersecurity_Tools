@@ -134,6 +134,12 @@ permalink: /catalog/blue/
     <p>Reciprocal Public License 1.5 (as of <a href="https://github.com/Yamato-Security/hayabusa/releases/tag/v4.5.2">v4.5.2</a>) Sigma-based threat hunting and fast forensics timeline generator for Windows event logs; its detection rules use DRL 1.1. Version 4.5.2 escapes HTML-report metadata, validates link destinations, and speeds literal and wildcard rule matching (8 Dec 2026)—regenerate HTML reports built with third-party rule packs. <a href="https://github.com/Yamato-Security/hayabusa/releases/tag/v4.5.1">Version 4.5.1</a> restored high-severity audit-policy detections by rendering binary GUIDs with braces and fixed large event-array indexing (2 Dec 2026).</p>
     <a class="button" href="https://github.com/Yamato-Security/hayabusa">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,DFIR,Windows,Detection,IIS">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">DFIR</span></div>
+    <h3>Juntei</h3>
+    <p>Reciprocal Public License 1.5 DFIR analyzer for Windows forensic artifacts from Yamato Security. <a href="https://github.com/Yamato-Security/juntei/releases/tag/v1.3.1">Version 1.3.1</a> (15 Dec 2026) extends IIS W3C access-log analysis with HTTP.sys HTTPERR logs and optional Sigma scanning, including IIS compromise-hunting rules shared with Kumade; a match shows an attempt—check application logs and responses before concluding authorization was bypassed. Keep W3C <code>#Fields:</code> headers when copying IIS logs; validate rules and output in your environment.</p>
+    <a class="button" href="https://github.com/Yamato-Security/juntei">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Blue,Password">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Password</span></div>
     <h3>Bitwarden</h3>
