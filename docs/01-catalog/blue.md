@@ -254,6 +254,12 @@ permalink: /catalog/blue/
     <p>Public-preview AWS service that checks open-source packages and MCP servers before installation and blocks those it identifies as malicious (1 Dec 2026). Package evaluation is paid and limited to three AWS Regions; its minimal container runtime images are gated preview. Treat vendor-managed block decisions as one supply-chain control, not proof that an allowed artifact is safe.</p>
     <a class="button" href="https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,Malware,Supply chain,SCA,Enterprise">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Supply chain</span></div>
+    <h3>GitHub package firewall (PyPI)</h3>
+    <p>GitHub Enterprise Cloud public preview (14 Dec 2026) extends package firewall policy checks from npm to PyPI installs: block packages with known malware advisories, vulnerabilities at or above a chosen severity, versions newer than a minimum age, and attestation downgrades. Free during the preview. Point package managers at the enterprise firewall endpoint and remove bypass indexes; an allowed package is not proof it is safe. Changelog: <a href="https://github.blog/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/">announcement</a>; docs: <a href="https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/protecting-endpoints-with-package-firewall">Protecting endpoints with GitHub package firewall</a>.</p>
+    <a class="button" href="https://github.blog/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Blue,AI security,Malware,Supply chain,MCP">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Supply chain</span></div>
     <h3>JetStream Verified MCP Catalog</h3>
