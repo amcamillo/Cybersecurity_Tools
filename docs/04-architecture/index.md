@@ -32,6 +32,12 @@ permalink: /architecture/
     <p>Joint CISA and Canadian Centre for Cyber Security guidance on token allocation, monitoring, and planning for reduced AI-service availability (Oct 2026).</p>
     <a class="button" href="https://www.cisa.gov/resources-tools/resources/managing-ai-token-consumption-operational-resilience">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Architecture,AI,Agents,MCP,Data security">
+    <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">Agentic AI</span></div>
+    <h3>OWASP GenAI Data Security Best Practices v2.0 – Part 4</h3>
+    <p>Architecture-focused OWASP guidance (11 Dec 2026) for agentic and multi-agent systems, including tools, plugins, skills, and MCP integrations. Takeaways include patterns and tiered controls for agent identity, credential management, memory isolation, delegation, tool sandboxing, human oversight, and secure data exchange. Treat it as a baseline to tailor to local trust boundaries, not a certification that an agent deployment is safe.</p>
+    <a class="button" href="https://genai.owasp.org/resource/genai-data-security-best-practices-v2-0-part-4/">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Architecture,Cryptography">
     <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">Cryptography</span></div>
     <h3>NCSC: Using TLS to protect data (PQC update)</h3>

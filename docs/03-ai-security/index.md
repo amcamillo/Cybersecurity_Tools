@@ -50,6 +50,12 @@ permalink: /ai-security/
     <p>OWASP guidance with security architecture patterns, tiered controls, implementation guidance, and compliance mappings for training and fine-tuning pipelines, RAG, AI memory, vector stores, and embeddings (Nov 2026). Apply the controls according to local data flows, trust boundaries, and deployment risks.</p>
     <a class="button" href="https://genai.owasp.org/resource/genai-data-security-best-practices-v2-part-3/">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,Methodology,Data security,Architecture,Agents,MCP">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Methodology</span></div>
+    <h3>OWASP GenAI Data Security Best Practices v2.0 – Part 4</h3>
+    <p>OWASP guidance for securing agentic AI systems, multi-agent architectures, tools, plugins, skills, and MCP integrations (11 Dec 2026). Covers architectural patterns and tiered controls for agent identity, credential management, memory isolation, delegation, tool sandboxing, human oversight, and secure data exchange, with implementation guidance and compliance mappings. Apply as a risk-based baseline and validate against local data flows and trust boundaries.</p>
+    <a class="button" href="https://genai.owasp.org/resource/genai-data-security-best-practices-v2-0-part-4/">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="AI,Supply chain,Scanner">
     <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Supply chain</span></div>
     <h3>NVIDIA SkillSpector</h3>
