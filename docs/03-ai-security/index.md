@@ -160,8 +160,8 @@ permalink: /ai-security/
   </article>
   <article class="card" data-filter-item data-tags="AI,SOC,Automation,Detection">
     <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">SOC automation</span></div>
-    <h3>Vigil SOC 1.3</h3>
-    <p>Apache-2.0 agentic SOC orchestrator for triage, investigation, hunting, and approved response through existing tools. It is not a SIEM or raw-log store. <a href="https://github.com/Vigil-SOC/vigil/releases/tag/v1.3.0">Version 1.3.0</a> adds second instances of the same integration, investigate conclude/blocked_attempt/resolved case flows, by-layer posture evaluation with compare/history over REST and MCP, and a MITRE detection-evaluation skill (8 Dec 2026). Pin a stable release, constrain MCP and model access, and retain human approval for external actions.</p>
+    <h3>Vigil SOC 1.4</h3>
+    <p>Apache-2.0 agentic SOC orchestrator for triage, investigation, hunting, and approved response through existing tools. It is not a SIEM or raw-log store. <a href="https://github.com/Vigil-SOC/vigil/releases/tag/v1.3.0">Version 1.3.0</a> adds second instances of the same integration, investigate conclude/blocked_attempt/resolved case flows, by-layer posture evaluation with compare/history over REST and MCP, and a MITRE detection-evaluation skill (8 Dec 2026). <a href="https://github.com/Vigil-SOC/vigil/releases/tag/v1.4.0">Version 1.4.0</a> (16 Dec 2026) adds use-case check scenarios and reports, model comparison and model cards (automatic model changes off by default), Day 1 Report KEV follow-through, declared decoys, signed SPDX SBOMs for each Vigil image, and Claude Code skills. Pin a stable release, constrain MCP and model access, and retain human approval for external actions.</p>
     <a class="button" href="https://github.com/Vigil-SOC/vigil">Visit source</a>
   </article>
   <article class="card" data-filter-item data-tags="AI,MCP,Reference,Security update">
