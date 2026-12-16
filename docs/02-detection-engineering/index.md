@@ -38,6 +38,12 @@ permalink: /detection-engineering/
     <p>Wazuh <a href="https://github.com/wazuh/wazuh/releases/tag/v5.0.0">5.0.0</a> (15 Dec 2026) normalizes events to the Wazuh Common Schema, enriches them with Wazuh CTI IOC matches, then evaluates Sigma-based rules in the indexer to produce findings. CTI also ships rulesets and vulnerability records; the Open Feed is free without registration, while the Professional Feed is a paid upgrade that delivers content as released. Enable and tune only rules supported by local telemetry; treat CTI IOC matches as inputs to detection, not automatic proof of compromise (<a href="https://wazuh.com/blog/introducing-wazuh-5-0-0/">announcement</a>; <a href="https://documentation.wazuh.com/current/release-notes/release-5-0-0.html">release notes</a>).</p>
     <a class="button" href="https://github.com/wazuh/wazuh/releases/tag/v5.0.0">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Cross-platform,Detections,SIEM,Network,Suricata,Zeek">
+    <div class="card__meta"><span class="category-chip">Cross-platform</span><span class="category-chip">Detections</span></div>
+    <h3>Security Onion 3.5.0 detection and Onion AI tooling</h3>
+    <p>Security Onion <a href="https://github.com/Security-Onion-Solutions/securityonion/releases/tag/3.5.0-20261208">3.5.0-20261208</a> (9 Dec 2026) is a free and open monitoring platform that feeds Suricata, Zeek, Elastic Agent, and related telemetry into Elasticsearch with SOC UI for alerts, hunt, and cases. This release adds Onion AI Notifications and Schedule tools and upgrades detection/visibility components including Elastic 9.4.10 and Zeek 8.0.12. Enable and tune only detections supported by local sensors; Pro MCP Server and some Onion AI features are commercial; review known issues before upgrade (<a href="https://blog.securityonion.net/2026/12/security-onion-350-now-available.html">announcement</a>; <a href="https://docs.securityonion.net/en/3/main/release-notes">release notes</a>).</p>
+    <a class="button" href="https://github.com/Security-Onion-Solutions/securityonion/releases/tag/3.5.0-20261208">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Cross-platform,Detections,AI security,MITRE ATLAS">
     <div class="card__meta"><span class="category-chip">Cross-platform</span><span class="category-chip">Detections</span></div>
     <h3>Elastic AI security detection rules</h3>
