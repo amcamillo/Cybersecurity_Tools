@@ -56,6 +56,12 @@ permalink: /ai-security/
     <p>OWASP guidance for securing agentic AI systems, multi-agent architectures, tools, plugins, skills, and MCP integrations (11 Dec 2026). Covers architectural patterns and tiered controls for agent identity, credential management, memory isolation, delegation, tool sandboxing, human oversight, and secure data exchange, with implementation guidance and compliance mappings. Apply as a risk-based baseline and validate against local data flows and trust boundaries.</p>
     <a class="button" href="https://genai.owasp.org/resource/genai-data-security-best-practices-v2-0-part-4/">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,Methodology,Guidance,Agents,Standard">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Methodology</span></div>
+    <h3>OWASP Top 10 for Personal AI Agents (PAA10) Draft v0.1</h3>
+    <p>Incubator OWASP documentation project opened for public review (16 Dec 2026). Draft v0.1 names ten personal-delegation risks—from mandate drift and account/recovery takeover through unauthorized spending, social representation, bystander consent, choice manipulation, and loss of control—with person and provider responsibilities, verification tests, and crosswalks to the Agentic, LLM, Skills, and MCP Top 10s. It is an awareness taxonomy, not a ranking or final standard; product names appear only as examples or cited-report subjects. Companion reference mitigation: <a href="https://github.com/kenhuangus/paa10-guard">paa10-guard</a>.</p>
+    <a class="button" href="https://owasp.github.io/Top-10-for-Personal-Agents/">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="AI,Supply chain,Scanner">
     <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Supply chain</span></div>
     <h3>NVIDIA SkillSpector</h3>

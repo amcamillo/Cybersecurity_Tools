@@ -38,6 +38,12 @@ permalink: /architecture/
     <p>Architecture-focused OWASP guidance (11 Dec 2026) for agentic and multi-agent systems, including tools, plugins, skills, and MCP integrations. Takeaways include patterns and tiered controls for agent identity, credential management, memory isolation, delegation, tool sandboxing, human oversight, and secure data exchange. Treat it as a baseline to tailor to local trust boundaries, not a certification that an agent deployment is safe.</p>
     <a class="button" href="https://genai.owasp.org/resource/genai-data-security-best-practices-v2-0-part-4/">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Architecture,AI,Agents,Identity,Governance">
+    <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">Personal agents</span></div>
+    <h3>OWASP Top 10 for Personal AI Agents (PAA10) Draft v0.1</h3>
+    <p>Draft architecture taxonomy (public review 16 Dec 2026) for personal AI agents that retain memory and act across accounts without an organizational control plane. Organizes failure modes around mandate, account/recovery, private-life context, memory integrity, counterparty verification, spending/commitments, social representation, bystander consent, choice integrity, and stop/recovery continuity, with duties split across person, agent service, integration, and account provider. Draft only—not a certification; pair component controls with the Agentic Skills and MCP Top 10s.</p>
+    <a class="button" href="https://owasp.github.io/Top-10-for-Personal-Agents/">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Architecture,Cryptography">
     <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">Cryptography</span></div>
     <h3>NCSC: Using TLS to protect data (PQC update)</h3>
