@@ -125,7 +125,7 @@ permalink: /ai-security/
   <article class="card" data-filter-item data-tags="AI,Scanner,MCP,AppSec">
     <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Scanner</span></div>
     <h3>Nox</h3>
-    <p>Apache-2.0 polyglot scanner for AI applications, MCP configurations, dependencies, IaC, secrets, and CI workflows. <a href="https://github.com/Nox-HQ/nox/releases/tag/v1.70.0">Version 1.70.0</a> adds hidden-instruction checks for MCP tool descriptions and GitHub Actions cache-poisoning and pwn-request checks (Nov 2026). Validate findings and remediation locally.</p>
+    <p>Apache-2.0 polyglot scanner for AI applications, MCP configurations, dependencies, IaC, secrets, and CI workflows. <a href="https://github.com/Nox-HQ/nox/releases/tag/v1.70.0">Version 1.70.0</a> adds hidden-instruction checks for MCP tool descriptions and GitHub Actions cache-poisoning and pwn-request checks (Nov 2026). <a href="https://github.com/Nox-HQ/nox/releases/tag/v1.71.0">Version 1.71.0</a> (14 Dec 2026) expands tree-sitter taint and SAST coverage across more languages and adds finding families for injection (SQL, command, SSRF, XXE, path, deserialization, code eval), authz/authn, crypto, and appconfig issues. Validate findings and remediation locally.</p>
     <a class="button" href="https://github.com/Nox-HQ/nox">Visit source</a>
   </article>
   <article class="card" data-filter-item data-tags="AI,Model security,Supply chain,Scanner">
