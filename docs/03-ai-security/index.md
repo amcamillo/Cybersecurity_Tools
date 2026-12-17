@@ -250,8 +250,8 @@ permalink: /ai-security/
   </article>
   <article class="card" data-filter-item data-tags="AI,MCP,Supply chain,CI">
     <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">MCP security</span></div>
-    <h3>mcpwatch 0.3.5</h3>
-    <p>Apache-2.0 read-only MCP config scanner and official-registry tool-fingerprint drift checks for CI and local lock files, with a public rug-pull radar at <a href="https://www.mcpwatch.io/">mcpwatch.io</a>. <a href="https://github.com/anardimontlv/mcpwatch/releases/tag/v0.3.5">Version 0.3.5</a> adds a Claude Code plugin and readable radar diffs (1 Dec 2026). It never runs third-party server code; grades are automated signals, not audits, and package-based servers are not tool-fingerprinted.</p>
+    <h3>mcpwatch 0.3.7</h3>
+    <p>Apache-2.0 MCP config scanner and official-registry tool-fingerprint drift checks for CI and local lock files, with a public rug-pull radar at <a href="https://www.mcpwatch.io/">mcpwatch.io</a>, plus an optional local gateway. <a href="https://github.com/anardimontlv/mcpwatch/releases/tag/v0.3.5">Version 0.3.5</a> adds a Claude Code plugin and readable radar diffs (1 Dec 2026); <a href="https://github.com/anardimontlv/mcpwatch/releases/tag/v0.3.6">0.3.6</a> reduces false tool-poisoning grades and catches more exfil phrasings and invisible characters (17 Dec 2026); <a href="https://github.com/anardimontlv/mcpwatch/releases/tag/v0.3.7">0.3.7</a> adds <code>mcpwatch gateway</code>, developer-machine reporting in the org view, and a <code>guard</code> check of current tools before forwarding (17 Dec 2026). Static/radar grades are automated signals, not audits; package-based servers are not tool-fingerprinted; validate gateway policy locally.</p>
     <a class="button" href="https://github.com/anardimontlv/mcpwatch">Visit source</a>
   </article>
   <article class="card" data-filter-item data-tags="AI,MCP,Policy,Gateway,Audit">

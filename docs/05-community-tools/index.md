@@ -53,7 +53,7 @@ permalink: /community-tools/
   <article class="card" data-filter-item data-tags="Green,MCP,Supply chain,CI">
     <div class="card__meta"><span class="team-chip team-chip--green">Green</span><span class="category-chip">MCP monitoring</span></div>
     <h3>mcpwatch</h3>
-    <p>Community Apache-2.0 project that grades official MCP registry servers daily, fingerprints reachable remote tools, and provides a local lock/check workflow for config drift. <a href="https://github.com/anardimontlv/mcpwatch/releases/tag/v0.3.5">Version 0.3.5</a> adds a Claude Code plugin and readable radar diffs (1 Dec 2026). Grades are automated signals, not audits.</p>
+    <p>Community Apache-2.0 project that grades official MCP registry servers daily, fingerprints reachable remote tools, and provides a local lock/check workflow for config drift. <a href="https://github.com/anardimontlv/mcpwatch/releases/tag/v0.3.5">Version 0.3.5</a> adds a Claude Code plugin and readable radar diffs (1 Dec 2026); <a href="https://github.com/anardimontlv/mcpwatch/releases/tag/v0.3.6">0.3.6</a> reduces false tool-poisoning grades (17 Dec 2026); <a href="https://github.com/anardimontlv/mcpwatch/releases/tag/v0.3.7">0.3.7</a> adds a local <code>mcpwatch gateway</code>, developer-machine reporting in the org view, and a pre-forward <code>guard</code> check (17 Dec 2026). Grades are automated signals, not audits.</p>
     <a class="button" href="https://github.com/anardimontlv/mcpwatch">Visit source</a>
   </article>
 </div>
