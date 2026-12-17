@@ -56,6 +56,12 @@ permalink: /detection-engineering/
     <p>Out-of-band Elastic Security prebuilt-rule package dated 10 Dec 2026 adds 1 rule and updates 5. The new rule, Potential NemesIIS ASP.NET Remote Code Execution Attempt (CVE-2026-142748), looks for IIS requests that combine a VB.NET compiler breakout with legacy multi-dot path traversal; five Linux reverse-shell and Busybox rules were also tuned. See the <a href="https://www.elastic.co/guide/en/security/current/prebuilt-rule-8-19-41-prebuilt-rules-8-19-41-summary.html">8.19.41 summary</a>. Version 8.19.40 (8 Dec 2026) added 0 rules and updated 29. Enable only rules supported by local telemetry, then test and tune them.</p>
     <a class="button" href="https://www.elastic.co/guide/en/security/current/prebuilt-rules-downloadable-updates.html">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Cross-platform,Detections,AI security,Sigma,ARTEX">
+    <div class="card__meta"><span class="category-chip">Cross-platform</span><span class="category-chip">Detections</span></div>
+    <h3>CISA SIGMA: ARTEX framework IOCs and TTPs</h3>
+    <p>CISA Detection Rules entry <a href="https://github.com/cisagov/Detection_Rules/blob/main/Sigma_Rules/2026/ARTEX/CISA_SIGMA_261455_r1v1_ARTEX_TLP_CLEAR"><code>CISA_SIGMA_261455_r1v1_ARTEX_TLP_CLEAR</code></a> (incident 261455.r1.v1, TLP:CLEAR, status test) detects ARTEX-related hashes, domains, host/runtime artifacts, and behavioral keywords. CISA linked the rule from its AOF alert revision on 15 Dec 2026 and notes it may update the resource as more information becomes available. Convert with a local Sigma toolchain, map fields to your SIEM/EDR, and expect false positives from authorized testing, research consoles, and historical infrastructure.</p>
+    <a class="button" href="https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Cross-platform,Detections,AI security,MCP,KQL,Splunk">
     <div class="card__meta"><span class="category-chip">Cross-platform</span><span class="category-chip">Detections</span></div>
     <h3>ThreatDefence Agentic Attack Detections 2.16.0</h3>
