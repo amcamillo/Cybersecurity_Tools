@@ -158,6 +158,12 @@ permalink: /architecture/
     <p>Open-source gateway architecture that places pinning, analyzers, argument policy, secret redaction, and tamper-evident audit in front of one or more MCP servers (<a href="https://github.com/1337-llama/Robust-MCP-Bulwark/releases/tag/v0.2.0">v0.2.0</a>, 8 Dec 2026). Multi-server <code>serve</code> routes by server-id prefixes and can refuse egress after a session touches both private data and untrusted content. Default <code>warn</code> mode records without blocking; treat it as one enforcement plane beside identity, sandboxing, and launch-time provenance, and move to <code>enforce</code> only after local policy review.</p>
     <a class="button" href="https://github.com/1337-llama/Robust-MCP-Bulwark">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Architecture,AI,MCP,Policy,Gateway,Audit,Sandbox">
+    <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">MCP gateway</span></div>
+    <h3>McpVanguard policy gateway</h3>
+    <p>Open-source gateway that sits between an agent and an upstream MCP server (stdio or hosted SSE/Streamable HTTP) and applies layered policy before the call is forwarded (<a href="https://github.com/provnai/McpVanguard/releases/tag/v2.2.5">v2.2.5</a>, 15 Dec 2026). Product profiles <code>monitor</code>, <code>balanced</code>, and <code>strict</code> support incremental adoption; Safe Zones inspect configured request arguments and do not isolate the upstream process or control network egress. Treat it as one enforcement plane beside identity, OS sandboxing, and launch-time provenance, and validate <code>strict</code> against the real workflow before live use.</p>
+    <a class="button" href="https://github.com/provnai/McpVanguard">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Architecture,AI,Agents,Policy,MCP,Audit,Guardrail">
     <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">Agent guardrail</span></div>
     <h3>Cisco DefenseClaw agent guardrail</h3>

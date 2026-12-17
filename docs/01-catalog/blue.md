@@ -380,6 +380,12 @@ permalink: /catalog/blue/
     <p>Apache-2.0 gateway that sits between an agent and MCP tools: pins and diffs tool definitions, runs analyzers for poisoned text and rug pulls, enforces argument policy, redacts secrets, and writes a hash-chained audit log. <a href="https://github.com/1337-llama/Robust-MCP-Bulwark/releases/tag/v0.2.0">Version 0.2.0</a> adds multi-server <code>serve</code>, cross-server taint containment, an approval broker, Streamable HTTP upstreams, and signed demo archives with SBOMs (8 Dec 2026). Default <code>warn</code> mode does not block calls; analyzer rules are patterns that rephrased attacks can miss, so validate policy under <code>enforce</code> before relying on it.</p>
     <a class="button" href="https://github.com/1337-llama/Robust-MCP-Bulwark">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,AI security,MCP,Policy,Gateway,Audit,Sandbox">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">MCP security</span></div>
+    <h3>McpVanguard</h3>
+    <p>MIT security gateway for MCP agents and tool servers: wraps local stdio or hosted SSE/Streamable HTTP upstreams, applies layered policy (<code>monitor</code> / <code>balanced</code> / <code>strict</code> profiles), Safe Zone path checks on configured arguments, optional semantic inspection, and structured audit. <a href="https://github.com/provnai/McpVanguard/releases/tag/v2.2.5">Version 2.2.5</a> raises the default BEH-004 response budget to 64 KiB, hardens Windows Safe Zone canonicalization (fail-closed when paths cannot be canonicalized), honors semantic-inspection timeouts as fail-closed errors, strengthens credential-path deny floors, and extends name-based scope gates (15 Dec 2026). Safe Zones are not OS filesystem isolation; URL/IP inspection is not egress control; <code>strict</code> needs local validation and is not a production-readiness certification. PyPI: <a href="https://pypi.org/project/mcp-vanguard/">mcp-vanguard</a>.</p>
+    <a class="button" href="https://github.com/provnai/McpVanguard">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Blue,AI security,Agents,Policy,MCP,Audit">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">AI security</span></div>
     <h3>Cisco DefenseClaw</h3>

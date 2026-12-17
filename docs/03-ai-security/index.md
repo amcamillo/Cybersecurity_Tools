@@ -260,6 +260,12 @@ permalink: /ai-security/
     <p>Apache-2.0 MCP security gateway with tool pinning, analyzers, policy-as-code, secret redaction, and a hash-chained audit trail, plus a CI attack suite that replays lab MCP abuse with and without the gateway. <a href="https://github.com/1337-llama/Robust-MCP-Bulwark/releases/tag/v0.2.0">Version 0.2.0</a> adds multi-server <code>serve</code>, taint containment after private-plus-untrusted contact, an approval broker, Streamable HTTP upstreams, and signed demo archives (8 Dec 2026). Default <code>warn</code> mode does not block; treat held-out analyzer scores and suite results as project-reported, and validate local policy under <code>enforce</code>.</p>
     <a class="button" href="https://github.com/1337-llama/Robust-MCP-Bulwark">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,MCP,Policy,Gateway,Audit,Sandbox">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">MCP security</span></div>
+    <h3>McpVanguard 2.2.5</h3>
+    <p>MIT security gateway for MCP tool calls (stdio wrap or hosted SSE/Streamable HTTP) with <code>monitor</code> / <code>balanced</code> / <code>strict</code> profiles, Safe Zone argument path checks, optional semantic scoring, and structured audit. <a href="https://github.com/provnai/McpVanguard/releases/tag/v2.2.5">Version 2.2.5</a> raises the default BEH-004 response budget to 64 KiB, hardens Windows Safe Zone canonicalization (fail-closed when paths cannot be canonicalized), honors semantic-inspection timeouts as fail-closed errors, strengthens credential-path deny floors, and extends name-based scope gates (15 Dec 2026). Safe Zones are not OS isolation; URL/IP inspection is not egress control; treat <code>strict</code> as higher enforcement that needs local validation, not a production-readiness claim.</p>
+    <a class="button" href="https://github.com/provnai/McpVanguard">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="AI,Agents,Policy,MCP,Audit,Guardrail">
     <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Agent security</span></div>
     <h3>Cisco DefenseClaw 1.0.13</h3>
