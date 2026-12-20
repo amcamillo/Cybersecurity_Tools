@@ -116,6 +116,12 @@ permalink: /catalog/blue/
     <p>Free and open platform for threat hunting, enterprise security monitoring, and log management, with network visibility (Suricata, Zeek, PCAP), Elastic Agent host visibility, OpenCanary honeypots, and SOC UI for alerts, hunt, and cases. <a href="https://github.com/Security-Onion-Solutions/securityonion/releases/tag/3.5.0-20261208">Version 3.5.0-20261208</a> (9 Dec 2026; <a href="https://blog.securityonion.net/2026/12/security-onion-350-now-available.html">announcement</a>) adds Onion AI Notifications and Schedule tools and upgrades components including Elastic 9.4.10 and Zeek 8.0.12. Security Onion 2.4 reached EOL on 1 Oct 2026; Security Onion 3 requires Oracle Linux 9; Pro features such as MCP Server and some Onion AI capabilities are commercial; review known issues and custom Onion AI skill renames before upgrading (<a href="https://docs.securityonion.net/en/3/main/release-notes">release notes</a>).</p>
     <a class="button" href="https://github.com/Security-Onion-Solutions/securityonion">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,Network,SIEM,NSM,Detection,Open source">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">XDR / SIEM</span></div>
+    <h3>Malcolm 26.12.1</h3>
+    <p>Apache-2.0 (Battelle Energy Alliance / CISA) open-source network traffic analysis suite ingesting full packet captures (PCAP), Zeek logs, and Suricata alerts with Arkime, OpenSearch Dashboards, Logstash/Filebeat, and Keycloak. <a href="https://github.com/cisagov/Malcolm/releases/tag/v26.12.1">Version 26.12.1</a> (18 Dec 2026) overhauls <code>./scripts/configure</code> (unified graphical, dialog, and terminal configuration with integrated auth/certificate setup), adds an OpenSearch Dashboards Reports plugin for paginated PDFs, switches to multi-architecture container tags, and fixes an SFTP upload race in the <code>filebeat</code> container, nginx identity-header/Keycloak token handling gaps, and updates Keycloak to 26.8.3.</p>
+    <a class="button" href="https://github.com/cisagov/Malcolm">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Blue,Vulnerability">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Vulnerability</span></div>
     <h3>Greenbone OpenVAS</h3>

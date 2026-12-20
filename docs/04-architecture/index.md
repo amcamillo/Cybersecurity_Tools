@@ -170,6 +170,12 @@ permalink: /architecture/
     <p>Open-source local enforcement architecture that places skill/MCP/plugin admission checks and per-call prompt/tool-call decisions in front of coding agents, with a loopback gateway, local audit log, and optional OTLP/Splunk export (<a href="https://github.com/cisco-ai-defense/defenseclaw/releases/tag/1.0.13">1.0.13</a>, 12 Dec 2026). Detection Engine v2 runs unconditionally on hook evaluations; observe mode records without blocking, and an optional LLM judge can only add findings. Treat it as one host-side control plane beside identity, sandboxing, and launch-time provenance—not a network proxy—and treat published F1 figures as project-reported.</p>
     <a class="button" href="https://github.com/cisco-ai-defense/defenseclaw">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Architecture,Network,NSM,NTA,Open source">
+    <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">NTA / NSM</span></div>
+    <h3>Malcolm network traffic analysis suite</h3>
+    <p>CISA's Apache-2.0 open-source NTA/NSM visibility architecture that ingests full packet captures (PCAP), Zeek logs, and Suricata alerts with Arkime, OpenSearch Dashboards, Logstash/Filebeat, and Keycloak (<a href="https://github.com/cisagov/Malcolm/releases/tag/v26.12.1">v26.12.1</a>, 18 Dec 2026). Full PCAP retention and multi-container deployment require sizing, storage planning, and hardened auth/upload controls before treating the stack as production-ready.</p>
+    <a class="button" href="https://github.com/cisagov/Malcolm">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Architecture,OT,Critical infrastructure">
     <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">OT</span></div>
     <h3>CISA: Dams Sector Cybersecurity Framework guidance</h3>
