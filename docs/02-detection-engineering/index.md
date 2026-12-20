@@ -68,6 +68,12 @@ permalink: /detection-engineering/
     <p>CISA Detection Rules entry <a href="https://github.com/cisagov/Detection_Rules/blob/main/Sigma_Rules/2026/ARTEX/CISA_SIGMA_261455_r1v1_ARTEX_TLP_CLEAR"><code>CISA_SIGMA_261455_r1v1_ARTEX_TLP_CLEAR</code></a> (incident 261455.r1.v1, TLP:CLEAR, status test) detects ARTEX-related hashes, domains, host/runtime artifacts, and behavioral keywords. CISA linked the rule from its AOF alert revision on 15 Dec 2026 and notes it may update the resource as more information becomes available. Convert with a local Sigma toolchain, map fields to your SIEM/EDR, and expect false positives from authorized testing, research consoles, and historical infrastructure.</p>
     <a class="button" href="https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Cross-platform,Detections,Sigma,Web,Linux,Windows,php2shell">
+    <div class="card__meta"><span class="category-chip">Cross-platform</span><span class="category-chip">Detections</span></div>
+    <h3>SigmaHQ: php2shell and webshell RCE rules</h3>
+    <p>SigmaHQ/sigma <a href="https://github.com/SigmaHQ/sigma/pull/6506">PR #6506</a> (merged 19 Dec 2026; <a href="https://github.com/SigmaHQ/sigma/commit/d0fff952172d12515c112bb79c853868ad58e695">d0fff952</a>) adds an emerging-threat Sigma rule targeting PHP memory corruption artifacts observed in php2shell (CVE-2026-109618/9) PoC execution, and broadens five existing Linux and Windows webshell detection rules to expand web-server parent coverage so they detect process spawns from either a deployed web shell or direct RCE on a public-facing application. Tune web-server child-process rules against legitimate CGI/admin/maintenance workloads in your environment before alerting.</p>
+    <a class="button" href="https://github.com/SigmaHQ/sigma/pull/6506">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Cross-platform,Detections,AI security,MCP,KQL,Splunk">
     <div class="card__meta"><span class="category-chip">Cross-platform</span><span class="category-chip">Detections</span></div>
     <h3>ThreatDefence Agentic Attack Detections 2.16.0</h3>
