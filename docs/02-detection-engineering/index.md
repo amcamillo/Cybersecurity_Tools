@@ -56,6 +56,12 @@ permalink: /detection-engineering/
     <p>Out-of-band Elastic Security prebuilt-rule package dated 10 Dec 2026 adds 1 rule and updates 5. The new rule, Potential NemesIIS ASP.NET Remote Code Execution Attempt (CVE-2026-142748), looks for IIS requests that combine a VB.NET compiler breakout with legacy multi-dot path traversal; five Linux reverse-shell and Busybox rules were also tuned. See the <a href="https://www.elastic.co/guide/en/security/current/prebuilt-rule-8-19-41-prebuilt-rules-8-19-41-summary.html">8.19.41 summary</a>. Version 8.19.40 (8 Dec 2026) added 0 rules and updated 29. Enable only rules supported by local telemetry, then test and tune them.</p>
     <a class="button" href="https://www.elastic.co/guide/en/security/current/prebuilt-rules-downloadable-updates.html">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Splunk,Detections,ESCU,ARTEX,Linux,Web">
+    <div class="card__meta"><span class="category-chip">Splunk</span><span class="category-chip">Detections</span></div>
+    <h3>Splunk Security Content 6.13.0</h3>
+    <p>Apache-2.0 ESCU pack <a href="https://github.com/splunk/security_content/releases/tag/v6.13.0">v6.13.0</a> (17 Dec 2026) adds ARTEX / Agentic Offensive Frameworks detections and analytic story coverage, Linux Auditd detections (audit config/rule removal, PAM changes, host enumeration, cross-process tracing, memfd/eBPF), and web/firewall detections including IIS2Bleed/NemesIIS and Cisco Secure Firewall malformed HTTP chunk (CVE-2026-131524), plus RemotePanel RAT and NFS2ROOT coverage. Validate source types, CIM data models, and lookups before enabling as scheduled correlation searches.</p>
+    <a class="button" href="https://github.com/splunk/security_content/releases/tag/v6.13.0">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Cross-platform,Detections,AI security,Sigma,ARTEX">
     <div class="card__meta"><span class="category-chip">Cross-platform</span><span class="category-chip">Detections</span></div>
     <h3>CISA SIGMA: ARTEX framework IOCs and TTPs</h3>
