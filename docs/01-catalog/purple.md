@@ -38,6 +38,12 @@ permalink: /catalog/purple/
     <p>Turn observed behavior into testable queries and detections.</p>
     <a class="button" href="{{ '/detection-engineering/' | relative_url }}">Explore detections</a>
   </article>
+  <article class="card" data-filter-item data-tags="Purple,Library,Protocols,Validation">
+    <div class="card__meta"><span class="team-chip team-chip--purple">Purple</span><span class="category-chip">Library</span></div>
+    <h3>SpecterOps Manticore</h3>
+    <p>MIT-licensed, cross-platform Go library developed by Remi Gascou / SpecterOps (The Manticore Project) for building offensive and defensive security tools with both high-level clients and fine-grained control over wire-level network protocol behavior (SMB, LDAP, Kerberos, DCE/RPC), helping operators understand which network indicators their implementation choices produce. <a href="https://github.com/TheManticoreProject/Manticore/releases/tag/v1.1.9">Version 1.1.9</a>; <a href="https://specterops.io/blog/2026/12/17/introducing-manticore-a-go-library-for-building-security-tools/">announcement</a> (17 Dec 2026). Use for authorized assessments, protocol research, and detection validation only.</p>
+    <a class="button" href="https://github.com/TheManticoreProject/Manticore">Visit source</a>
+  </article>
 </div>
 </section>
 

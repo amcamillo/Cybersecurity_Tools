@@ -243,6 +243,9 @@ Categories:
 - Adversary behavior knowledge base
   1. MITRE ATT&CK https://attack.mitre.org/
 
+- Security tool libraries
+  1. SpecterOps Manticore https://github.com/TheManticoreProject/Manticore (MIT-licensed, cross-platform Go library by Remi Gascou / SpecterOps (The Manticore Project) for building offensive and defensive security tools with both high-level clients and fine-grained control over wire-level network protocol behavior (SMB, LDAP, Kerberos, DCE/RPC), helping operators understand which network indicators their implementation choices produce. [v1.1.9](https://github.com/TheManticoreProject/Manticore/releases/tag/v1.1.9); [announcement](https://specterops.io/blog/2026/12/17/introducing-manticore-a-go-library-for-building-security-tools/) (17 Dec 2026). Use for authorized assessments, protocol research, and detection validation only)
+
 ------------
 
 ## Detection Engineering

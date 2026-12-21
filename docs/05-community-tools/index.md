@@ -56,6 +56,12 @@ permalink: /community-tools/
     <p>Community Apache-2.0 project that grades official MCP registry servers daily, fingerprints reachable remote tools, and provides a local lock/check workflow for config drift. <a href="https://github.com/anardimontlv/mcpwatch/releases/tag/v0.3.5">Version 0.3.5</a> adds a Claude Code plugin and readable radar diffs (1 Dec 2026); <a href="https://github.com/anardimontlv/mcpwatch/releases/tag/v0.3.6">0.3.6</a> reduces false tool-poisoning grades (17 Dec 2026); <a href="https://github.com/anardimontlv/mcpwatch/releases/tag/v0.3.7">0.3.7</a> adds a local <code>mcpwatch gateway</code>, developer-machine reporting in the org view, and a pre-forward <code>guard</code> check (17 Dec 2026). Grades are automated signals, not audits.</p>
     <a class="button" href="https://github.com/anardimontlv/mcpwatch">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Purple,Library,Protocols,Validation">
+    <div class="card__meta"><span class="team-chip team-chip--purple">Purple</span><span class="category-chip">Library</span></div>
+    <h3>SpecterOps Manticore</h3>
+    <p>MIT-licensed, cross-platform Go library developed by Remi Gascou / SpecterOps (The Manticore Project) for building offensive and defensive security tools with both high-level clients and fine-grained control over wire-level network protocol behavior (SMB, LDAP, Kerberos, DCE/RPC), helping operators understand which network indicators their implementation choices produce. <a href="https://github.com/TheManticoreProject/Manticore/releases/tag/v1.1.9">Version 1.1.9</a>; <a href="https://specterops.io/blog/2026/12/17/introducing-manticore-a-go-library-for-building-security-tools/">announcement</a> (17 Dec 2026). Use for authorized assessments, protocol research, and detection validation only.</p>
+    <a class="button" href="https://github.com/TheManticoreProject/Manticore">Visit source</a>
+  </article>
 </div>
 </section>
 
