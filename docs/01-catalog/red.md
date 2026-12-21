@@ -109,6 +109,12 @@ permalink: /catalog/red/
     <p>AGPL-3.0 AI pentester for web applications and APIs. It executes real exploits: use it only against non-production applications you own or have explicit written authorization to test.</p>
     <a class="button" href="https://github.com/KeygraphHQ/shannon">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Red,Web,AI,High risk">
+    <div class="card__meta"><span class="team-chip team-chip--red">Red</span><span class="category-chip">High risk</span></div>
+    <h3>RedAmon</h3>
+    <p>MIT-licensed, self-hosted open-source AI penetration testing framework (runs in Docker; supports local or remote LLMs) that maps attack surface into a graph, runs sandboxed exploitation from a Kali container with human approval gates, supports bidirectional MCP integration, and can propose remediation pull requests. <a href="https://github.com/samugit83/redamon/releases/tag/v8.0.0">Version 8.0.0</a>; <a href="https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/">coverage</a> (21 Dec 2026). <strong>High risk</strong> — use strictly on systems you own or have explicit written authorization to test, inside isolated/sandboxed environments; keep human approval gates enabled; review LLM data-handling boundaries if using external model APIs. This catalog links the repository with caveats only and does not provide offensive procedures or code.</p>
+    <a class="button" href="https://github.com/samugit83/redamon">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Red,Identity,Directory">
     <div class="card__meta"><span class="team-chip team-chip--red">Red</span><span class="category-chip">Identity</span></div>
     <h3>BloodHound Community Edition</h3>

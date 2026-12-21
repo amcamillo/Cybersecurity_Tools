@@ -197,6 +197,7 @@ Categories:
 - AI pentesting agents (authorized targets only)
   1. Strix https://github.com/usestrix/strix (run in an isolated VM; avoid 1.0.0–1.0.2, CVE-2026-15519)
   2. Shannon https://github.com/KeygraphHQ/shannon (AGPL-3.0; executes real exploits—use only against non-production apps you own or have explicit written authorization to test)
+  3. RedAmon https://github.com/samugit83/redamon (MIT self-hosted open-source AI penetration testing framework; runs in Docker with local or remote LLMs; maps attack surface into a graph, runs sandboxed exploitation from a Kali container with human approval gates, supports bidirectional MCP integration, and can propose remediation pull requests. [v8.0.0](https://github.com/samugit83/redamon/releases/tag/v8.0.0); [coverage](https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/) (21 Dec 2026). **High risk** — use strictly on systems you own or have explicit written authorization to test, inside isolated/sandboxed environments; keep human approval gates enabled; review LLM data-handling boundaries if using external model APIs)
 
 - Secret validation (authorized incident response only)
   1. TruffleHog https://github.com/trufflesecurity/trufflehog (AGPL-3.0 v3; older versions differ and the enterprise product is separate; can verify credentials against live service APIs and analyze permissions—never test credentials found in public code without explicit authorization)

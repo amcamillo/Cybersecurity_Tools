@@ -290,6 +290,12 @@ permalink: /ai-security/
     <p>Apache-2.0 open-source Go deception proxy by Manifold Security designed to defend websites and APIs against AI-powered attackers by diverting autonomous agents into fake credentials, decoy APIs, and simulated writes while logging attacker activity before requests reach the real application. <a href="https://www.manifold.security/blog/chicane-open-source-web-decoy">Announcement</a> (17 Dec 2026). <a href="https://github.com/manifold-security/chicane/releases/tag/v0.2.0">Version 0.2.0</a> (21 Dec 2026) publishes a container image and Helm chart with checksums/SLSA provenance, hardens STS/KMS/GraphQL/MCP/wp-login deception stealth, and fixes Redis pipeline pool handling. Deploy decoys carefully so legitimate users, monitors, or crawlers are not misrouted; treat decoy telemetry as investigative signal.</p>
     <a class="button" href="https://github.com/manifold-security/chicane">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,Red teaming,Pentesting,High risk,Authorized testing">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Authorized testing</span></div>
+    <h3>RedAmon 8.0.0</h3>
+    <p>MIT-licensed, self-hosted open-source AI penetration testing framework (runs in Docker; supports local or remote LLMs) that maps attack surface into a graph, runs sandboxed exploitation from a Kali container with human approval gates, supports bidirectional MCP integration, and can propose remediation pull requests. <a href="https://github.com/samugit83/redamon/releases/tag/v8.0.0">Version 8.0.0</a>; <a href="https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/">coverage</a> (21 Dec 2026). <strong>High risk</strong> — use strictly on systems you own or have explicit written authorization to test, inside isolated/sandboxed environments; keep human approval gates enabled; review LLM data-handling boundaries if using external model APIs. This page links the repository with caveats only and does not provide offensive procedures or code.</p>
+    <a class="button" href="https://github.com/samugit83/redamon">Visit source</a>
+  </article>
 </div>
 </section>
 
