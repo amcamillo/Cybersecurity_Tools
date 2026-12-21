@@ -404,5 +404,11 @@ permalink: /catalog/blue/
     <p>Apache-2.0 Cisco AI Defense scanner for MCP servers, tools, prompts, resources, and server instructions, combining YARA rules with optional LLM analysis and optional Cisco AI Defense inspect API. Also supports static/offline JSON scans, behavioral source analysis, PyPI/npm package scans, and vulnerable-package checks. <a href="https://github.com/cisco-ai-defense/mcp-scanner/releases/tag/4.8.9">Version 4.8.9</a> (15 Dec 2026) adds YARA rules for invisible-character, base64, and exfiltration-URL tool poisoning, and fixes Unicode-smuggling decoding before matching plus venv site-packages auditing for pip-audit. Live scans contact the target; Cisco AI Defense and LLM engines need API keys; findings are signals to validate, not audits.</p>
     <a class="button" href="https://github.com/cisco-ai-defense/mcp-scanner">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,AI security,Agents,Skills,Scanner">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">AI security</span></div>
+    <h3>Cisco Skill Scanner</h3>
+    <p>Cisco AI Defense open-source security scanner for AI agent skill files (<code>SKILL.md</code> and bundled scripts). <a href="https://github.com/cisco-ai-defense/skill-scanner/releases/tag/2.3.4">Version 2.3.4</a> (21 Dec 2026) closes scanner bypasses—scans <code>SKILL.md</code> frontmatter with CRLF line endings or empty bodies, splits frontmatter on delimiter lines, classifies scripts with shebangs or unrecognized extensions as code, and restricts hidden-file and <code>rm -rf</code> exemptions—and updates the bundled Cisco AI Security and Safety Taxonomy to 2.2.0 (mapping AI Defense PII/PCI/PHI findings to AITech-8.3 / AISubtech-8.3.3). Automated findings are signals to validate, not formal security audits.</p>
+    <a class="button" href="https://github.com/cisco-ai-defense/skill-scanner">Visit source</a>
+  </article>
 </div>
 </section>
