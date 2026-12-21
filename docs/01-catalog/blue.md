@@ -218,6 +218,12 @@ permalink: /catalog/blue/
     <p>MIT-licensed internal-network deception platform with decoy servers, honeytokens, and an attack-path console (Nov 2026). Community Edition is limited to three decoys and supports fresh installs only.</p>
     <a class="button" href="https://github.com/RedSideSecurity/ReD-Pot">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,Web,Deception,AI security">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Deception</span></div>
+    <h3>Manifold Chicane</h3>
+    <p>Apache-2.0 open-source Go deception proxy by Manifold Security designed to defend websites and APIs against AI-powered attackers by diverting autonomous agents into fake credentials, decoy APIs, and simulated writes while logging attacker activity before requests reach the real application. <a href="https://www.manifold.security/blog/chicane-open-source-web-decoy">Announcement</a> (17 Dec 2026). <a href="https://github.com/manifold-security/chicane/releases/tag/v0.2.0">Version 0.2.0</a> (21 Dec 2026) publishes a container image and Helm chart with checksums/SLSA provenance, hardens STS/KMS/GraphQL/MCP/wp-login deception stealth, and fixes Redis pipeline pool handling. Deploy decoys carefully so legitimate users, monitors, or crawlers are not misrouted; treat decoy telemetry as investigative signal.</p>
+    <a class="button" href="https://github.com/manifold-security/chicane">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Blue,Secrets,Git,AI security">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Secrets</span></div>
     <h3>GitHub secret scanning on demand</h3>

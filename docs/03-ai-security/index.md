@@ -284,6 +284,12 @@ permalink: /ai-security/
     <p>Cisco AI Defense open-source security scanner for AI agent skill files (<code>SKILL.md</code> and bundled scripts). <a href="https://github.com/cisco-ai-defense/skill-scanner/releases/tag/2.3.4">Version 2.3.4</a> (21 Dec 2026) closes scanner bypasses—scans <code>SKILL.md</code> frontmatter with CRLF line endings or empty bodies, splits frontmatter on delimiter lines, classifies scripts with shebangs or unrecognized extensions as code, and restricts hidden-file and <code>rm -rf</code> exemptions—and updates the bundled Cisco AI Security and Safety Taxonomy to 2.2.0 (mapping AI Defense PII/PCI/PHI findings to AITech-8.3 / AISubtech-8.3.3). Automated findings are signals to validate, not formal security audits.</p>
     <a class="button" href="https://github.com/cisco-ai-defense/skill-scanner">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,Web,Deception,Defense">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Deception</span></div>
+    <h3>Manifold Chicane 0.2.0</h3>
+    <p>Apache-2.0 open-source Go deception proxy by Manifold Security designed to defend websites and APIs against AI-powered attackers by diverting autonomous agents into fake credentials, decoy APIs, and simulated writes while logging attacker activity before requests reach the real application. <a href="https://www.manifold.security/blog/chicane-open-source-web-decoy">Announcement</a> (17 Dec 2026). <a href="https://github.com/manifold-security/chicane/releases/tag/v0.2.0">Version 0.2.0</a> (21 Dec 2026) publishes a container image and Helm chart with checksums/SLSA provenance, hardens STS/KMS/GraphQL/MCP/wp-login deception stealth, and fixes Redis pipeline pool handling. Deploy decoys carefully so legitimate users, monitors, or crawlers are not misrouted; treat decoy telemetry as investigative signal.</p>
+    <a class="button" href="https://github.com/manifold-security/chicane">Visit source</a>
+  </article>
 </div>
 </section>
 

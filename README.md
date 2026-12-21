@@ -157,6 +157,7 @@ Categories:
 
 - Deception
   1. ReD-Pot Community Edition https://github.com/RedSideSecurity/ReD-Pot (MIT internal-network decoys, honeytokens, and attack-path console; Community Edition is limited to three decoys and supports fresh installs only)
+  2. Manifold Chicane https://github.com/manifold-security/chicane (Apache-2.0 open-source Go deception proxy by Manifold Security designed to defend websites and APIs against AI-powered attackers by diverting autonomous agents into fake credentials, decoy APIs, and simulated writes while logging attacker activity before requests reach the real application; [announcement](https://www.manifold.security/blog/chicane-open-source-web-decoy) (17 Dec 2026). [v0.2.0](https://github.com/manifold-security/chicane/releases/tag/v0.2.0) (21 Dec 2026) publishes a container image and Helm chart with checksums/SLSA provenance, hardens STS/KMS/GraphQL/MCP/wp-login deception stealth, and fixes Redis pipeline pool handling. Deploy decoys carefully so legitimate users, monitors, or crawlers are not misrouted; treat decoy telemetry as investigative signal)
 
 📝 Reports
 - Monthly News and reports
