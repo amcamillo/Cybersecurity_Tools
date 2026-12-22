@@ -170,6 +170,12 @@ permalink: /ai-security/
     <p>Apache-2.0 agentic SOC orchestrator for triage, investigation, hunting, and approved response through existing tools. It is not a SIEM or raw-log store. <a href="https://github.com/Vigil-SOC/vigil/releases/tag/v1.3.0">Version 1.3.0</a> adds second instances of the same integration, investigate conclude/blocked_attempt/resolved case flows, by-layer posture evaluation with compare/history over REST and MCP, and a MITRE detection-evaluation skill (8 Dec 2026). <a href="https://github.com/Vigil-SOC/vigil/releases/tag/v1.4.0">Version 1.4.0</a> (16 Dec 2026) adds use-case check scenarios and reports, model comparison and model cards (automatic model changes off by default), Day 1 Report KEV follow-through, declared decoys, signed SPDX SBOMs for each Vigil image, and Claude Code skills. Pin a stable release, constrain MCP and model access, and retain human approval for external actions.</p>
     <a class="button" href="https://github.com/Vigil-SOC/vigil">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,SOC,Automation,MCP,Detection">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">SOC automation</span></div>
+    <h3>AiSOC 24.5.0</h3>
+    <p>AGPL-3.0 self-hostable open-source AI Security Operations Center providing alert fusion, LLM-agent triage, MITRE ATT&amp;CK investigation, a replayable decision ledger for every agent step, and an MCP server (Claude, Cursor, Continue); runs with no API keys required. <a href="https://github.com/beenuar/AiSOC/releases/tag/v24.5.0">Version 24.5.0</a> (20 Dec 2026) chains evidence bundles per investigation run via <code>chain_uid</code> and <code>prev_event</code> (verified by <code>verify_bundle()</code>) and adds OCSF serialization/authority metadata to bundle attestations.</p>
+    <a class="button" href="https://github.com/beenuar/AiSOC">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="AI,MCP,Reference,Security update">
     <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">MCP security</span></div>
     <h3>MCP reference servers 2.8</h3>
