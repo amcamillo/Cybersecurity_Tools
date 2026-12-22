@@ -262,9 +262,15 @@ Categories:
 - Language reference
   1. CrowdStrike Query Language https://library.humio.com/crowdstrike-query-language/cql.html
 
+- Sigma translation backends
+  1. pySigma-backend-crowdstrike https://github.com/SigmaHQ/pySigma-backend-crowdstrike (LGPL-2.1 official Sigma-to-CrowdStrike LogScale (CQL) processing pipeline. [v4.0.0](https://github.com/SigmaHQ/pySigma-backend-crowdstrike/releases/tag/v4.0.0) (10 Dec 2026) adds Sigma correlation rules for LogScale, `file_event`/`registry_event`/`file_delete` log sources, requires pySigma 2 (`^2.0.1`), and patches two query-injection issues affecting <=3.0.0 ([GHSA-wp76-qvvw-5rv2](https://github.com/advisories/GHSA-wp76-qvvw-5rv2) and [GHSA-j2fq-rfqp-854h](https://github.com/advisories/GHSA-j2fq-rfqp-854h)); regenerate deployed queries after upgrading)
+
 ### Splunk
 - Language reference
   1. Search Processing Language (SPL) https://help.splunk.com/en/splunk-enterprise/spl-search-reference
+
+- Sigma translation backends
+  1. pySigma-backend-splunk https://github.com/SigmaHQ/pySigma-backend-splunk (LGPL-2.1 official Sigma-to-Splunk (SPL/SPL2/CIM) backend. [v3.3.0](https://github.com/SigmaHQ/pySigma-backend-splunk/releases/tag/v3.3.0) (17 Dec 2026) adds a `streamstats` sliding-window correlation method, preserves `registry_delete` in CIM queries, and accepts `month` as a `tstats_span` unit)
 
 - Published detections
   1. PHP2Shell analytic story (Splunk Threat Research Team) https://research.splunk.com/stories/php2shell/

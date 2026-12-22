@@ -20,6 +20,12 @@ permalink: /detection-engineering/splunk/
     <p>Search Processing Language documentation linked by this repository.</p>
     <a class="button" href="https://docs.splunk.com/Documentation/Splunk/latest/SearchReference/WhatsInThisManual">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="SPL,Sigma,Splunk,Backend,CIM">
+    <div class="card__meta"><span class="category-chip">Sigma</span><span class="category-chip">Splunk</span></div>
+    <h3>pySigma-backend-splunk 3.3.0</h3>
+    <p>LGPL-2.1 official Sigma-to-Splunk (SPL/SPL2/CIM) backend from SigmaHQ. <a href="https://github.com/SigmaHQ/pySigma-backend-splunk/releases/tag/v3.3.0">Version 3.3.0</a> (17 Dec 2026) adds a <code>streamstats</code> sliding-window correlation method, preserves <code>registry_delete</code> in CIM queries, and accepts <code>month</code> as a <code>tstats_span</code> unit.</p>
+    <a class="button" href="https://github.com/SigmaHQ/pySigma-backend-splunk">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="SPL,Detections,Splunk">
     <div class="card__meta"><span class="category-chip">Detections</span><span class="category-chip">Splunk</span></div>
     <h3>PHP2Shell analytic story</h3>
