@@ -302,6 +302,12 @@ permalink: /catalog/blue/
     <p>Anthropic's MIT-licensed GitHub Action and Claude Code security-review prompt for contextual, diff-aware code review. Python orchestration invokes Claude Code and filters findings, then can comment on pull requests and upload artifacts. It adds semantic review alongside SAST but does not replace tests or human AppSec review.</p>
     <a class="button" href="https://github.com/anthropics/claude-code-security-review">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,AppSec,AI security,Git">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">AppSec</span></div>
+    <h3>OpenAI Codex Security</h3>
+    <p>Apache-2.0 open-source Codex Security CLI, TypeScript SDK (<a href="https://www.npmjs.com/package/@openai/codex-security"><code>@openai/codex-security</code></a> on npm), and GitHub Action for finding, validating, and fixing security vulnerabilities. <a href="https://github.com/openai/codex-security/releases/tag/npm-v0.16.0">npm-v0.16.0</a> / <a href="https://github.com/openai/codex-security/releases/tag/action-v0.16.0">action-v0.16.0</a> (22 Dec 2026) promote <code>cs optimize-container</code> to a regular CLI command and tighten scan-comparison <code>resolved</code> criteria so a finding is marked resolved only when every prior occurrence has a documented fix at the scanned commit and every affected location was reviewed. Review generated fixes before merging.</p>
+    <a class="button" href="https://github.com/openai/codex-security">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Blue,AppSec,AI security,Audit">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">AI security</span></div>
     <h3>Cloudflare security-audit-skill</h3>

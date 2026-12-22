@@ -98,6 +98,12 @@ permalink: /ai-security/
     <p>MIT-licensed Claude Code and Codex plugin for AI-assisted static security review (Nov 2026). It is a one-time, unsupported release; use an isolated environment, review every finding, and account for code sent to the model provider.</p>
     <a class="button" href="https://github.com/Commonwealth-Bank-of-Australia/CodeCheck">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,AppSec,Scanner,Git">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">AppSec</span></div>
+    <h3>OpenAI Codex Security 0.16.0</h3>
+    <p>Apache-2.0 open-source Codex Security CLI, TypeScript SDK (<a href="https://www.npmjs.com/package/@openai/codex-security"><code>@openai/codex-security</code></a> on npm), and GitHub Action for finding, validating, and fixing security vulnerabilities. <a href="https://github.com/openai/codex-security/releases/tag/npm-v0.16.0">npm-v0.16.0</a> / <a href="https://github.com/openai/codex-security/releases/tag/action-v0.16.0">action-v0.16.0</a> (22 Dec 2026) promote <code>cs optimize-container</code> to a regular CLI command and tighten scan-comparison <code>resolved</code> criteria so a finding is marked resolved only when every prior occurrence has a documented fix at the scanned commit and every affected location was reviewed. Review generated fixes before merging.</p>
+    <a class="button" href="https://github.com/openai/codex-security">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="AI,Threat research,Agents">
     <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Threat research</span></div>
     <h3>Google: Agentic Threat Activity Crosses a Significant Threshold</h3>
