@@ -44,6 +44,12 @@ permalink: /catalog/purple/
     <p>MIT-licensed, cross-platform Go library developed by Remi Gascou / SpecterOps (The Manticore Project) for building offensive and defensive security tools with both high-level clients and fine-grained control over wire-level network protocol behavior (SMB, LDAP, Kerberos, DCE/RPC), helping operators understand which network indicators their implementation choices produce. <a href="https://github.com/TheManticoreProject/Manticore/releases/tag/v1.1.9">Version 1.1.9</a>; <a href="https://specterops.io/blog/2026/12/17/introducing-manticore-a-go-library-for-building-security-tools/">announcement</a> (17 Dec 2026). Use for authorized assessments, protocol research, and detection validation only.</p>
     <a class="button" href="https://github.com/TheManticoreProject/Manticore">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Purple,Simulation,Validation">
+    <div class="card__meta"><span class="team-chip team-chip--purple">Purple</span><span class="category-chip">Simulation</span></div>
+    <h3>CMU SEI GHOSTS</h3>
+    <p>CMU permissive MIT-style license (Copyright 2017-2026 Carnegie Mellon University; third-party software carries separate terms). Open-source user/NPC simulation framework by Carnegie Mellon University Software Engineering Institute for cyber ranges, training, exercises, and detection validation. Installs clients on target hosts and runs server-orchestrated timelines of realistic office, browser, and remote activity so blue, red, and purple teams have believable background traffic. <a href="https://github.com/cmu-sei/GHOSTS/releases/tag/9.9.2">Version 9.9.2</a> (16 Dec 2026); <a href="https://www.helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework/">coverage</a> (23 Dec 2026). Server sign-in/authentication is disabled by default—enable authentication and restrict network access before exposing the server; use only in isolated/authorized cyber ranges or lab environments.</p>
+    <a class="button" href="https://github.com/cmu-sei/GHOSTS">Visit source</a>
+  </article>
 </div>
 </section>
 

@@ -241,6 +241,9 @@ Categories:
   1. Atomic Red Team https://github.com/redcanaryco/atomic-red-team
   2. Apache Caldera https://caldera.apache.org/ ([demo in this repo](Demos/README.md))
 
+- User / NPC simulation
+  1. CMU SEI GHOSTS https://github.com/cmu-sei/GHOSTS (CMU permissive MIT-style license; open-source user/NPC simulation framework by Carnegie Mellon University Software Engineering Institute for cyber ranges, training, exercises, and detection validation. Installs clients on target hosts and runs server-orchestrated timelines of realistic office, browser, and remote activity so blue, red, and purple teams have believable background traffic. [v9.9.2](https://github.com/cmu-sei/GHOSTS/releases/tag/9.9.2) (16 Dec 2026); [coverage](https://www.helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework/) (23 Dec 2026). Server sign-in/authentication is disabled by default—enable authentication and restrict network access before exposing the server; use only in isolated/authorized cyber ranges or lab environments)
+
 👩‍💻 Open Source
 - Adversary behavior knowledge base
   1. MITRE ATT&CK https://attack.mitre.org/
