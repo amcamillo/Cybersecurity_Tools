@@ -320,6 +320,12 @@ permalink: /ai-security/
     <p>Cyber-specialized variant of GPT-6.2 Astra designated &quot;Critical in Cybersecurity&quot; under OpenAI's Preparedness Framework for authorized security work (vulnerability discovery, exploit development, web pentesting, and binary/firmware analysis and patching) (<a href="https://openai.com/index/introducing-gpt-6-2-cyber/">announcement</a>, 21 Dec 2026; <a href="https://deploymentsafety.openai.com/gpt-6-2-cyber">System Card</a>). Available through the OpenAI API, Codex, and Amazon Bedrock to vetted Daybreak Red members (requiring account verification, strong authentication, and organizational controls such as IP allowlisting), alongside expanded Daybreak Blue testing of GPT-6 Astra and GPT-6.1 Sol with fewer refusals. OpenAI reports 82.7% arbitrary code execution on ExploitBench Plus (Chrome renderer); treat as vendor-reported figures and strictly authorized-scope defensive/testing use only.</p>
     <a class="button" href="https://openai.com/index/introducing-gpt-6-2-cyber/">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,Evaluation,Benchmark,Agentic">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Evaluation</span></div>
+    <h3>MLCommons AILuminate Agentic Security 1.0</h3>
+    <p>Self-service benchmark from MLCommons' AI Risk and Reliability working group delivered via the Candela platform, evaluating an LLM's resistance to six classes of high-priority harms delivered via five agentic-specific attack mechanisms using a non-LLM deterministic evaluator and stateful simulated APIs (<a href="https://mlcommons.org/2026/12/agentic-security-1-0-launch/">launch post</a>, 16 Dec 2026; <a href="https://mlcommons.org/ailuminate/agentic-security/">benchmark</a>). Initial evaluation across 13 frontier, commercial, and open-weight models reported an average susceptibility rate of nearly 40%, often completing the assigned task while also executing forbidden actions. Free for MLCommons members via Candela (not yet open to non-members).</p>
+    <a class="button" href="https://mlcommons.org/2026/12/agentic-security-1-0-launch/">Visit source</a>
+  </article>
 </div>
 </section>
 
