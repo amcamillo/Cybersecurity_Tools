@@ -158,6 +158,9 @@ Categories:
 - Linux DFIR
   1. Iwatobi https://github.com/Yamato-Security/iwatobi (AGPL-3.0 native Sigma scanner and timeline generator for Linux text logs; first release Oct 2026, validate in your environment)
 
+- DFIR / Threat Hunting
+  1. Velocidex Velociraptor https://github.com/Velocidex/velociraptor (AGPL-3.0; docs at [docs.velociraptor.app](https://docs.velociraptor.app/); open-source endpoint visibility, digital forensics, and incident response (DFIR) platform using Velociraptor Query Language (VQL) for live endpoint collection, threat hunting, and continuous monitoring. [v0.77.6](https://github.com/Velocidex/velociraptor/releases/tag/v0.77.6) (22 Dec 2026) fixes a materializer deadlock that could hang the offline collector (#5260), creates per-user temp directories for VQL queries (#5279), and fixes asset downloads without a length parameter (#5259))
+
 - Deception
   1. ReD-Pot Community Edition https://github.com/RedSideSecurity/ReD-Pot (MIT internal-network decoys, honeytokens, and attack-path console; Community Edition is limited to three decoys and supports fresh installs only)
   2. Manifold Chicane https://github.com/manifold-security/chicane (Apache-2.0 open-source Go deception proxy by Manifold Security designed to defend websites and APIs against AI-powered attackers by diverting autonomous agents into fake credentials, decoy APIs, and simulated writes while logging attacker activity before requests reach the real application; [announcement](https://www.manifold.security/blog/chicane-open-source-web-decoy) (17 Dec 2026). [v0.2.0](https://github.com/manifold-security/chicane/releases/tag/v0.2.0) (21 Dec 2026) publishes a container image and Helm chart with checksums/SLSA provenance, hardens STS/KMS/GraphQL/MCP/wp-login deception stealth, and fixes Redis pipeline pool handling. Deploy decoys carefully so legitimate users, monitors, or crawlers are not misrouted; treat decoy telemetry as investigative signal)

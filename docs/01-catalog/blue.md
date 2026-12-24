@@ -206,6 +206,12 @@ permalink: /catalog/blue/
     <p>AGPL-3.0 native Sigma scanner and fast-forensics timeline generator for Linux text logs. This is a first public release (Oct 2026); validate its rules and output in your environment.</p>
     <a class="button" href="https://github.com/Yamato-Security/iwatobi">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,DFIR,Threat Hunting,Endpoint">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">DFIR</span></div>
+    <h3>Velocidex Velociraptor</h3>
+    <p>AGPL-3.0 open-source endpoint visibility, digital forensics, and incident response (DFIR) platform using Velociraptor Query Language (VQL) for live endpoint collection, threat hunting, and continuous monitoring (docs at <a href="https://docs.velociraptor.app/">docs.velociraptor.app</a>). <a href="https://github.com/Velocidex/velociraptor/releases/tag/v0.77.6">Version 0.77.6</a> (22 Dec 2026) fixes a materializer deadlock that could hang the offline collector (#5260), creates per-user temp directories for VQL queries (#5279), and fixes asset downloads without a length parameter (#5259).</p>
+    <a class="button" href="https://github.com/Velocidex/velociraptor">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Blue,AppSec,AI security">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">AppSec</span></div>
     <h3>CodeCheck by CommBank</h3>

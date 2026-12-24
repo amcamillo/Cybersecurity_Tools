@@ -68,6 +68,12 @@ permalink: /community-tools/
     <p>CMU permissive MIT-style license (Copyright 2017-2026 Carnegie Mellon University; third-party software carries separate terms). Open-source user/NPC simulation framework by Carnegie Mellon University Software Engineering Institute for cyber ranges, training, exercises, and detection validation. Installs clients on target hosts and runs server-orchestrated timelines of realistic office, browser, and remote activity so blue, red, and purple teams have believable background traffic. <a href="https://github.com/cmu-sei/GHOSTS/releases/tag/9.9.2">Version 9.9.2</a> (16 Dec 2026); <a href="https://www.helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework/">coverage</a> (23 Dec 2026). Server sign-in/authentication is disabled by default—enable authentication and restrict network access before exposing the server; use only in isolated/authorized cyber ranges or lab environments.</p>
     <a class="button" href="https://github.com/cmu-sei/GHOSTS">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,DFIR,Threat Hunting,Endpoint">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">DFIR</span></div>
+    <h3>Velocidex Velociraptor</h3>
+    <p>AGPL-3.0 open-source endpoint visibility, digital forensics, and incident response (DFIR) platform using Velociraptor Query Language (VQL) for live endpoint collection, threat hunting, and continuous monitoring (docs at <a href="https://docs.velociraptor.app/">docs.velociraptor.app</a>). <a href="https://github.com/Velocidex/velociraptor/releases/tag/v0.77.6">Version 0.77.6</a> (22 Dec 2026) fixes a materializer deadlock that could hang the offline collector (#5260), creates per-user temp directories for VQL queries (#5279), and fixes asset downloads without a length parameter (#5259).</p>
+    <a class="button" href="https://github.com/Velocidex/velociraptor">Visit source</a>
+  </article>
 </div>
 </section>
 
