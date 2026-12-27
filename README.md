@@ -71,6 +71,7 @@ Categories:
 
 - Web application firewall and runtime security
   1. WAFio 2.0 https://wafio.cloud/blog/wafio-2-released-rust-waf-agent-open-source (most components are now source-available under GPL licenses, including the [Rust reverse-proxy agent](https://github.com/Wafio/wafio-agent-waf); v2 removes OWASP CRS in favor of WAFio's semantic engines, so treat published performance figures as vendor-run and tune in log mode before blocking)
+  2. ModSecurity https://github.com/owasp-modsecurity/ModSecurity (Apache-2.0 open-source WAF engine for Apache, IIS, and Nginx. [v3.0.19](https://github.com/owasp-modsecurity/ModSecurity/releases/tag/v3.0.19) (21 Dec 2026) fixes 53 security advisories and makes request-body parsers, transformations, limits, and some configuration forms stricter—traffic that previously passed can now be blocked and some configs that loaded before may fail to load; read each Behaviour change note before upgrading, and pair with a current rule set such as OWASP CRS)
 
 💻 Endpoint
 - Endpoint EDR

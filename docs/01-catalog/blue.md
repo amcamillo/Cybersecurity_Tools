@@ -338,6 +338,12 @@ permalink: /catalog/blue/
     <p>Web application firewall and runtime-security stack whose control plane, dashboard, host agent, and <a href="https://github.com/Wafio/wafio-agent-waf">Rust reverse-proxy agent</a> are now published under open-source licenses (Nov 2026). Version 2 removes OWASP CRS in favor of WAFio's semantic engines; treat its performance figures as vendor-run and tune engines in log mode before blocking.</p>
     <a class="button" href="https://wafio.cloud/blog/wafio-2-released-rust-waf-agent-open-source">Visit announcement</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,Web,WAF,Runtime security">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Web</span></div>
+    <h3>ModSecurity v3.0.19</h3>
+    <p>Apache-2.0 open-source web application firewall engine for Apache, IIS, and Nginx. <a href="https://github.com/owasp-modsecurity/ModSecurity/releases/tag/v3.0.19">Version 3.0.19</a> (21 Dec 2026) fixes 53 security advisories and tightens multipart/XML request-body parsing, several transformations, argument/body limits, and configuration forms that previously loaded as something else. The project warns that traffic which passed before can now be blocked and that some configurations no longer load—read each Behaviour change note before upgrading and validate in detection/log mode with your rule set.</p>
+    <a class="button" href="https://github.com/owasp-modsecurity/ModSecurity/releases/tag/v3.0.19">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Blue,Linux,Runtime security,eBPF">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Runtime security</span></div>
     <h3>Shirudo</h3>
