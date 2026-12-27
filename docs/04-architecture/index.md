@@ -112,6 +112,12 @@ permalink: /architecture/
   </article>
   <article class="card" data-filter-item data-tags="Architecture,AI,Exposure management,Detection,Incident response">
     <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">AI-enabled threats</span></div>
+    <h3>Microsoft: Beyond ARTEX / CyberStrikeAI AOF research</h3>
+    <p>Microsoft Security Research architecture takeaways from CyberStrikeAI-associated AOF activity (<a href="https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/">21 Dec 2026</a>): maintain a current inventory of internet-facing assets, keep recoverable credentials out of compromised applications, limit outbound traffic to approved destinations, and rehearse escalation before an incident. The post recounts an ISP intrusion where peer servers received web shells within 13 minutes of the first observed command and later notes the operator replaced the CyberStrikeAI console with a rebranded ARTEX variant on the same infrastructure. Link the Microsoft research only; do not treat it as authorization or tooling for offensive use.</p>
+    <a class="button" href="https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/">Visit source</a>
+  </article>
+  <article class="card" data-filter-item data-tags="Architecture,AI,Exposure management,Detection,Incident response">
+    <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">AI-enabled threats</span></div>
     <h3>FBI IC3: Super Intelligence automated attacks PSA</h3>
     <p>FBI PSA I-120526-PSA on SI-enabled agentic attacks (ARTEX and similar) against US government and private-sector entities (5 Dec 2026). Architecture priorities include shrinking internet-facing attack surface, replacing long-lived machine credentials with short-lived scoped tokens, enabling automatic credential revocation and host isolation, rate-limiting high-impact APIs, and requiring human validation before systems that ingest untrusted content can change records, payments, or settings. Treat published addresses as historically observed and corroborate before blocking; pair detections with <a href="https://github.com/ThreatDefence/agentic-attack-detections/releases/tag/v2.15.1">ThreatDefence v2.15.1</a>.</p>
     <a class="button" href="https://www.ic3.gov/PSA/2026/PSA261205">Visit source</a>
