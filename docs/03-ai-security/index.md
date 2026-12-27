@@ -44,6 +44,12 @@ permalink: /ai-security/
     <p>OWASP Artificial Intelligence Security Verification Standard: testable requirements for AI-enabled applications across 12 chapters (incl. agentic orchestration and MCP), at three levels aligned with ASVS. v1.01 has 213 active requirements; cite the version with each requirement ID (Oct 2026).</p>
     <a class="button" href="https://github.com/OWASP/AISVS/releases">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,Standard,Methodology,Agents,Scoring">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Standard</span></div>
+    <h3>OWASP AIVSS v1.0</h3>
+    <p>OWASP Agentic AI Vulnerability Scoring System <a href="https://aivss.owasp.org/">v1.0</a> (22 Dec 2026; <a href="https://aivss.owasp.org/assets/OWASP-AIVSS-v1.0.pdf">PDF</a>; <a href="https://aivss.owasp.org/calculator/">calculator</a>), jointly published with AIUC-1, OWASP AI Exchange, and OWASP Citizen Development Top 10. Keeps an unmodified FIRST CVSS v4.0 score and adds five categorical agentic metrics (LC, CP, AP, RH, ES), an Agentic Effect Class ladder (A2/A1/AX/A0), and lookup-table AIVSS severity that is never lower than the CVSS score; optional Conformance Level 2 ties remediation timing to SSVC and CISA BOD 26-04. It is a cybersecurity severity methodology for agentic vulnerabilities, not an AI-safety alignment, jailbreak, bias, or fairness score; treat lookup-table values as starting points pending further calibration.</p>
+    <a class="button" href="https://aivss.owasp.org/">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="AI,Methodology,Data security,Architecture">
     <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Methodology</span></div>
     <h3>OWASP GenAI Data Security Best Practices v2.0 – Part 3</h3>

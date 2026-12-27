@@ -32,6 +32,12 @@ permalink: /architecture/
     <p>Joint CISA and Canadian Centre for Cyber Security guidance on token allocation, monitoring, and planning for reduced AI-service availability (Oct 2026).</p>
     <a class="button" href="https://www.cisa.gov/resources-tools/resources/managing-ai-token-consumption-operational-resilience">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Architecture,AI,Agents,Standard,Scoring,Risk">
+    <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">Agentic AI</span></div>
+    <h3>OWASP AIVSS v1.0</h3>
+    <p>Architecture-facing severity methodology for agentic AI vulnerabilities (<a href="https://aivss.owasp.org/">v1.0</a>, 22 Dec 2026; <a href="https://aivss.owasp.org/assets/OWASP-AIVSS-v1.0.pdf">PDF</a>). Pairs an unchanged CVSS v4.0 score with categorical agentic metrics and an Effect Class ladder so teams can prioritize agent-mediated control, persistence, lateral propagation, reward hacking, and extension-binding surface without inventing ordinal arithmetic. Optional Conformance Level 2 maps remediation timing to SSVC and CISA BOD 26-04. Use as a scoring and triage aid, not a certification that an agent deployment is safe.</p>
+    <a class="button" href="https://aivss.owasp.org/">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Architecture,AI,Agents,MCP,Data security">
     <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">Agentic AI</span></div>
     <h3>OWASP GenAI Data Security Best Practices v2.0 – Part 4</h3>
