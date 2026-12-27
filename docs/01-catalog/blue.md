@@ -344,6 +344,12 @@ permalink: /catalog/blue/
     <p>Apache-2.0 open-source web application firewall engine for Apache, IIS, and Nginx. <a href="https://github.com/owasp-modsecurity/ModSecurity/releases/tag/v3.0.19">Version 3.0.19</a> (21 Dec 2026) fixes 53 security advisories and tightens multipart/XML request-body parsing, several transformations, argument/body limits, and configuration forms that previously loaded as something else. The project warns that traffic which passed before can now be blocked and that some configurations no longer load—read each Behaviour change note before upgrading and validate in detection/log mode with your rule set.</p>
     <a class="button" href="https://github.com/owasp-modsecurity/ModSecurity/releases/tag/v3.0.19">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,Web,WAF,Detection">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Web</span></div>
+    <h3>OWASP Core Rule Set v4.32.0</h3>
+    <p>Apache-2.0 generic attack-detection rule set for compatible WAFs such as ModSecurity. <a href="https://github.com/coreruleset/coreruleset/releases/tag/v4.32.0">Version 4.32.0</a> (22 Dec 2026) fixes multiple security issues that let crafted padding exceed the PCRE match limit or take quadratic time, improves PHP/JSP upload filename and NTFS ADS (<code>::$DATA</code>) coverage, tightens several SQL/XSS/command checks, and adds detection of Unicode line terminators in the request filename (rule 921290). Same-day <a href="https://github.com/coreruleset/coreruleset/releases/tag/v4.25.3">v4.25.3</a> updates the LTS line. Tune in anomaly-scoring/detection mode before enforcing.</p>
+    <a class="button" href="https://github.com/coreruleset/coreruleset/releases/tag/v4.32.0">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Blue,Linux,Runtime security,eBPF">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Runtime security</span></div>
     <h3>Shirudo</h3>
