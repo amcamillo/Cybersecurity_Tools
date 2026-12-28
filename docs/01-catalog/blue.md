@@ -350,6 +350,12 @@ permalink: /catalog/blue/
     <p>Apache-2.0 generic attack-detection rule set for compatible WAFs such as ModSecurity. <a href="https://github.com/coreruleset/coreruleset/releases/tag/v4.32.0">Version 4.32.0</a> (22 Dec 2026) fixes multiple security issues that let crafted padding exceed the PCRE match limit or take quadratic time, improves PHP/JSP upload filename and NTFS ADS (<code>::$DATA</code>) coverage, tightens several SQL/XSS/command checks, and adds detection of Unicode line terminators in the request filename (rule 921290). Same-day <a href="https://github.com/coreruleset/coreruleset/releases/tag/v4.25.3">v4.25.3</a> updates the LTS line. Tune in anomaly-scoring/detection mode before enforcing.</p>
     <a class="button" href="https://github.com/coreruleset/coreruleset/releases/tag/v4.32.0">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,Web,WAF,Detection,AI security">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Web</span></div>
+    <h3>Cloudflare Autonomous WAF</h3>
+    <p>Optional Cloudflare WAF capability announced <a href="https://blog.cloudflare.com/autonomous-waf/">22 Dec 2026</a> (closed beta for Enterprise). Analyzes an enrolled zone's traffic roughly every 10 minutes against that zone's baseline to flag anomalies, stateful attacks, and agentic vulnerability scanning; alerts with a recommended custom rule built from attributes such as TLS fingerprint (JA4), ASN, user agent, HTTP method, and path (not client IPs) after replaying against the prior seven days of traffic. First release detects, alerts, and recommends only—it does not block or challenge by default; treat early beta accuracy figures as vendor-reported from a small enrolled set.</p>
+    <a class="button" href="https://blog.cloudflare.com/autonomous-waf/">Visit announcement</a>
+  </article>
   <article class="card" data-filter-item data-tags="Blue,Linux,Runtime security,eBPF">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Runtime security</span></div>
     <h3>Shirudo</h3>
