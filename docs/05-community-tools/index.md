@@ -74,6 +74,12 @@ permalink: /community-tools/
     <p>CMU permissive MIT-style license (Copyright 2017-2026 Carnegie Mellon University; third-party software carries separate terms). Open-source user/NPC simulation framework by Carnegie Mellon University Software Engineering Institute for cyber ranges, training, exercises, and detection validation. Installs clients on target hosts and runs server-orchestrated timelines of realistic office, browser, and remote activity so blue, red, and purple teams have believable background traffic. <a href="https://github.com/cmu-sei/GHOSTS/releases/tag/9.9.2">Version 9.9.2</a> (16 Dec 2026); <a href="https://www.helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework/">coverage</a> (23 Dec 2026). Server sign-in/authentication is disabled by default—enable authentication and restrict network access before exposing the server; use only in isolated/authorized cyber ranges or lab environments.</p>
     <a class="button" href="https://github.com/cmu-sei/GHOSTS">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,Cloud,AWS,Identity,IAM">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Cloud</span></div>
+    <h3>pathbreak-audit</h3>
+    <p>Community MIT-licensed read-only AWS IAM privilege-escalation scanner for a single account: flags direct abusable permissions and toxic combinations with least-privilege fix hints linked to the maintainers' <a href="https://pathbreak.io/aws-privilege-escalation-map">AWS Privilege Escalation Map</a> (<a href="https://github.com/pathbreak-io/pathbreak-audit">repository</a>; PyPI <a href="https://pypi.org/project/pathbreak-audit/">0.1.1</a>, 27 Dec 2026; <a href="https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/">Help Net Security</a>, 28 Dec 2026). Pathbreak states a default run flags 81 of 91 Datadog pathfinding.cloud paths and publishes misses. Findings are candidates only—it does not evaluate SCPs, permission boundaries, conditions, resource scoping, multi-account trust, or drift.</p>
+    <a class="button" href="https://github.com/pathbreak-io/pathbreak-audit">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Blue,DFIR,Threat Hunting,Endpoint">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">DFIR</span></div>
     <h3>Velocidex Velociraptor</h3>

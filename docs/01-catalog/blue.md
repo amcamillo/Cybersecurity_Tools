@@ -200,6 +200,12 @@ permalink: /catalog/blue/
     <p>CISA's M365 and Google Workspace secure-configuration baseline assessment tools. The Oct 2026 releases add REST and Policy API assessments, application-risk scoring, and Gemini controls.</p>
     <a class="button" href="https://www.cisa.gov/news-events/news/cisa-publishes-significant-updates-scubagear-and-scubagoggles">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,Cloud,AWS,Identity,IAM">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Cloud</span></div>
+    <h3>pathbreak-audit</h3>
+    <p>MIT-licensed read-only CLI that inventories IAM roles and users in one AWS account and flags abusable permissions and toxic combinations (for example <code>iam:PassRole</code> with <code>ec2:RunInstances</code>), ordered worst-first with a least-privilege change suggestion and a link into Pathbreak's <a href="https://pathbreak.io/aws-privilege-escalation-map">AWS Privilege Escalation Map</a> (<a href="https://github.com/pathbreak-io/pathbreak-audit">repository</a>; PyPI <a href="https://pypi.org/project/pathbreak-audit/">pathbreak-audit</a> 0.1.1, 27 Dec 2026; <a href="https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/">Help Net Security coverage</a>, 28 Dec 2026). Runs locally with no telemetry; Pathbreak states a default run flags 81 of 91 Datadog pathfinding.cloud AWS paths and publishes the misses. It does not resolve service control policies, permission boundaries, policy conditions, or resource scoping, and it does not monitor drift or follow trust into other accounts—treat each line as a candidate to verify against your own SCPs and boundaries. Prefer the AWS managed <code>SecurityAudit</code> policy for reads (<code>ViewOnlyAccess</code> omits needed <code>iam:Get*</code> policy-document access).</p>
+    <a class="button" href="https://github.com/pathbreak-io/pathbreak-audit">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Blue,DFIR,Linux,Detection">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">DFIR</span></div>
     <h3>Iwatobi</h3>
