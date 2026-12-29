@@ -302,6 +302,12 @@ permalink: /ai-security/
     <p>Apache-2.0 scanner for MCP servers, tools, prompts, resources, and server instructions using YARA, optional LLM analysis, and optional Cisco AI Defense inspect API, with static/offline JSON, behavioral source, PyPI/npm, and vulnerable-package modes. <a href="https://github.com/cisco-ai-defense/mcp-scanner/releases/tag/4.8.9">Version 4.8.9</a> (15 Dec 2026) adds YARA rules for invisible-character, base64, and exfiltration-URL tool poisoning, and fixes Unicode-smuggling decoding and venv site-packages auditing. Live scans contact the target; optional engines need API keys; findings are signals to validate, not audits.</p>
     <a class="button" href="https://github.com/cisco-ai-defense/mcp-scanner">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="AI,MCP,Benchmark,Governance,Scanner">
+    <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">MCP security</span></div>
+    <h3>CIS MCP Benchmark Prober</h3>
+    <p>MIT-licensed open-source CLI (<code>cis-mcp-probe</code>) by Cisco contributors that grades a live remote MCP server against the CIS MCP Server Benchmark from the client side over Streamable HTTP (with browser OAuth when required), without access to the server's configuration or logs (<a href="https://blogs.cisco.com/security/do-your-agents-mcp-servers-pass-the-new-cis-benchmark-test-them-with-our-open-source-prober">announcement</a>, 18 Dec 2026; <a href="https://github.com/astrix-security/CIS-MCP-Benchmark-Prober">repository</a>). Runs 36 checks across six of the benchmark's ten sections: pass/fail verdicts on 24 recommendations, observational reporting for 12 more, with the remaining 19 covering server internals or organization-side controls the client cannot see. First run can record a baseline of advertised capabilities and granted scopes for later drift comparison (tool lists, not tool descriptions or code). Authenticated probes make live requests under the signed-in account, including tool calls; treat Cisco's five-server probe results as project-reported, and review each check's stated coverage reduction before relying on a pass.</p>
+    <a class="button" href="https://github.com/astrix-security/CIS-MCP-Benchmark-Prober">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="AI,Agents,Skills,Scanner,Supply chain">
     <div class="card__meta"><span class="category-chip">AI</span><span class="category-chip">Skill security</span></div>
     <h3>Cisco Skill Scanner 2.3.4</h3>

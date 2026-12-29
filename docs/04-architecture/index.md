@@ -176,6 +176,12 @@ permalink: /architecture/
     <p>Open-source gateway that sits between an agent and an upstream MCP server (stdio or hosted SSE/Streamable HTTP) and applies layered policy before the call is forwarded (<a href="https://github.com/provnai/McpVanguard/releases/tag/v2.2.5">v2.2.5</a>, 15 Dec 2026). Product profiles <code>monitor</code>, <code>balanced</code>, and <code>strict</code> support incremental adoption; Safe Zones inspect configured request arguments and do not isolate the upstream process or control network egress. Treat it as one enforcement plane beside identity, OS sandboxing, and launch-time provenance, and validate <code>strict</code> against the real workflow before live use.</p>
     <a class="button" href="https://github.com/provnai/McpVanguard">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Architecture,AI,MCP,Benchmark,Governance">
+    <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">MCP governance</span></div>
+    <h3>CIS MCP Benchmark Prober</h3>
+    <p>Client-side governance probe for remote MCP servers and enterprise gateways against the CIS MCP Server Benchmark (<a href="https://blogs.cisco.com/security/do-your-agents-mcp-servers-pass-the-new-cis-benchmark-test-them-with-our-open-source-prober">Cisco announcement</a>, 18 Dec 2026; <a href="https://github.com/astrix-security/CIS-MCP-Benchmark-Prober">MIT repository</a>). Architecture takeaway: third-party MCP servers often cannot be audited with the benchmark's host-side checks, so organizations that only consume those servers need an external black-box measurement of protocol revision pinning, TLS/origin refusal, scoped tokens, and capability/scope drift versus a recorded baseline. The Prober grades only externally observable recommendations (36 checks; 24 pass/fail, 12 observational) and states coverage reductions in evidence; it does not inspect tool code or server internals. Use scheduled baselines as one admission/monitoring control beside identity, sandboxing, and launch-time provenance—not as certification that a server is safe.</p>
+    <a class="button" href="https://github.com/astrix-security/CIS-MCP-Benchmark-Prober">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Architecture,AI,Agents,Policy,MCP,Audit,Guardrail">
     <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">Agent guardrail</span></div>
     <h3>Cisco DefenseClaw agent guardrail</h3>
