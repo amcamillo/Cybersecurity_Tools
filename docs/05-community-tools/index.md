@@ -93,6 +93,12 @@ permalink: /community-tools/
     <p>CMU permissive MIT-style license (Copyright 2017-2026 Carnegie Mellon University; third-party software carries separate terms). Open-source user/NPC simulation framework by Carnegie Mellon University Software Engineering Institute for cyber ranges, training, exercises, and detection validation. Installs clients on target hosts and runs server-orchestrated timelines of realistic office, browser, and remote activity so blue, red, and purple teams have believable background traffic. <a href="https://github.com/cmu-sei/GHOSTS/releases/tag/9.9.2">Version 9.9.2</a> (16 Dec 2026); <a href="https://www.helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework/">coverage</a> (23 Dec 2026). Server sign-in/authentication is disabled by default—enable authentication and restrict network access before exposing the server; use only in isolated/authorized cyber ranges or lab environments.</p>
     <a class="button" href="https://github.com/cmu-sei/GHOSTS">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,Vulnerability,Web,Host,Scanner">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Vulnerability</span></div>
+    <h3>AttackScout Agent</h3>
+    <p>Community MIT read-only host-side website security CLI (separate from the commercial AttackScout service; <a href="https://github.com/AttackScout/attackscout-agent">repository</a>; PyPI <a href="https://pypi.org/project/attackscout/">attackscout</a>). <a href="https://github.com/AttackScout/attackscout-agent/releases/tag/v0.3.3">Version 0.3.3</a> (31 Dec 2026) fixes false &quot;not affected&quot;/<code>pass</code> when inputs could not be read, hardens the CVE database path against world-writable temp directories, and stops named-pipe hangs and out-of-project symlink includes. Upgrade earlier releases and re-check important findings after <code>attackscout-agent db update</code>.</p>
+    <a class="button" href="https://github.com/AttackScout/attackscout-agent">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Blue,Cloud,AWS,Identity,IAM">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Cloud</span></div>
     <h3>pathbreak-audit</h3>

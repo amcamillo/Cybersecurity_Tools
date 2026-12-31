@@ -87,6 +87,7 @@ Categories:
 ⛳ Vulnerability
 - Vulnerability Scanner
   1. OpenVaS : https://openvas.org/
+  2. AttackScout Agent https://github.com/AttackScout/attackscout-agent (MIT read-only self-hosted CLI that checks a website from inside its server—EOL software, CVEs, exposed files, permissions, web-server headers, certificates; separate from the commercial AttackScout external audit; PyPI [attackscout](https://pypi.org/project/attackscout/)). [v0.3.3](https://github.com/AttackScout/attackscout-agent/releases/tag/v0.3.3) (31 Dec 2026) makes "not affected"/`pass` mean the tool actually inspected the target (unread/forbidden/truncated inputs become `unknown`/`partial`), and hardens the CVE database path (no world-writable `/tmp` default; root refuses databases others can change), named-pipe hangs, and out-of-project symlink includes in `requirements.txt`. Upgrade earlier releases, run `attackscout-agent db update`, and re-check high-priority findings
 
 - Exploited Vulnerabilities
   1. CISA Known Exp. Vuln: https://www.cisa.gov/known-exploited-vulnerabilities-catalog

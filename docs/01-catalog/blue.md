@@ -128,6 +128,12 @@ permalink: /catalog/blue/
     <p>Vulnerability-scanning project linked from the repository catalog.</p>
     <a class="button" href="https://openvas.org/">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,Vulnerability,Web,Host,Scanner">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Vulnerability</span></div>
+    <h3>AttackScout Agent</h3>
+    <p>MIT read-only self-hosted CLI that checks a website from inside its server (EOL software, CVEs, exposed files, permissions, web-server headers, certificates); separate from the commercial AttackScout external audit (PyPI <a href="https://pypi.org/project/attackscout/">attackscout</a>). <a href="https://github.com/AttackScout/attackscout-agent/releases/tag/v0.3.3">Version 0.3.3</a> (31 Dec 2026) makes &quot;not affected&quot;/<code>pass</code> mean the tool actually inspected the target (unread/forbidden/truncated inputs become <code>unknown</code>/<code>partial</code>), and hardens the CVE database path (no world-writable <code>/tmp</code> default; root refuses databases others can change), named-pipe hangs, and out-of-project symlink includes in <code>requirements.txt</code>. Upgrade earlier releases, run <code>attackscout-agent db update</code>, and re-check high-priority findings.</p>
+    <a class="button" href="https://github.com/AttackScout/attackscout-agent">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Blue,Vulnerability">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">Vulnerability</span></div>
     <h3>CISA Known Exploited Vulnerabilities</h3>
