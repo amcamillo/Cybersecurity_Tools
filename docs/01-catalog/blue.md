@@ -440,6 +440,12 @@ permalink: /catalog/blue/
     <p>Apache-2.0 offline-first, zero-telemetry Go binary for AI coding-agent and MCP security: static host/repo audit, native Claude Code/Cursor hooks, pre-install vet/fix, Layer-7 MCP/LLM runtime firewall with optional OS sandboxes, and a local fleet hub (<a href="https://s3096.github.io/tricut/playground/">browser WASM playground</a>). First public <a href="https://github.com/S3096/tricut/releases/tag/v1.0.0">v1.0.0</a> (25 Dec 2026); <a href="https://github.com/S3096/tricut/releases/tag/v1.8.0">v1.8.0</a> (30 Dec 2026) adds six deep analyzers (160 detectors), clause excludes, and six precision false-positive fixes. Treat in-repo red-team and latency figures as project-reported; validate policy and hooks locally before relying on blocking.</p>
     <a class="button" href="https://github.com/S3096/tricut">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,AI security,AppSec,MCP,Scanner,CI">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">AI security</span></div>
+    <h3>GuardVibe</h3>
+    <p>Apache-2.0 local &quot;vibe coding&quot; security scanner and MCP server for Claude Code, Cursor, Codex, and related agents: deterministic whole-repo checks, daily CVE/advisory version pins, MCP/tool-poisoning rules, and optional LLM deep scan only when configured. <a href="https://github.com/goklab/guardvibe/releases/tag/v3.107.0">Version 3.107.0</a> (31 Dec 2026) adds four rules (Vite+ code execution, ws and js-yaml denial of service, HTML Minifier template injection) plus an exact-version malware IOC for <code>@senpi/runtime</code>, stops changed-file scans from following files/symlinks outside the repository, and moves rule count 767→772 (CVE version-pin rules 387→391). Standard scans stay local; findings are signals to validate, not audits.</p>
+    <a class="button" href="https://github.com/goklab/guardvibe">Visit source</a>
+  </article>
 
   <article class="card" data-filter-item data-tags="Blue,AI security,MCP,Policy,Gateway,Audit">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">MCP security</span></div>

@@ -74,6 +74,12 @@ permalink: /community-tools/
     <p>Community Apache-2.0 offline-first Go security auditor and runtime MCP/LLM firewall for AI coding agents (<a href="https://github.com/S3096/tricut">repository</a>; <a href="https://s3096.github.io/tricut/playground/">WASM playground</a>). First public <a href="https://github.com/S3096/tricut/releases/tag/v1.0.0">v1.0.0</a> (25 Dec 2026); <a href="https://github.com/S3096/tricut/releases/tag/v1.8.0">v1.8.0</a> (30 Dec 2026) reaches 160 detectors with clause excludes and precision false-positive fixes. Treat project-reported red-team scores as signals and validate hooks/proxy policy locally.</p>
     <a class="button" href="https://github.com/S3096/tricut">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,AI,AppSec,MCP,Scanner">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">AI security</span></div>
+    <h3>GuardVibe</h3>
+    <p>Community Apache-2.0 local scanner and MCP server aimed at AI-assisted (&quot;vibe&quot;) coding workflows (<a href="https://github.com/goklab/guardvibe">repository</a>). <a href="https://github.com/goklab/guardvibe/releases/tag/v3.107.0">Version 3.107.0</a> (31 Dec 2026) adds four dependency/template rules plus an <code>@senpi/runtime</code> malware IOC, hardens changed-file scans against out-of-repo symlink follow, and reports 772 rules / 391 CVE version pins. Standard scans stay local; findings are signals to validate.</p>
+    <a class="button" href="https://github.com/goklab/guardvibe">Visit source</a>
+  </article>
 
   <article class="card" data-filter-item data-tags="Purple,Library,Protocols,Validation">
     <div class="card__meta"><span class="team-chip team-chip--purple">Purple</span><span class="category-chip">Library</span></div>
