@@ -434,6 +434,12 @@ permalink: /catalog/blue/
     <p>Apache-2.0 offline security scanner and committable lock for MCP server configurations (formerly mcp-audit; <a href="https://credenzo.io/">credenzo.io</a>; PyPI <a href="https://pypi.org/project/credenzo/">credenzo</a>). Discovers configs across major AI coding clients and flags tool-poisoning/prompt-injection patterns, credential exposure, supply-chain risks, rug-pull drift, and cross-server toxic flows. <a href="https://github.com/adudley78/credenzo/releases/tag/v0.38.0">Version 0.38.0</a> (7 Dec 2026) adds <code>credenzo mcp</code> (offline read-only MCP tools) and a Claude Code plugin; <a href="https://github.com/adudley78/credenzo/releases/tag/v0.38.1">0.38.1</a> (23 Dec 2026) removes the paid tier so drift alerts are free for every repository. Default scans read local files and do not run third-party server code; <code>lock --connect</code> starts configured servers when opted in; findings are signals to validate, not audits.</p>
     <a class="button" href="https://github.com/adudley78/credenzo">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,AI security,MCP,Agents,Firewall,Scanner">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">AI security</span></div>
+    <h3>Tricut</h3>
+    <p>Apache-2.0 offline-first, zero-telemetry Go binary for AI coding-agent and MCP security: static host/repo audit, native Claude Code/Cursor hooks, pre-install vet/fix, Layer-7 MCP/LLM runtime firewall with optional OS sandboxes, and a local fleet hub (<a href="https://s3096.github.io/tricut/playground/">browser WASM playground</a>). First public <a href="https://github.com/S3096/tricut/releases/tag/v1.0.0">v1.0.0</a> (25 Dec 2026); <a href="https://github.com/S3096/tricut/releases/tag/v1.8.0">v1.8.0</a> (30 Dec 2026) adds six deep analyzers (160 detectors), clause excludes, and six precision false-positive fixes. Treat in-repo red-team and latency figures as project-reported; validate policy and hooks locally before relying on blocking.</p>
+    <a class="button" href="https://github.com/S3096/tricut">Visit source</a>
+  </article>
 
   <article class="card" data-filter-item data-tags="Blue,AI security,MCP,Policy,Gateway,Audit">
     <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">MCP security</span></div>

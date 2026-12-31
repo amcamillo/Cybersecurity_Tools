@@ -176,6 +176,12 @@ permalink: /architecture/
     <p>Open-source gateway that sits between an agent and an upstream MCP server (stdio or hosted SSE/Streamable HTTP) and applies layered policy before the call is forwarded (<a href="https://github.com/provnai/McpVanguard/releases/tag/v2.2.8">v2.2.8</a>, 29 Dec 2026; continues <a href="https://github.com/provnai/McpVanguard/releases/tag/v2.2.5">v2.2.5</a>/<a href="https://github.com/provnai/McpVanguard/releases/tag/v2.2.7">v2.2.7</a> policy hardening). Product profiles <code>monitor</code>, <code>balanced</code>, and <code>strict</code> support incremental adoption; Safe Zones inspect configured request arguments and do not isolate the upstream process or control network egress; metadata disclosure/secret-collection patterns are signals that need local validation. Treat it as one enforcement plane beside identity, OS sandboxing, and launch-time provenance, and validate <code>strict</code> against the real workflow before live use.</p>
     <a class="button" href="https://github.com/provnai/McpVanguard">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Architecture,AI,MCP,Agents,Firewall,Policy">
+    <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">Agent / MCP firewall</span></div>
+    <h3>Tricut static-to-runtime control plane</h3>
+    <p>Open-source, offline-first architecture that combines static AI-agent/MCP discovery and attack-graph Min-Cut hardening with native coding-agent hooks, a Layer-7 MCP/LLM runtime firewall (optional OS sandboxes), and a local fleet hub (<a href="https://github.com/S3096/tricut/releases/tag/v1.8.0">v1.8.0</a>, 30 Dec 2026; first public <a href="https://github.com/S3096/tricut/releases/tag/v1.0.0">v1.0.0</a>, 25 Dec 2026). Architecture takeaway: stack admission (scan/vet) and execution-time IFC/canary controls as separate layers beside identity and launch-time provenance; treat project-reported red-team scores as signals and validate hooks/proxy policy against the real workflow before blocking.</p>
+    <a class="button" href="https://github.com/S3096/tricut">Visit source</a>
+  </article>
   <article class="card" data-filter-item data-tags="Architecture,AI,MCP,Benchmark,Governance">
     <div class="card__meta"><span class="category-chip">Architecture</span><span class="category-chip">MCP governance</span></div>
     <h3>CIS MCP Benchmark Prober</h3>

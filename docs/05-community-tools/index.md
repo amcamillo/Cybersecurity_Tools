@@ -68,6 +68,12 @@ permalink: /community-tools/
     <p>Community Apache-2.0 MCP configuration scanner and lock (formerly mcp-audit; <a href="https://github.com/adudley78/credenzo">repository</a>). <a href="https://github.com/adudley78/credenzo/releases/tag/v0.38.0">Version 0.38.0</a> (7 Dec 2026) adds an offline <code>credenzo mcp</code> server and Claude Code plugin; <a href="https://github.com/adudley78/credenzo/releases/tag/v0.38.1">0.38.1</a> (23 Dec 2026) removes the paid tier so drift alerts are free for every repository. Complements registry-oriented tools such as mcpwatch; default scans stay local and file-based.</p>
     <a class="button" href="https://github.com/adudley78/credenzo">Visit source</a>
   </article>
+  <article class="card" data-filter-item data-tags="Blue,AI,MCP,Agents,Firewall">
+    <div class="card__meta"><span class="team-chip team-chip--blue">Blue</span><span class="category-chip">AI security</span></div>
+    <h3>Tricut</h3>
+    <p>Community Apache-2.0 offline-first Go security auditor and runtime MCP/LLM firewall for AI coding agents (<a href="https://github.com/S3096/tricut">repository</a>; <a href="https://s3096.github.io/tricut/playground/">WASM playground</a>). First public <a href="https://github.com/S3096/tricut/releases/tag/v1.0.0">v1.0.0</a> (25 Dec 2026); <a href="https://github.com/S3096/tricut/releases/tag/v1.8.0">v1.8.0</a> (30 Dec 2026) reaches 160 detectors with clause excludes and precision false-positive fixes. Treat project-reported red-team scores as signals and validate hooks/proxy policy locally.</p>
+    <a class="button" href="https://github.com/S3096/tricut">Visit source</a>
+  </article>
 
   <article class="card" data-filter-item data-tags="Purple,Library,Protocols,Validation">
     <div class="card__meta"><span class="team-chip team-chip--purple">Purple</span><span class="category-chip">Library</span></div>
